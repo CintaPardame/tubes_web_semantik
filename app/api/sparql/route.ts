@@ -6,9 +6,7 @@ export async function GET(request: NextRequest) {
 
   const params: SearchParams = {
     query: searchParams.get('q') || '',
-    era: searchParams.get('era') || 'all',
     genre: searchParams.get('genre') || 'all',
-    year: searchParams.get('year') || 'all',
   };
 
   const sparqlQuery = buildSearchQuery(params);

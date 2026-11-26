@@ -5,31 +5,43 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 
 # ========================================================
-# ONTOLOGY CLASS DEFINITIONS
+# ONTOLOGY DEFINITIONS
 # ========================================================
 ex:Song rdf:type rdfs:Class ;
     rdfs:label "Indonesian Viral Song" ;
     rdfs:comment "Entitas lagu Indonesia yang viral pada periode 1990–2010 dan tetap hits hingga kini." .
 
-ex:Artist rdf:type rdfs:Class ;
-    rdfs:label "Music Artist / Band" .
+ex:composer rdf:type rdf:Property ;
+    rdfs:label "Pencipta Lagu" .
 
-ex:Album rdf:type rdfs:Class ;
-    rdfs:label "Music Album" .
+ex:singer rdf:type rdf:Property ;
+    rdfs:label "Penyanyi / Vokalis" .
+
+ex:band rdf:type rdf:Property ;
+    rdfs:label "Band / Grup Musik" .
+
+ex:whyViralNow rdf:type rdf:Property ;
+    rdfs:label "Alasan Tetap Hits Saat Ini" .
+
+ex:coverUrl rdf:type rdf:Property ;
+    rdfs:label "URL Cover Album" .
+
+ex:spotifyUrl rdf:type rdf:Property ;
+    rdfs:label "URL Pemutar Spotify" .
 
 # ========================================================
-# DATASET: LAGU VIRAL INDONESIA (1990 - 2010)
+# DATASET: 60 LAGU VIRAL INDONESIA (1990 - 2010)
 # ========================================================
-
-# --- ERA 1990s ---
 
 ex:song_terlalu_manis a ex:Song, schema:MusicRecording ;
     schema:name "Terlalu Manis" ;
     schema:byArtist "Slank" ;
+    schema:composer "Bimbim & Kaka" ;
+    ex:singer "Kaka Slank" ;
+    ex:band "Slank" ;
     schema:inAlbum "Kampungan" ;
     schema:datePublished 1991 ;
     schema:genre "Blues Rock" ;
-    ex:era "1990s" ;
     ex:origin "Jakarta" ;
     ex:whyViralNow "Lagu kebangsaan tongkrongan Indonesia yang selalu dinyanyikan bersama di konser dan kafe hingga saat ini." ;
     schema:description "Rilis tahun 1991 dari album Kampungan, menjadi salah satu lagu rock akustik paling abadi dalam sejarah musik Indonesia." ;
@@ -39,10 +51,12 @@ ex:song_terlalu_manis a ex:Song, schema:MusicRecording ;
 ex:song_kangen a ex:Song, schema:MusicRecording ;
     schema:name "Kangen" ;
     schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Ari Lasso" ;
+    ex:band "Dewa 19" ;
     schema:inAlbum "19" ;
     schema:datePublished 1992 ;
     schema:genre "Pop Rock" ;
-    ex:era "1990s" ;
     ex:origin "Surabaya" ;
     ex:whyViralNow "Sering dicover musisi lintas generasi dan menjadi lagu wajib karaoke bernuansa nostalgia cinta jarak jauh." ;
     schema:description "Debut mahakarya Ahmad Dhani bersama Ari Lasso tahun 1992 yang melambungkan nama Dewa 19 di kancah musik nasional." ;
@@ -52,367 +66,869 @@ ex:song_kangen a ex:Song, schema:MusicRecording ;
 ex:song_kamulah_satu_satunya a ex:Song, schema:MusicRecording ;
     schema:name "Kamulah Satu-Satunya" ;
     schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani & Erwin Prasetya" ;
+    ex:singer "Ari Lasso" ;
+    ex:band "Dewa 19" ;
     schema:inAlbum "Pandawa Lima" ;
     schema:datePublished 1997 ;
     schema:genre "Pop Rock" ;
-    ex:era "1990s" ;
     ex:origin "Surabaya" ;
-    ex:whyViralNow "Beat enerjik dan melodi ceria yang kerap dijadikan sound video pernikahan dan momen romantis di TikTok dan Instagram Reels." ;
-    schema:description "Lagu hits dari album Pandawa Lima (1997) dengan aransemen brass section dan vokal khas Ari Lasso." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop" ;
+    ex:whyViralNow "Beat enerjik dan melodi ceria yang kerap dijadikan sound video pernikahan dan konten romantis di media sosial." ;
+    schema:description "Salah satu hits terpopuler era vokalis Ari Lasso di album legendaris Pandawa Lima." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop" ;
     ex:spotifyUrl "https://open.spotify.com/search/Kamulah%20Satu%20Satunya%20Dewa%2019" .
 
-ex:song_dan_sheila a ex:Song, schema:MusicRecording ;
-    schema:name "Dan..." ;
+ex:song_pupus a ex:Song, schema:MusicRecording ;
+    schema:name "Pupus" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Cintailah Cinta" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu patah hati nasional nomor satu yang viral abadi di TikTok dan festival musik." ;
+    schema:description "Diciptakan Ahmad Dhani mengisahkan cinta tak terbalas, dibawakan Once Mekel dengan vokal penuh penghayatan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Pupus%20Dewa%2019" .
+
+ex:song_risalah_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Risalah Hati" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Bintang Lima" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Potongan lirik 'Aku bisa membuatmu jatuh cinta kepadaku' trending di jutaan video Reels dan TikTok." ;
+    schema:description "Trek legendaris dari album Bintang Lima (2000) yang terjual jutaan keping kopi." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Risalah%20Hati%20Dewa%2019" .
+
+ex:song_separuh_nafas a ex:Song, schema:MusicRecording ;
+    schema:name "Separuh Nafas" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani & Andra Ramadhan" ;
+    ex:singer "Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Bintang Lima" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Intro bassline dan drum yang ikonik, selalu membakar semangat ribuan penonton festival musik modern." ;
+    schema:description "Lagu anthemic pembuka konser Dewa 19 yang tak pernah lekang oleh waktu." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Separuh%20Nafas%20Dewa%2019" .
+
+ex:song_dan a ex:Song, schema:MusicRecording ;
+    schema:name "Dan" ;
     schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
     schema:inAlbum "Sheila on 7" ;
     schema:datePublished 1999 ;
     schema:genre "Pop Rock" ;
-    ex:era "1990s" ;
     ex:origin "Yogyakarta" ;
-    ex:whyViralNow "Peringkat atas chart lagu 90-an di Spotify dengan puluhan juta streams dan selalu sing-along penonton festival." ;
-    schema:description "Lagu debut legendaris karya Eross Candra tahun 1999 yang mencatat rekor penjualan kaset lebih dari 1 juta keping." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop" ;
+    ex:whyViralNow "Lagu penyesalan cinta paling ikonik 90-an yang selalu dinyanyikan serempak di setiap festival musik." ;
+    schema:description "Single fenomenal ciptaan Eross Candra yang meledakkan penjualan album debut Sheila on 7 hingga lebih dari 1 juta keping." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
     ex:spotifyUrl "https://open.spotify.com/search/Dan%20Sheila%20on%207" .
 
-ex:song_sobat_padi a ex:Song, schema:MusicRecording ;
-    schema:name "Sobat" ;
-    schema:byArtist "Padi" ;
-    schema:inAlbum "Lain Dunia" ;
+ex:song_kita a ex:Song, schema:MusicRecording ;
+    schema:name "Kita" ;
+    schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
+    schema:inAlbum "Sheila on 7" ;
     schema:datePublished 1999 ;
-    schema:genre "Alternative Rock" ;
-    ex:era "1990s" ;
-    ex:origin "Surabaya" ;
-    ex:whyViralNow "Solo gitar Piyu yang ikonik dan distorsi bertenaga yang menjadi representasi kebangkitan musik alternatif 90-an." ;
-    schema:description "Trek pembuka revolusi musik Padi Reborn dalam album debut fenomenal Lain Dunia pada tahun 1999." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Sobat%20Padi" .
-
-ex:song_kala_cinta_menggoda a ex:Song, schema:MusicRecording ;
-    schema:name "Kala Cinta Menggoda" ;
-    schema:byArtist "Chrisye" ;
-    schema:inAlbum "Kala Cinta Menggoda" ;
-    schema:datePublished 1997 ;
-    schema:genre "Pop" ;
-    ex:era "1990s" ;
-    ex:origin "Jakarta" ;
-    ex:whyViralNow "Remake dan cover lagu ini kerap memuncaki tangga lagu digital, membuktikan keabadian karya Guruh Soekarnoputra." ;
-    schema:description "Lagu ciptaan Guruh Soekarnoputra yang memenangkan AMI Awards 1998, dibawakan dengan keanggunan suara almarhum Chrisye." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Kala%20Cinta%20Menggoda%20Chrisye" .
-
-ex:song_inikah_cinta a ex:Song, schema:MusicRecording ;
-    schema:name "Inikah Cinta" ;
-    schema:byArtist "M.E" ;
-    schema:inAlbum "Terbuka" ;
-    schema:datePublished 1998 ;
-    schema:genre "R&B / Boyband Pop" ;
-    ex:era "1990s" ;
-    ex:origin "Bandung" ;
-    ex:whyViralNow "Tren dance dan audio viral di TikTok yang digunakan jutaan pengguna untuk konten jatuh cinta." ;
-    schema:description "Pelopor boyband R&B modern Indonesia era 90-an dengan koreografi dan melodi ceria yang tak lekang oleh waktu." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Inikah%20Cinta%20ME" .
-
-ex:song_bukan_pujangga a ex:Song, schema:MusicRecording ;
-    schema:name "Bukan Pujangga" ;
-    schema:byArtist "Base Jam" ;
-    schema:inAlbum "Ti3a" ;
-    schema:datePublished 1998 ;
-    schema:genre "Pop" ;
-    ex:era "1990s" ;
-    ex:origin "Jakarta" ;
-    ex:whyViralNow "Lirik puitis lugas yang kerap menjadi backsound konten nostalgia generasi 90-an di media sosial." ;
-    schema:description "Lagu signature Base Jam yang mendominasi radio dan tangga lagu televisi MTV Indonesia pada akhir tahun 1990-an." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Bukan%20Pujangga%20Base%20Jam" .
-
-ex:song_salah_potret a ex:Song, schema:MusicRecording ;
-    schema:name "Salah" ;
-    schema:byArtist "Potret" ;
-    schema:inAlbum "Cafe" ;
-    schema:datePublished 1999 ;
-    schema:genre "Alternative Pop" ;
-    ex:era "1990s" ;
-    ex:origin "Jakarta" ;
-    ex:whyViralNow "Potongan lirik 'Kuingin marah, melampiaskan...' viral di media sosial sebagai sound video curhat dan parodi." ;
-    schema:description "Karya Melly Goeslaw dan Anto Hoed yang mengangkat isu perselingkuhan dengan kemasan musik pop ceria dan sarkastik." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507124cd5371?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Salah%20Potret" .
-
-# --- ERA 2000 - 2005 ---
+    schema:genre "Pop Rock" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Soundtrack era sinetron Lupus Millenia yang selalu memicu gelombang nostalgia persahabatan anak muda." ;
+    schema:description "Single awal Sheila on 7 dengan progresi kord ceria dan lirik persahabatan remaja." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kita%20Sheila%20on%207" .
 
 ex:song_sephia a ex:Song, schema:MusicRecording ;
     schema:name "Sephia" ;
     schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
     schema:inAlbum "Kisah Klasik Untuk Masa Depan" ;
     schema:datePublished 2000 ;
     schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
     ex:origin "Yogyakarta" ;
-    ex:whyViralNow "Karakter nama 'Sephia' menjadi istilah populer dalam kultur pop Indonesia untuk merujuk kekasih rahasia." ;
-    schema:description "Single fenomenal dari album multi-platinum Sheila on 7 tahun 2000 yang sukses menembus pasar Asia Tenggara." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:whyViralNow "Menciptakan fenomena budaya istilah Sephia (kekasih gelap) dan urban legend misterius yang ramai dibahas." ;
+    schema:description "Lagu mega-hits tahun 2000 yang meraih banyak penghargaan musik Indonesia dan Asia Tenggara." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop" ;
     ex:spotifyUrl "https://open.spotify.com/search/Sephia%20Sheila%20on%207" .
 
-ex:song_separuh_nafas a ex:Song, schema:MusicRecording ;
-    schema:name "Separuh Nafas" ;
-    schema:byArtist "Dewa" ;
-    schema:inAlbum "Bintang Lima" ;
-    schema:datePublished 2000 ;
-    schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
-    ex:origin "Surabaya" ;
-    ex:whyViralNow "Lagu dengan jumlah pemutaran streaming tertinggi di katalog Dewa 19 dan selalu menjadi lagu pembuka konser akbar." ;
-    schema:description "Album Bintang Lima (2000) memperkenalkan Once Mekel sebagai vokalis baru, terjual lebih dari 1,7 juta keping." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Separuh%20Nafas%20Dewa" .
-
-ex:song_pelangi_di_matamu a ex:Song, schema:MusicRecording ;
-    schema:name "Pelangi di Matamu" ;
-    schema:byArtist "Jamrud" ;
-    schema:inAlbum "Ningrat" ;
-    schema:datePublished 2000 ;
-    schema:genre "Rock Ballad" ;
-    ex:era "2000s" ;
-    ex:origin "Cimahi" ;
-    ex:whyViralNow "Lagu pengakuan cinta paling populer yang kerap dinyanyikan oleh figur publik hingga tokoh negara." ;
-    schema:description "Ballad rock manis karya Azis MS dalam album Ningrat (2000) yang terjual lebih dari 2 juta keping di Indonesia." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Pelangi%20di%20Matamu%20Jamrud" .
-
-ex:song_berharap_tak_berpisah a ex:Song, schema:MusicRecording ;
-    schema:name "Berharap Tak Berpisah" ;
-    schema:byArtist "Reza Artamevia" ;
-    schema:inAlbum "Keyakinan" ;
+ex:song_seberapa_pantas a ex:Song, schema:MusicRecording ;
+    schema:name "Seberapa Pantas" ;
+    schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
+    schema:inAlbum "07 Des" ;
     schema:datePublished 2002 ;
-    schema:genre "R&B / Pop Dance" ;
-    ex:era "2000s" ;
-    ex:origin "Jakarta" ;
-    ex:whyViralNow "Menjadi lagu anthem pesta dan kelab malam modern (DJ Remix & sing-along) yang meledak kembali di era 2020-an." ;
-    schema:description "Diciptakan oleh Denny Chasmala pada 2002, memadukan vokal diva Reza Artamevia dengan beat groove disko R&B." ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Sering dijadikan backsound video romantis dan cover akustik di YouTube dan TikTok." ;
+    schema:description "Karya cerdas Eross Candra dengan ritme catchy dan lirik pencarian kepastian cinta." ;
     ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Berharap%20Tak%20Berpisah%20Reza" .
+    ex:spotifyUrl "https://open.spotify.com/search/Seberapa%20Pantas%20Sheila%20on%207" .
 
-ex:song_januari a ex:Song, schema:MusicRecording ;
-    schema:name "Januari" ;
-    schema:byArtist "Glenn Fredly" ;
-    schema:inAlbum "Selamat Pagi, Dunia!" ;
-    schema:datePublished 2002 ;
-    schema:genre "R&B / Soul" ;
-    ex:era "2000s" ;
-    ex:origin "Ambon" ;
-    ex:whyViralNow "Setiap bulan Januari, lagu ini otomatis memuncaki trending topic media sosial dan tangga lagu Spotify Indonesia." ;
-    schema:description "Lagu patah hati legendaris karya almarhum Glenn Fredly yang menjadi monumen musik soul/pop Indonesia." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Januari%20Glenn%20Fredly" .
-
-ex:song_hampa a ex:Song, schema:MusicRecording ;
-    schema:name "Hampa" ;
-    schema:byArtist "Ari Lasso" ;
-    schema:inAlbum "Keseimbangan" ;
+ex:song_melompat_lebih_tinggi a ex:Song, schema:MusicRecording ;
+    schema:name "Melompat Lebih Tinggi" ;
+    schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
+    schema:inAlbum "07 Des / OST 30 Hari Mencari Cinta" ;
     schema:datePublished 2003 ;
-    schema:genre "Pop Ballad" ;
-    ex:era "2000s" ;
-    ex:origin "Madiun" ;
-    ex:whyViralNow "Sering dinyanyikan dalam audisi ajang pencarian bakat dan menjadi lagu galau lintas zaman bagi semua kalangan." ;
-    schema:description "Lagu solo Ari Lasso tahun 2003 yang ditulis oleh Ricky FM, mengangkat tema kehilangan yang mendalam." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Hampa%20Ari%20Lasso" .
+    schema:genre "Pop Rock" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Soundtrack film 30 Hari Mencari Cinta yang sering diputar saat event kelulusan dan reuni." ;
+    schema:description "Tembang pembakar semangat kaum muda dengan melodi gitar energik khas Eross Candra." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Melompat%20Lebih%20Tinggi%20Sheila%20on%207" .
 
 ex:song_mungkin_nanti a ex:Song, schema:MusicRecording ;
     schema:name "Mungkin Nanti" ;
     schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Bintang di Surga" ;
+    schema:datePublished 2004 ;
+    schema:genre "Alternative Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu legendaris yang viral kembali dalam versi aransemen akustik dan versi bahasa Jepang oleh Ariel." ;
+    schema:description "Lagu dari album Bintang di Surga yang memecahkan rekor penjualan album fisik lebih dari 3 juta keping." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Mungkin%20Nanti%20Peterpan" .
+
+ex:song_ada_apa_denganmu a ex:Song, schema:MusicRecording ;
+    schema:name "Ada Apa Denganmu" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
     schema:inAlbum "Bintang di Surga" ;
     schema:datePublished 2004 ;
     schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
     ex:origin "Bandung" ;
-    ex:whyViralNow "Diterjemahkan ke berbagai bahasa (termasuk versi Jepang 'Moshimo Mata Itsuka') dan terus ditonton puluhan juta kali." ;
-    schema:description "Puncak popularitas Peterpan di album Bintang di Surga (2004) yang memecahkan rekor penjualan 3 juta keping kaset." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Mungkin%20Nanti%20Peterpan" .
+    ex:whyViralNow "Ketukan drum intro yang sangat khas langsung dikenali dalam 1 detik oleh semua generasi." ;
+    schema:description "Single utama dari album fenomenal Bintang di Surga yang menguasai tangga lagu radio dan televisi berbulan-bulan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Ada%20Apa%20Denganmu%20Peterpan" .
 
-ex:song_ku_tak_bisa a ex:Song, schema:MusicRecording ;
-    schema:name "Ku Tak Bisa" ;
-    schema:byArtist "Slank" ;
-    schema:inAlbum "PLUR" ;
-    schema:datePublished 2004 ;
-    schema:genre "Rock Ballad" ;
-    ex:era "2000s" ;
-    ex:origin "Jakarta" ;
-    ex:whyViralNow "Lagu penutup wajib konser Slank yang menyatukan jutaan Slankers dan pecinta musik rock akustik." ;
-    schema:description "Ditulis oleh Bimbim dan Kaka pada 2004, menjadi salah satu balada rock cinta paling populer di Indonesia." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Ku%20Tak%20Bisa%20Slank" .
-
-ex:song_jujur_radja a ex:Song, schema:MusicRecording ;
-    schema:name "Jujur" ;
-    schema:byArtist "Radja" ;
-    schema:inAlbum "Langkah Baru" ;
-    schema:datePublished 2004 ;
-    schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
-    ex:origin "Banjarmasin" ;
-    ex:whyViralNow "Gaya kacamata hitam Ian Kasela dan melodi pembuka 'Jujurlah padaku...' menjadi meme dan nostalgia hangat era 2000-an." ;
-    schema:description "Fenomena band Radja tahun 2004 yang menduduki puncak tangga lagu radio di seluruh Indonesia dan Malaysia." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Jujur%20Radja" .
-
-ex:song_demi_waktu a ex:Song, schema:MusicRecording ;
-    schema:name "Demi Waktu" ;
-    schema:byArtist "Ungu" ;
-    schema:inAlbum "Melayang" ;
-    schema:datePublished 2005 ;
-    schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
-    ex:origin "Jakarta" ;
-    ex:whyViralNow "Lagu penentu karier Ungu yang masih terus menjadi lagu favorit karaoke dan konten nostalgia perselingkuhan." ;
-    schema:description "Karya Pasha dan Enda tahun 2005 yang mengantarkan Ungu meraih penghargaan bergengsi MTV Asia Awards." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Demi%20Waktu%20Ungu" .
-
-ex:song_ruang_rindu a ex:Song, schema:MusicRecording ;
-    schema:name "Ruang Rindu" ;
-    schema:byArtist "Letto" ;
-    schema:inAlbum "Truth, Cry, and Lie" ;
-    schema:datePublished 2005 ;
+ex:song_yang_terdalam a ex:Song, schema:MusicRecording ;
+    schema:name "Yang Terdalam" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Taman Langit" ;
+    schema:datePublished 2003 ;
     schema:genre "Pop" ;
-    ex:era "2000s" ;
-    ex:origin "Yogyakarta" ;
-    ex:whyViralNow "Lirik puitis filosofis karya Noe Letto yang sering dijadikan soundtrack momen perpisahan dan kelulusan sekolah." ;
-    schema:description "Rilis tahun 2005 dan menjadi soundtrack sinetron populer, membawa nuansa pop puitis khas Yogyakarta." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Ruang%20Rindu%20Letto" .
-
-ex:song_menanti_sebuah_jawaban a ex:Song, schema:MusicRecording ;
-    schema:name "Menanti Sebuah Jawaban" ;
-    schema:byArtist "Padi" ;
-    schema:inAlbum "Tak Hanya Diam" ;
-    schema:datePublished 2005 ;
-    schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
-    ex:origin "Surabaya" ;
-    ex:whyViralNow "Komposisi string megah dan vokal Fadly yang menyentuh menjadikannya lagu galau legendaris." ;
-    schema:description "Soundtrack film Ungu Violet (2005) yang menjadi salah satu mahakarya aransemen pop rock Indonesia." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507124cd5371?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Menanti%20Sebuah%20Jawaban%20Padi" .
-
-# --- ERA 2006 - 2010 ---
-
-ex:song_kenangan_terindah a ex:Song, schema:MusicRecording ;
-    schema:name "Kenangan Terindah" ;
-    schema:byArtist "Samsons" ;
-    schema:inAlbum "Naluri Lelaki" ;
-    schema:datePublished 2006 ;
-    schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
-    ex:origin "Jakarta" ;
-    ex:whyViralNow "Melodi piano pembuka dan lirik refrein yang langsung dikenali oleh jutaan pendengar dari berbagai generasi." ;
-    schema:description "Pemegang rekor download nada sambung pribadi (RBT) terbanyak era pertengahan 2000-an di Indonesia." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Kenangan%20Terindah%20Samsons" .
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Memicu tren viral berjalan di trotoar seperti video klip aslinya di TikTok oleh ribuan warganet dan selebriti." ;
+    schema:description "Ballad emosional dari album Taman Langit ciptaan Ariel yang tetap digemari lintas usia." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Yang%20Terdalam%20Peterpan" .
 
 ex:song_menghapus_jejakmu a ex:Song, schema:MusicRecording ;
     schema:name "Menghapus Jejakmu" ;
     schema:byArtist "Peterpan" ;
-    schema:inAlbum "Hari yang Cerah..." ;
+    schema:composer "Ariel & Eross Candra" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Hari yang Cerah" ;
     schema:datePublished 2007 ;
     schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
     ex:origin "Bandung" ;
-    ex:whyViralNow "Koreografi video klip Ariel bersama Dian Sastrowardoyo masih terus ditiru dan direka ulang di era media sosial." ;
-    schema:description "Single hit utama dari album tahun 2007 dengan riff gitar khas Lukman dan ketukan drum enerjik Reza." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:whyViralNow "Koreografi ikonis Dian Sastro di video musiknya di-remake berkali-kali di media sosial." ;
+    schema:description "Kolaborasi luar biasa Ariel dan Eross Candra yang menghasilkan melodi energik dan tak lekang oleh zaman." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1445985543469-433ecba62447?q=80&w=600&auto=format&fit=crop" ;
     ex:spotifyUrl "https://open.spotify.com/search/Menghapus%20Jejakmu%20Peterpan" .
 
-ex:song_mengenangmu a ex:Song, schema:MusicRecording ;
-    schema:name "Mengenangmu" ;
-    schema:byArtist "Kerispatih" ;
-    schema:inAlbum "Kenyataan Perasaan" ;
-    schema:datePublished 2007 ;
-    schema:genre "Pop Ballad" ;
-    ex:era "2000s" ;
-    ex:origin "Jakarta" ;
-    ex:whyViralNow "Kerap dibawakan kembali di panggung festival dan media sosial sebagai bukti kepiawaian Badai dalam menulis lirik cinta sedih." ;
-    schema:description "Dinyanyikan dengan penghayatan luar biasa oleh Sammy Simorangkir, menjadikannya salah satu lagu patah hati paling ikonik." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Mengenangmu%20Kerispatih" .
+ex:song_sobat a ex:Song, schema:MusicRecording ;
+    schema:name "Sobat" ;
+    schema:byArtist "Padi" ;
+    schema:composer "Piyu & Fadly" ;
+    ex:singer "Fadly" ;
+    ex:band "Padi" ;
+    schema:inAlbum "Lain Dunia" ;
+    schema:datePublished 1999 ;
+    schema:genre "Alternative Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu rock berkelas dengan raungan gitar Piyu dan vokal falsetto Fadly yang legendaris." ;
+    schema:description "Debut single Padi yang langsung menggebrak industri musik tanah air dengan kualitas musikalitas tinggi." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sobat%20Padi" .
 
-ex:song_laskar_pelangi a ex:Song, schema:MusicRecording ;
-    schema:name "Laskar Pelangi" ;
-    schema:byArtist "Nidji" ;
-    schema:inAlbum "OST Laskar Pelangi" ;
-    schema:datePublished 2008 ;
-    schema:genre "Pop Alternative" ;
-    ex:era "2000s" ;
-    ex:origin "Jakarta" ;
-    ex:whyViralNow "Lagu motivasi dan semangat hidup nomor 1 di Indonesia yang wajib diputar di sekolah, wisuda, dan acara inspiratif." ;
-    schema:description "Soundtrack resmi film legendaris Laskar Pelangi (2008) yang diadaptasi dari novel mahakarya Andrea Hirata." ;
+ex:song_kasih_tak_sampai a ex:Song, schema:MusicRecording ;
+    schema:name "Kasih Tak Sampai" ;
+    schema:byArtist "Padi" ;
+    schema:composer "Piyu" ;
+    ex:singer "Fadly" ;
+    ex:band "Padi" ;
+    schema:inAlbum "Sesuatu yang Tertunda" ;
+    schema:datePublished 2001 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu patah hati paling elegan yang selalu didengarkan saat mengenang cinta tak terwujud." ;
+    schema:description "Aransemen orkestrasi megah karya Erwin Gutawa dipadukan dengan penghayatan lirik mendalam dari Piyu." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kasih%20Tak%20Sampai%20Padi" .
+
+ex:song_menanti_sebuah_jawaban a ex:Song, schema:MusicRecording ;
+    schema:name "Menanti Sebuah Jawaban" ;
+    schema:byArtist "Padi" ;
+    schema:composer "Piyu" ;
+    ex:singer "Fadly" ;
+    ex:band "Padi" ;
+    schema:inAlbum "Tak Hanya Diam" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Soundtrack film Ungu Violet yang sering menjadi soundtrack rasa galau dalam hubungan asmara." ;
+    schema:description "Karya penuh emosi Padi yang menonjolkan kekuatan aransemen vokal Fadly." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1453090927415-5f45085b65c0?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Menanti%20Sebuah%20Jawaban%20Padi" .
+
+ex:song_11_januari a ex:Song, schema:MusicRecording ;
+    schema:name "11 Januari" ;
+    schema:byArtist "Gigi" ;
+    schema:composer "Armand Maulana, Dewa Budjana, Thomas, Hendy" ;
+    ex:singer "Armand Maulana" ;
+    ex:band "Gigi" ;
+    schema:inAlbum "Peace, Love & Respect" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Selalu viral setiap tanggal 11 Januari di lini masa media sosial sebagai perayaan cinta dan kesetiaan." ;
+    schema:description "Terinspirasi dari tanggal pernikahan Armand Maulana dan Dewi Gita, menjadi salah satu lagu cinta rock terlaris." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/11%20Januari%20Gigi" .
+
+ex:song_terbang a ex:Song, schema:MusicRecording ;
+    schema:name "Terbang" ;
+    schema:byArtist "Gigi" ;
+    schema:composer "Armand Maulana" ;
+    ex:singer "Armand Maulana" ;
+    ex:band "Gigi" ;
+    schema:inAlbum "Kilas Balik" ;
+    schema:datePublished 1999 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu dengan riff gitar enerjik Dewa Budjana yang membangkitkan nostalgia musik 90-an." ;
+    schema:description "Trek rock dinamis yang memperkokoh posisi Gigi sebagai band papan atas Indonesia." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Terbang%20Gigi" .
+
+ex:song_cantik a ex:Song, schema:MusicRecording ;
+    schema:name "Cantik" ;
+    schema:byArtist "Kahitna" ;
+    schema:composer "Yovie Widianto" ;
+    ex:singer "Hedi Yunus, Carlo Saba, Mario Ginanjar" ;
+    ex:band "Kahitna" ;
+    schema:inAlbum "Cantik" ;
+    schema:datePublished 1995 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lirik 'Cantik, bukan ku ingin mengganggumu' menjadi template rayuan romantis favorit di media sosial." ;
+    schema:description "Mahakarya pop jazz romantis ciptaan Yovie Widianto yang menjadi anthem pujian bagi kaum wanita." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cantik%20Kahitna" .
+
+ex:song_cerita_cinta a ex:Song, schema:MusicRecording ;
+    schema:name "Cerita Cinta" ;
+    schema:byArtist "Kahitna" ;
+    schema:composer "Yovie Widianto" ;
+    ex:singer "Hedi Yunus & Carlo Saba" ;
+    ex:band "Kahitna" ;
+    schema:inAlbum "Cerita Cinta" ;
+    schema:datePublished 1994 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Melodi manis khas 90-an yang selalu memikat penonton konser lintas generasi." ;
+    schema:description "Lagu debut studio Kahitna yang mengawali reputasi legendaris mereka di industri musik pop Indonesia." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cerita%20Cinta%20Kahitna" .
+
+ex:song_soulmate a ex:Song, schema:MusicRecording ;
+    schema:name "Soulmate" ;
+    schema:byArtist "Kahitna" ;
+    schema:composer "Yovie Widianto" ;
+    ex:singer "Hedi Yunus, Carlo Saba, Mario Ginanjar" ;
+    ex:band "Kahitna" ;
+    schema:inAlbum "Soulmate" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu patah hati romantis yang sering dicover penyanyi muda dan viral di TikTok." ;
+    schema:description "Harmonisasi vokal tiga pria andalan Kahitna dengan lirik merelakan pujaan hati." ;
     ex:coverUrl "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Laskar%20Pelangi%20Nidji" .
+    ex:spotifyUrl "https://open.spotify.com/search/Soulmate%20Kahitna" .
+
+ex:song_bendera a ex:Song, schema:MusicRecording ;
+    schema:name "Bendera" ;
+    schema:byArtist "Cokelat" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Kikan Namara" ;
+    ex:band "Cokelat" ;
+    schema:inAlbum "Rasa Baru" ;
+    schema:datePublished 2001 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu wajib perayaan HUT RI setiap bulan Agustus dan pertandingan timnas Indonesia." ;
+    schema:description "Lagu nasionalisme modern paling berenergi yang dinyanyikan Kikan dengan power vokal luar biasa." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bendera%20Cokelat" .
+
+ex:song_karma a ex:Song, schema:MusicRecording ;
+    schema:name "Karma" ;
+    schema:byArtist "Cokelat" ;
+    schema:composer "Kikan & Edwin" ;
+    ex:singer "Kikan Namara" ;
+    ex:band "Cokelat" ;
+    schema:inAlbum "Rasa Baru" ;
+    schema:datePublished 2001 ;
+    schema:genre "Alternative Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu amarah patah hati dengan intro distorsi gitar tajam yang sering jadi anthem balas dendam elegan." ;
+    schema:description "Salah satu trek rock alternatif wanita paling ikonik di awal dekade 2000-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Karma%20Cokelat" .
+
+ex:song_pelangi_di_matamu a ex:Song, schema:MusicRecording ;
+    schema:name "Pelangi di Matamu" ;
+    schema:byArtist "Jamrud" ;
+    schema:composer "Azis MS" ;
+    ex:singer "Krisyanto" ;
+    ex:band "Jamrud" ;
+    schema:inAlbum "Ningrat" ;
+    schema:datePublished 2000 ;
+    schema:genre "Slow Rock" ;
+    ex:origin "Cimahi" ;
+    ex:whyViralNow "Lagu slow rock pengakuan cinta yang pernah dinyanyikan Presiden SBY dan tetap populer di tongkrongan." ;
+    schema:description "Ballad romantis dari band cadas Jamrud yang membawa album Ningrat terjual lebih dari 2 juta keping." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Pelangi%20di%20Matamu%20Jamrud" .
+
+ex:song_surti_tejo a ex:Song, schema:MusicRecording ;
+    schema:name "Surti Tejo" ;
+    schema:byArtist "Jamrud" ;
+    schema:composer "Azis MS" ;
+    ex:singer "Krisyanto" ;
+    ex:band "Jamrud" ;
+    schema:inAlbum "Ningrat" ;
+    schema:datePublished 2000 ;
+    schema:genre "Comedy Rock" ;
+    ex:origin "Cimahi" ;
+    ex:whyViralNow "Lirik jenaka dan menggelitik tentang kepolosan desa dan gemerlap kota yang selalu mengundang tawa." ;
+    schema:description "Lagu satir sosial berbalut humor pedas ciri khas Jamrud." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Surti%20Tejo%20Jamrud" .
+
+ex:song_kala_cinta_menggoda a ex:Song, schema:MusicRecording ;
+    schema:name "Kala Cinta Menggoda" ;
+    schema:byArtist "Chrisye" ;
+    schema:composer "Guruh Soekarnoputra" ;
+    ex:singer "Chrisye" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Kala Cinta Menggoda" ;
+    schema:datePublished 1997 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Diremake oleh band NOAH menjadi versi ballad sedih yang trending nomor 1 di YouTube." ;
+    schema:description "Lagu pop ceria legendaris karya Guruh Soekarnoputra yang sukses menyabet banyak penghargaan BASF dan AMI Awards." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kala%20Cinta%20Menggoda%20Chrisye" .
+
+ex:song_andai_aku_bisa a ex:Song, schema:MusicRecording ;
+    schema:name "Andai Aku Bisa" ;
+    schema:byArtist "Chrisye" ;
+    schema:composer "Bebi Romeo & Ahmad Dhani" ;
+    ex:singer "Chrisye" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Konser Tur 2001" ;
+    schema:datePublished 2001 ;
+    schema:genre "Pop Ballad" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Sering dibawakan di panggung ajang pencarian bakat seperti Indonesian Idol." ;
+    schema:description "Sentuhan emosional Bebi Romeo dan Ahmad Dhani yang dibawakan sempurna oleh vokal emas Chrisye." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Andai%20Aku%20Bisa%20Chrisye" .
+
+ex:song_seperti_yang_kau_minta a ex:Song, schema:MusicRecording ;
+    schema:name "Seperti Yang Kau Minta" ;
+    schema:byArtist "Chrisye" ;
+    schema:composer "Pongki Barata" ;
+    ex:singer "Chrisye" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Dekade" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop Ballad" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu kerendahan hati dalam mencintai yang selalu abadi di playlist nostalgia Indonesia." ;
+    schema:description "Kolaborasi emas antara komposer Pongki Barata dan sang legenda Chrisye." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Seperti%20Yang%20Kau%20Minta%20Chrisye" .
+
+ex:song_jujur a ex:Song, schema:MusicRecording ;
+    schema:name "Jujur" ;
+    schema:byArtist "Radja" ;
+    schema:composer "Ian Kasela & Moldy" ;
+    ex:singer "Ian Kasela" ;
+    ex:band "Radja" ;
+    schema:inAlbum "Langkah Baru" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Melayu" ;
+    ex:origin "Banjarmasin" ;
+    ex:whyViralNow "Kacamata hitam Ian Kasela dan cengkok khas lagu ini viral abadi sebagai pop kultur Indonesia." ;
+    schema:description "Hits fenomenal yang mengantar Radja menjadi band paling dicari di seluruh pelosok negeri pada dekade 2000-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jujur%20Radja" .
+
+ex:song_yakin a ex:Song, schema:MusicRecording ;
+    schema:name "Yakin" ;
+    schema:byArtist "Radja" ;
+    schema:composer "Moldy" ;
+    ex:singer "Ian Kasela" ;
+    ex:band "Radja" ;
+    schema:inAlbum "Langkah Baru" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Banjarmasin" ;
+    ex:whyViralNow "Reff penuh nada tinggi yang sering dijadikan ajang uji vokal di sesi karaoke bersama teman." ;
+    schema:description "Single kedua album Langkah Baru yang menduduki puncak chart musik radio di Indonesia dan Malaysia." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Yakin%20Radja" .
+
+ex:song_kenangan_terindah a ex:Song, schema:MusicRecording ;
+    schema:name "Kenangan Terindah" ;
+    schema:byArtist "Samsons" ;
+    schema:composer "Irfan Aulia" ;
+    ex:singer "Bams" ;
+    ex:band "Samsons" ;
+    schema:inAlbum "Naluri Lelaki" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop Ballad" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu perpisahan sekolah dan wisuda paling legendaris yang tetap mengalirkan air mata haru." ;
+    schema:description "Balada megah dengan orkestra yang melahirkan popularitas luar biasa bagi grup musik Samsons." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kenangan%20Terindah%20Samsons" .
+
+ex:song_akhir_rasa_ini a ex:Song, schema:MusicRecording ;
+    schema:name "Akhir Rasa Ini" ;
+    schema:byArtist "Samsons" ;
+    schema:composer "Irfan Aulia" ;
+    ex:singer "Bams" ;
+    ex:band "Samsons" ;
+    schema:inAlbum "Naluri Lelaki" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop Ballad" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Intro piano melankolis yang langsung menciptakan suasana syahdu bagi pendengar setia musik 2000-an." ;
+    schema:description "Trek balada penuh penghayatan tentang titik akhir sebuah hubungan asmara." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Akhir%20Rasa%20Ini%20Samsons" .
 
 ex:song_cinta_ini_membunuhku a ex:Song, schema:MusicRecording ;
     schema:name "Cinta Ini Membunuhku" ;
     schema:byArtist "D'Masiv" ;
+    schema:composer "Rian Ekky Pradipta" ;
+    ex:singer "Rian Ekky Pradipta" ;
+    ex:band "D'Masiv" ;
     schema:inAlbum "Perubahan" ;
     schema:datePublished 2008 ;
     schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
     ex:origin "Jakarta" ;
-    ex:whyViralNow "Lirik dramatis 'Kau hancurkan hatiku...' menjadi sound viral untuk video patah hati di TikTok dan Reels." ;
-    schema:description "Debut gemilang D'Masiv setelah menjuarai festival musik nasional, meraih triple platinum dalam waktu singkat." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop" ;
+    ex:whyViralNow "Lagu kebangsaan anak galau era 2008 yang sampai saat ini jadi anthem wajib saat nongkrong malam." ;
+    schema:description "Debut gemilang D'Masiv setelah menjuarai festival musik nasional, meraih popularitas instan di tanah air." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1453090927415-5f45085b65c0?q=80&w=600&auto=format&fit=crop" ;
     ex:spotifyUrl "https://open.spotify.com/search/Cinta%20Ini%20Membunuhku%20D'Masiv" .
+
+ex:song_jangan_menyerah a ex:Song, schema:MusicRecording ;
+    schema:name "Jangan Menyerah" ;
+    schema:byArtist "D'Masiv" ;
+    schema:composer "Rian Ekky Pradipta" ;
+    ex:singer "Rian Ekky Pradipta" ;
+    ex:band "D'Masiv" ;
+    schema:inAlbum "Special Edition" ;
+    schema:datePublished 2009 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lirik 'Syukuri apa yang ada, hidup adalah anugerah' menjadi kutipan motivasi paling terkenal di Indonesia." ;
+    schema:description "Lagu bertema kemanusiaan dan kepasrahan positif yang menginspirasi jutaan masyarakat." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jangan%20Menyerah%20D'Masiv" .
+
+ex:song_demi_waktu a ex:Song, schema:MusicRecording ;
+    schema:name "Demi Waktu" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda Ungu" ;
+    ex:singer "Pasha Ungu" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Melayang" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop Melayu" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Melodi yang sangat catchy dan lirik cinta segitiga yang meledak di seluruh Asia Tenggara." ;
+    schema:description "Single terobosan yang mengubah Ungu dari band biasa menjadi raksasa musik pop tanah air." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Demi%20Waktu%20Ungu" .
+
+ex:song_kekasih_gelapku a ex:Song, schema:MusicRecording ;
+    schema:name "Kekasih Gelapku" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda Ungu" ;
+    ex:singer "Pasha Ungu" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Untukmu Selamanya" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Soundtrack wajib drama romantis dan sering dipakai untuk sound video POV hubungan rahasia." ;
+    schema:description "Lagu penuh emosi gubahan Enda Ungu yang sukses merajai chart musik tanah air." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kekasih%20Gelapku%20Ungu" .
+
+ex:song_teman_tapi_mesra a ex:Song, schema:MusicRecording ;
+    schema:name "Teman Tapi Mesra" ;
+    schema:byArtist "Ratu" ;
+    schema:composer "Maia Estianty" ;
+    ex:singer "Mulan Jameela & Maia Estianty" ;
+    ex:band "Ratu" ;
+    schema:inAlbum "Ratu & Friends" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Menciptakan singkatan populer 'TTM' dalam kamus gaul Indonesia dan dicover band luar negeri seperti Ladylike." ;
+    schema:description "Single fenomenal duo Maia dan Mulan Jameela yang mendominasi radio dan televisi selama bertahun-tahun." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Teman%20Tapi%20Mesra%20Ratu" .
+
+ex:song_lelaki_buaya_darat a ex:Song, schema:MusicRecording ;
+    schema:name "Lelaki Buaya Darat" ;
+    schema:byArtist "Ratu" ;
+    schema:composer "Maia Estianty" ;
+    ex:singer "Mulan Jameela & Maia Estianty" ;
+    ex:band "Ratu" ;
+    schema:inAlbum "No. Satu" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Istilah satire untuk pria hidung belang yang terus relevan dan sering jadi sound komedi perempuan di media sosial." ;
+    schema:description "Tembang pop rock enerjik yang mempertegas dominasi duo Ratu di puncak industri musik tanah air." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Lelaki%20Buaya%20Darat%20Ratu" .
+
+ex:song_mobil_balap a ex:Song, schema:MusicRecording ;
+    schema:name "Mobil Balap" ;
+    schema:byArtist "Naif" ;
+    schema:composer "David Bayu, Emil, Pepeng, Jarwo" ;
+    ex:singer "David Bayu" ;
+    ex:band "Naif" ;
+    schema:inAlbum "Naif" ;
+    schema:datePublished 1998 ;
+    schema:genre "Retro Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu retro ceria yang sering jadi sound berkendara sore hari dan konten otomotif anak muda." ;
+    schema:description "Debut single legendaris Naif dengan sentuhan musik 70-an yang fresh di tengah gelombang rock 90-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Mobil%20Balap%20Naif" .
+
+ex:song_karena_kamu_cuma_satu a ex:Song, schema:MusicRecording ;
+    schema:name "Karena Kamu Cuma Satu" ;
+    schema:byArtist "Naif" ;
+    schema:composer "David Bayu & Emil" ;
+    ex:singer "David Bayu" ;
+    ex:band "Naif" ;
+    schema:inAlbum "Planet Cinta" ;
+    schema:datePublished 2010 ;
+    schema:genre "Retro Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu gombalan tulus yang sangat sering dipakai untuk backsound video pasangan kekasih di TikTok." ;
+    schema:description "Sentuhan retro romantis yang sangat khas dari grup musik Naif di album Planet Cinta." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Karena%20Kamu%20Cuma%20Satu%20Naif" .
+
+ex:song_kamu_ngga_sendirian a ex:Song, schema:MusicRecording ;
+    schema:name "Kamu Ngga Sendirian" ;
+    schema:byArtist "Tipe-X" ;
+    schema:composer "Tresno Riadi" ;
+    ex:singer "Tresno Riadi" ;
+    ex:band "Tipe-X" ;
+    schema:inAlbum "Super Surprise" ;
+    schema:datePublished 2003 ;
+    schema:genre "Ska Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu penyemangat tongkrongan yang selalu membuat satu stadion melompat dan berdendang gembira." ;
+    schema:description "Anthem ska Indonesia paling populer yang membawa pesan persahabatan dan dukungan moril." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kamu%20Ngga%20Sendirian%20Tipe%20X" .
+
+ex:song_salam_rindu a ex:Song, schema:MusicRecording ;
+    schema:name "Salam Rindu" ;
+    schema:byArtist "Tipe-X" ;
+    schema:composer "Tresno Riadi" ;
+    ex:singer "Tresno Riadi" ;
+    ex:band "Tipe-X" ;
+    schema:inAlbum "Mereka Tak Pernah Mengerti" ;
+    schema:datePublished 2001 ;
+    schema:genre "Ska Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu rindu dengan irama ceria yang wajib dimainkan di panggung pentas seni (pensi) sekolah hingga sekarang." ;
+    schema:description "Irama ska manis berpadu tiupan brass section yang membuat pendengar bergoyang riang." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Salam%20Rindu%20Tipe%20X" .
+
+ex:song_ruang_rindu a ex:Song, schema:MusicRecording ;
+    schema:name "Ruang Rindu" ;
+    schema:byArtist "Letto" ;
+    schema:composer "Noe Letto" ;
+    ex:singer "Noe Letto" ;
+    ex:band "Letto" ;
+    schema:inAlbum "Truth, Cry, and Lie" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop Akustik" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lirik puitis sarat makna spiritual yang sering dijadikan backsound saat senja dan momen hening refleksi." ;
+    schema:description "Debut magis Letto dengan nuansa akustik lembut yang menyentuh hati jutaan pendengar." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Ruang%20Rindu%20Letto" .
+
+ex:song_sandaran_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Sandaran Hati" ;
+    schema:byArtist "Letto" ;
+    schema:composer "Noe Letto" ;
+    ex:singer "Noe Letto" ;
+    ex:band "Letto" ;
+    schema:inAlbum "Truth, Cry, and Lie" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop Akustik" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu pembuka sinetron religi dan ost yang selalu diputar kembali saat bulan Ramadan dan nostalgia cinta." ;
+    schema:description "Lagu penuh kepasrahan kepada Sang Pencipta dengan vokal khas Noe anak budayawan Cak Nun." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sandaran%20Hati%20Letto" .
+
+ex:song_karena_wanita a ex:Song, schema:MusicRecording ;
+    schema:name "Karena Wanita (Ingin Dimengerti)" ;
+    schema:byArtist "Ada Band" ;
+    schema:composer "Krishna Balagita & Donnie Sibarani" ;
+    ex:singer "Donnie Sibarani" ;
+    ex:band "Ada Band" ;
+    schema:inAlbum "Heaven of Love" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Kutipan liriknya menjadi panduan universal hubungan pria-wanita di Indonesia." ;
+    schema:description "Balada romantis dengan permainan piano Krishna Balagita dan vokal empuk Donnie Sibarani." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Karena%20Wanita%20Ada%20Band" .
+
+ex:song_manusia_bodoh a ex:Song, schema:MusicRecording ;
+    schema:name "Manusia Bodoh" ;
+    schema:byArtist "Ada Band" ;
+    schema:composer "Krishna Balagita & Donnie Sibarani" ;
+    ex:singer "Donnie Sibarani" ;
+    ex:band "Ada Band" ;
+    schema:inAlbum "Heaven of Love" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu ratapan korban cinta buta yang masih sering diputar saat sedang merenungi hubungan toxic." ;
+    schema:description "Single dengan aransemen orkestrasi mewah yang melambungkan popularitas Ada Band." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Manusia%20Bodoh%20Ada%20Band" .
+
+ex:song_beraksi a ex:Song, schema:MusicRecording ;
+    schema:name "Beraksi" ;
+    schema:byArtist "Kotak" ;
+    schema:composer "Cella Kotak" ;
+    ex:singer "Tantri Syalindri" ;
+    ex:band "Kotak" ;
+    schema:inAlbum "Kotak Kedua" ;
+    schema:datePublished 2008 ;
+    schema:genre "Hard Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Riff gitar cadas dan pekikan suara serak basah Tantri yang selalu membakar adrenalin arena konser." ;
+    schema:description "Lagu rock keras wanita paling bertenaga yang menjadi identitas kebesaran band Kotak." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Beraksi%20Kotak" .
+
+ex:song_pelan_pelan_saja a ex:Song, schema:MusicRecording ;
+    schema:name "Pelan-Pelan Saja" ;
+    schema:byArtist "Kotak" ;
+    schema:composer "Dewiq & Pay Burman" ;
+    ex:singer "Tantri Syalindri" ;
+    ex:band "Kotak" ;
+    schema:inAlbum "Energi" ;
+    schema:datePublished 2010 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu pelepasan cinta secara terhormat yang sangat sering dipakai untuk konten perpisahan tenang di media sosial." ;
+    schema:description "Balada rock karya duet pencipta lagu legendaris Dewiq dan Pay yang dibawakan penuh penjiwaan oleh Tantri." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Pelan%20Pelan%20Saja%20Kotak" .
+
+ex:song_saat_kau_pergi a ex:Song, schema:MusicRecording ;
+    schema:name "Saat Kau Pergi" ;
+    schema:byArtist "Vagetoz" ;
+    schema:composer "Teguh Permana" ;
+    ex:singer "Teguh Permana" ;
+    ex:band "Vagetoz" ;
+    schema:inAlbum "Sesuatu yang Beda" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop Melayu" ;
+    ex:origin "Cisaat, Sukabumi" ;
+    ex:whyViralNow "Nada tinggi falsetto Teguh pada bagian reffrain viral kembali di aplikasi video pendek TikTok." ;
+    schema:description "Tembang pop melayu romantis yang merajai panggung musik Indonesia pada akhir dekade 2000-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Saat%20Kau%20Pergi%20Vagetoz" .
+
+ex:song_tentang_aku_kau_dan_dia a ex:Song, schema:MusicRecording ;
+    schema:name "Tentang Aku, Kau dan Dia" ;
+    schema:byArtist "Kangen Band" ;
+    schema:composer "Dodhy Kangen" ;
+    ex:singer "Andika Mahesa" ;
+    ex:band "Kangen Band" ;
+    schema:inAlbum "Tentang Aku, Kau, dan Dia" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop Melayu" ;
+    ex:origin "Lampung" ;
+    ex:whyViralNow "Diputar di festival musik indie & pop modern sebagai bukti kebangkitan apresiasi musik pop melayu nusantara." ;
+    schema:description "Fenomena musik rakyat Indonesia yang meledak dari lapak kaset bajakan hingga ke panggung televisi nasional." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1453090927415-5f45085b65c0?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tentang%20Aku%20Kau%20dan%20Dia%20Kangen%20Band" .
+
+ex:song_dik a ex:Song, schema:MusicRecording ;
+    schema:name "Dik" ;
+    schema:byArtist "Wali" ;
+    schema:composer "Apoy Wali" ;
+    ex:singer "Faank Wali" ;
+    ex:band "Wali" ;
+    schema:inAlbum "Orang Bilang" ;
+    schema:datePublished 2008 ;
+    schema:genre "Pop Melayu" ;
+    ex:origin "Tangerang Selatan" ;
+    ex:whyViralNow "Lagu lamaran sederhana dan merakyat yang sering diputar di hajatan pernikahan Indonesia." ;
+    schema:description "Single terobosan Wali yang mencatatkan rekor download Ring Back Tone (RBT) puluhan juta pengguna ponsel." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Dik%20Wali" .
 
 ex:song_saat_terakhir a ex:Song, schema:MusicRecording ;
     schema:name "Saat Terakhir" ;
     schema:byArtist "ST12" ;
+    schema:composer "Charly van Houten" ;
+    ex:singer "Charly van Houten" ;
+    ex:band "ST12" ;
     schema:inAlbum "P.U.S.P.A" ;
     schema:datePublished 2008 ;
     schema:genre "Pop Melayu" ;
-    ex:era "2000s" ;
     ex:origin "Bandung" ;
-    ex:whyViralNow "Lagu perpisahan emosional yang masih sering diputar di hari-hari kehilangan dan konten kenangan orang terkasih." ;
-    schema:description "Ditulis Charly van Houten untuk mengenang seorang sahabat yang meninggal dunia, menyentuh hati jutaan pendengar di Indonesia dan Malaysia." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:whyViralNow "Diciptakan untuk mengenang mendiang sahabat, lagu ini selalu memicu haru air mata saat mengenang kepergian orang tersayang." ;
+    schema:description "Karya paling monumental dari Charly van Houten dan ST12 yang memuncaki seluruh chart musik tanah air." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop" ;
     ex:spotifyUrl "https://open.spotify.com/search/Saat%20Terakhir%20ST12" .
 
-ex:song_kisah_cintaku a ex:Song, schema:MusicRecording ;
-    schema:name "Kisah Cintaku" ;
-    schema:byArtist "Peterpan" ;
-    schema:inAlbum "Sebuah Nama Sebuah Cerita" ;
-    schema:datePublished 2008 ;
-    schema:genre "Pop Rock" ;
-    ex:era "2000s" ;
-    ex:origin "Bandung" ;
-    ex:whyViralNow "Bentuk penghormatan terbaik kepada Chrisye yang berhasil menghubungkan generasi 80-an dengan generasi milenial." ;
-    schema:description "Aransemen ulang megah lagu legendaris Chrisye oleh Peterpan pada tahun 2008 sebelum pergantian nama menjadi NOAH." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Kisah%20Cintaku%20Peterpan" .
-
-ex:song_tak_ada_logika a ex:Song, schema:MusicRecording ;
-    schema:name "Tak Ada Logika" ;
-    schema:byArtist "Agnes Monica" ;
-    schema:inAlbum "Whaddup A'.. ?!" ;
+ex:song_kejujuran_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Kejujuran Hati" ;
+    schema:byArtist "Kerispatih" ;
+    schema:composer "Badai Kerispatih" ;
+    ex:singer "Sammy Simorangkir" ;
+    ex:band "Kerispatih" ;
+    schema:inAlbum "Kejujuran Hati" ;
     schema:datePublished 2005 ;
-    schema:genre "Dance Pop / R&B" ;
-    ex:era "2000s" ;
+    schema:genre "Pop Ballad" ;
     ex:origin "Jakarta" ;
-    ex:whyViralNow "Koreografi legendaris Agnes Monica yang kerap dijadikan dance challenge dan parade nostalgia musik pop dance Indonesia." ;
-    schema:description "Lagu pelopor standar performa panggung dance pop modern di Indonesia dengan produksi audio kelas internasional." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Tak%20Ada%20Logika%20Agnes%20Monica" .
+    ex:whyViralNow "Kombinasi melodi grand piano Badai dan vokal luar biasa Sammy Simorangkir yang tak tergantikan." ;
+    schema:description "Debut gemilang Kerispatih yang mendefinisikan musik pop romantis berkelas di dekade 2000-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kejujuran%20Hati%20Kerispatih" .
 
-ex:song_resah_tanpamu a ex:Song, schema:MusicRecording ;
-    schema:name "Resah Tanpamu" ;
-    schema:byArtist "Anji feat. Titi Kamal" ;
-    schema:inAlbum "Koleksi Kolaborasi" ;
-    schema:datePublished 2010 ;
-    schema:genre "Pop" ;
-    ex:era "2000s" ;
+ex:song_demi_cinta a ex:Song, schema:MusicRecording ;
+    schema:name "Demi Cinta" ;
+    schema:byArtist "Kerispatih" ;
+    schema:composer "Badai Kerispatih" ;
+    ex:singer "Sammy Simorangkir" ;
+    ex:band "Kerispatih" ;
+    schema:inAlbum "Tak Lekang Oleh Waktu" ;
+    schema:datePublished 2008 ;
+    schema:genre "Pop Ballad" ;
     ex:origin "Jakarta" ;
-    ex:whyViralNow "Lagu duet romantis manis penutup dekade 2000-an yang masih sering diputar di radio dan acara pernikahan." ;
-    schema:description "Rilis tahun 2010, menandai akhir dari era emas transisi CD/kaset ke era musik digital di Indonesia." ;
-    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507124cd5371?q=80&w=600&auto=format&fit=crop" ;
-    ex:spotifyUrl "https://open.spotify.com/search/Resah%20Tanpamu%20Anji%20Titi%20Kamal" .
+    ex:whyViralNow "Lirik pengorbanan cinta tulus yang terus menjadi lagu wajib karaoke di mana-mana." ;
+    schema:description "Puncak kematangan bermusik Kerispatih dengan balutan string section yang begitu megah." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Demi%20Cinta%20Kerispatih" .
+
+ex:song_hati_yang_terpilih a ex:Song, schema:MusicRecording ;
+    schema:name "Hati Yang Terpilih" ;
+    schema:byArtist "Rossa" ;
+    schema:composer "Melly Goeslaw" ;
+    ex:singer "Rossa" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Hati Yang Terpilih" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop Ballad" ;
+    ex:origin "Sumedang" ;
+    ex:whyViralNow "Soundtrack sinetron legendaris yang mengukuhkan Rossa sebagai diva pop dan ratu soundtrack Indonesia." ;
+    schema:description "Lagu ciptaan Melly Goeslaw dengan penghayatan emosional tinggi khas Rossa." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Hati%20Yang%20Terpilih%20Rossa" .
+
+ex:song_januari a ex:Song, schema:MusicRecording ;
+    schema:name "Januari" ;
+    schema:byArtist "Glenn Fredly" ;
+    schema:composer "Glenn Fredly" ;
+    ex:singer "Glenn Fredly" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Selamat Pagi, Dunia!" ;
+    schema:datePublished 2002 ;
+    schema:genre "R&B / Soul" ;
+    ex:origin "Ambon" ;
+    ex:whyViralNow "Setiap bulan Januari, lagu ini diputar jutaan kali di radio, Spotify, dan media sosial." ;
+    schema:description "Mahakarya soul R&B Indonesia tentang perpisahan manis yang tak lekang oleh waktu." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Januari%20Glenn%20Fredly" .
+
+ex:song_akhir_cerita_cinta a ex:Song, schema:MusicRecording ;
+    schema:name "Akhir Cerita Cinta" ;
+    schema:byArtist "Glenn Fredly" ;
+    schema:composer "Glenn Fredly" ;
+    ex:singer "Glenn Fredly" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Selamat Pagi, Dunia!" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop Ballad" ;
+    ex:origin "Ambon" ;
+    ex:whyViralNow "Salah satu ballad paling menyayat hati yang selalu dinyanyikan dengan penuh penghayatan di konser musik." ;
+    schema:description "Karya cipta Glenn Fredly yang menunjukkan kejeniusan melodi dan kedalaman rasa vokalnya." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Akhir%20Cerita%20Cinta%20Glenn%20Fredly" .
+
+ex:song_ingat_ingat_lupa a ex:Song, schema:MusicRecording ;
+    schema:name "Ingat-Ingat Lupa" ;
+    schema:byArtist "Project Pop" ;
+    schema:composer "Yosi Mokalu" ;
+    ex:singer "Project Pop" ;
+    ex:band "Project Pop" ;
+    schema:inAlbum "Pop OK" ;
+    schema:datePublished 2003 ;
+    schema:genre "Pop Komedi" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu ceria penuh humor dengan tarian khas yang sering jadi sound parodi di TikTok." ;
+    schema:description "Single hits paling ikonik dari grup komedi musik legendaris Indonesia Project Pop." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Ingat%20Ingat%20Lupa%20Project%20Pop" .

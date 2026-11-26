@@ -1,107 +1,65 @@
 # IndoViral Music Search (1990 - 2010)
-### Mesin Pencari Musik Nostalgia Berbasis Web Semantik (RDF, SPARQL, & Apache Jena)
+### Mesin Pencari Musik Nostalgia Berbasis Web Semantik (RDF, SPARQL, & Apache Jena Fuseki)
 
-Aplikasi Web Semantik untuk pencarian dan penjelajahan lagu-lagu legendaris Indonesia (era 1990–2010) yang viral pada masanya dan masih sering hits hingga saat ini (misalnya di TikTok, Spotify, dan media sosial).
+Aplikasi Web Semantik untuk pencarian dan eksplorasi lagu-lagu legendaris Indonesia periode 1990–2010 yang viral pada masanya dan masih tetap hits hingga saat ini (misalnya di TikTok, Spotify, Reels, dan konser musik).
 
 ---
 
-## 🚀 Fitur Utama
-1. **Search Bar Dinamis**: Pencarian berdasarkan judul lagu, nama penyanyi/band, dan album.
-2. **Filter Era & Rentang Tahun**: Filter cepat Era 90-an (1990–1999) dan Era 2000-an (2000–2010).
-3. **Filter Genre Musik**: Pop, Rock, Slow Rock, Pop Melayu, Pop Dangdut, Ska Rock, Alternatif, Indie Pop, dll.
-4. **Live SPARQL Query Inspector**: Fitur interaktif untuk melihat dan menyalin query SPARQL 1.1 yang dibuat dan dieksekusi secara realtime.
-5. **Semantic Node Inspector (Triples RDF Viewer)**: Penampil relasi graf semantik per lagu (`Subject - Predicate - Object`) dan rekomendasi lagu terkait berdasarkan kesamaan relasi genre dalam graf.
-6. **Integrasi Link Streaming Spotify**: Membuka lagu langsung di Spotify.
-7. **Hybrid Fallback Mode**: Jika server Fuseki belum aktif, sistem otomatis beralih ke data fallback RDF sehingga aplikasi tetap dapat didemokan tanpa error.
+## 🚀 Fitur Unggulan
+1. **Katalog Terpadu 1990–2010**: Semua lagu dari tahun 1990 sampai 2010 digabung menjadi satu katalog lengkap (60 lagu legendaris), tanpa pemisahan tab tahun.
+2. **Pencarian Cerdas Toleran Typo (Fuzzy Search)**: Menggunakan algoritma **Levenshtein Distance & N-Gram Scoring**. Jika pengguna salah ketik (contoh: *"shela on 7"*, *"kngn dewa"*, *"terllu manis"*, *"peterpen"*), sistem tetap dapat menemukan lagu yang dimaksud.
+3. **Filter Berdasarkan Genre Musik**: Pilihan genre instan seperti *Pop Rock, Pop, Pop Melayu, Alternative Rock, Pop Ballad, Pop Romantis, Slow Rock, Ska Rock, Retro Pop, R&B / Soul, Hard Rock, Pop Komedi*.
+4. **Modal Detail Lagu Lengkap**:
+   - Judul Lagu & Album
+   - **Pencipta Lagu (Composer)**
+   - **Penyanyi / Vokalis (Singer)**
+   - **Band / Grup Musik**
+   - **Tahun Dibuat (1990 - 2010)**
+   - **Genre Musik & Kota Asal**
+   - **Kenapa Masih Viral & Hits Sekarang**
+   - **Pemutar Langsung di Spotify**
+5. **Dua Sistem Rekomendasi Terintegrasi**:
+   - 🎤 **Lagu dari Penyanyi / Band yang Sama**
+   - 🎸 **Rekomendasi Lagu Serupa dengan Genre yang Sama**
+   *(Dapat diklik langsung untuk berpindah ke detail lagu tersebut)*.
+6. **Inspector Triples RDF & Live SPARQL 1.1**:
+   - Melihat relasi semantik *Subject - Predicate - Object* per lagu.
+   - Modal Live SPARQL 1.1 Query untuk menyalin syntax query yang dieksekusi secara realtime.
+7. **Zero-Crash Hybrid Fallback**: Jika server Apache Jena Fuseki belum aktif, sistem otomatis beralih ke data RDF lokal sehingga demo tetap berjalan lancar.
 
 ---
 
 ## 🛠️ Arsitektur & Teknologi
-- **Frontend / Client**: Next.js (App Router), React 19, TypeScript, Tailwind CSS
-- **Semantic Triplestore**: Apache Jena Fuseki (`http://localhost:3030`)
-- **Dataset RDF**: Turtle (`.ttl`) menggunakan kosakata standar W3C & schema.org (`schema:MusicRecording`, `schema:byArtist`, `schema:inAlbum`, `schema:genre`, `schema:datePublished`, `ex:whyViralNow`, dll.)
-- **Query Language**: SPARQL 1.1 Protocol
+- **Frontend / Client**: Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS
+- **Triplestore SPARQL Endpoint**: Apache Jena Fuseki (`http://localhost:3030/nostalgia_music/sparql`)
+- **Dataset RDF**: Turtle (`data/songs.ttl`) dengan ontologi schema.org & W3C
+- **Algoritma Pencarian**: SPARQL 1.1 Protocol + Fuzzy Levenshtein Distance
 
 ---
 
-## 📦 Struktur Folder
-```
-tubes_web_semantik/
-├── app/
-│   ├── api/
-│   │   └── sparql/
-│   │       └── route.ts          # API Route proxy ke Apache Jena Fuseki
-│   ├── globals.css               # Styling global & tema dark modern
-│   ├── layout.tsx                # Root layout Next.js
-│   └── page.tsx                  # Halaman utama search engine & inspector
-├── data/
-│   └── songs.ttl                 # Dataset RDF 30 lagu viral Indonesia (1990-2010)
-├── lib/
-│   ├── fallback-data.ts          # Fallback dataset (zero-crash demo)
-│   ├── sparql.ts                 # Generator query SPARQL & fetch client
-│   └── types.ts                  # Definisi TypeScript Song & SPARQL binding
-├── package.json
-└── tsconfig.json
-```
+## 📦 Dataset RDF (`data/songs.ttl`)
+Dataset memuat 60 lagu karya musisi legendaris tanah air:
+- **Dewa 19, Sheila on 7, Slank, Peterpan, Padi, Gigi, Jamrud, Kahitna, Cokelat, Radja, Samsons, D'Masiv, Ungu, Ratu, Naif, Tipe-X, Letto, Ada Band, Kotak, Kerispatih, Vagetoz, Kangen Band, Wali, ST12, Chrisye, Glenn Fredly, Rossa, Project Pop**.
 
 ---
 
 ## ⚙️ Panduan Menjalankan
 
 ### 1. Menjalankan Apache Jena Fuseki
-1. Unduh dan ekstrak **Apache Jena Fuseki**.
-2. Jalankan server Fuseki:
-   ```bash
-   ./fuseki-server
-   ```
-   *(Secara default Fuseki berjalan di `http://localhost:3030`)*
-3. Buka browser ke `http://localhost:3030`.
+1. Masuk ke folder ekstrak Fuseki (contoh: `Downloads/apache-jena-fuseki-5.1.0/apache-jena-fuseki-5.1.0`).
+2. Klik 2x file **`fuseki-server`** (tipe *Windows Batch File*).
+3. Buka browser di [http://localhost:3030](http://localhost:3030).
 4. Klik **manage datasets** -> **new dataset**:
    - Dataset name: `nostalgia_music`
    - Dataset type: `Persistent (TDB2)` atau `In-memory`
-   - Klik **Create dataset**
-5. Masuk ke tab **upload data**, pilih file dataset:
-   - File: `data/songs.ttl`
+   - Klik **create dataset**.
+5. Di dataset `nostalgia_music`, buka tab **upload data**:
+   - Pilih file: `data/songs.ttl`
    - Klik **upload now**.
-6. Endpoint SPARQL siap diakses di:
-   ```
-   http://localhost:3030/nostalgia_music/sparql
-   ```
 
 ### 2. Menjalankan Aplikasi Next.js
-1. Pastikan dependensi sudah terinstall:
-   ```bash
-   npm install
-   ```
-2. Jalankan server development:
+1. Di terminal VS Code:
    ```bash
    npm run dev
    ```
-3. Buka browser di [http://localhost:3000](http://localhost:3000).
-
----
-
-## 📝 Contoh Query SPARQL
-Mencari lagu pop era 90-an yang viral kembali di media sosial:
-```sparql
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX schema: <http://schema.org/>
-PREFIX ex: <http://example.org/music#>
-
-SELECT ?id ?name ?artist ?album ?year ?genre ?whyViral ?coverUrl ?spotifyUrl
-WHERE {
-  ?s a schema:MusicRecording ;
-     schema:identifier ?id ;
-     schema:name ?name ;
-     schema:byArtist ?artist ;
-     schema:inAlbum ?album ;
-     schema:datePublished ?year ;
-     schema:genre ?genre ;
-     ex:whyViralNow ?whyViral ;
-     ex:coverUrl ?coverUrl ;
-     ex:spotifyUrl ?spotifyUrl ;
-     ex:era "90s" .
-  FILTER (REGEX(?genre, "Pop", "i"))
-}
-ORDER BY ?year
-```
+2. Buka browser di [http://localhost:3000](http://localhost:3000).
