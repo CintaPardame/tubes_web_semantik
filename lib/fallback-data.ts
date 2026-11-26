@@ -1,6 +1,8 @@
 import { Song } from './types';
+import { getArtistPhoto } from './artist-photos';
 
 export const FALLBACK_SONGS: Song[] = [
+  // --- SLANK ---
   {
     id: 'song_terlalu_manis',
     uri: 'http://indoviral.org/music#song_terlalu_manis',
@@ -11,13 +13,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Slank',
     album: 'Kampungan',
     year: 1991,
-    genre: 'Blues Rock',
+    genre: 'Rock',
     origin: 'Jakarta',
     whyViralNow: 'Lagu kebangsaan tongkrongan Indonesia yang selalu dinyanyikan bersama di konser dan kafe hingga saat ini.',
     description: 'Rilis tahun 1991 dari album Kampungan, menjadi salah satu lagu rock akustik paling abadi dalam sejarah musik Indonesia.',
-    coverUrl: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Slank'),
     spotifyUrl: 'https://open.spotify.com/search/Terlalu%20Manis%20Slank'
   },
+
+  // --- DEWA 19 ---
   {
     id: 'song_kangen',
     uri: 'http://indoviral.org/music#song_kangen',
@@ -28,11 +32,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Dewa 19',
     album: '19',
     year: 1992,
-    genre: 'Pop Rock',
+    genre: 'Slow',
     origin: 'Surabaya',
     whyViralNow: 'Sering dicover musisi lintas generasi dan menjadi lagu wajib karaoke bernuansa nostalgia cinta jarak jauh.',
     description: 'Debut mahakarya Ahmad Dhani bersama Ari Lasso tahun 1992 yang melambungkan nama Dewa 19 di kancah musik nasional.',
-    coverUrl: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Dewa 19'),
     spotifyUrl: 'https://open.spotify.com/search/Kangen%20Dewa%2019'
   },
   {
@@ -45,11 +49,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Dewa 19',
     album: 'Pandawa Lima',
     year: 1997,
-    genre: 'Pop Rock',
+    genre: 'Pop',
     origin: 'Surabaya',
     whyViralNow: 'Beat enerjik dan melodi ceria yang kerap dijadikan sound video pernikahan dan konten romantis di media sosial.',
     description: 'Salah satu hits terpopuler era vokalis Ari Lasso di album legendaris Pandawa Lima.',
-    coverUrl: 'https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Dewa 19'),
     spotifyUrl: 'https://open.spotify.com/search/Kamulah%20Satu%20Satunya%20Dewa%2019'
   },
   {
@@ -62,11 +66,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Dewa 19',
     album: 'Cintailah Cinta',
     year: 2002,
-    genre: 'Pop Rock',
+    genre: 'Slow',
     origin: 'Surabaya',
     whyViralNow: 'Lagu patah hati nasional nomor satu yang viral abadi di TikTok dan festival musik.',
     description: 'Diciptakan Ahmad Dhani mengisahkan cinta tak terbalas, dibawakan Once Mekel dengan vokal penuh penghayatan.',
-    coverUrl: 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Dewa 19'),
     spotifyUrl: 'https://open.spotify.com/search/Pupus%20Dewa%2019'
   },
   {
@@ -79,11 +83,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Dewa 19',
     album: 'Bintang Lima',
     year: 2000,
-    genre: 'Pop Rock',
+    genre: 'Romantis',
     origin: 'Surabaya',
     whyViralNow: "Potongan lirik 'Aku bisa membuatmu jatuh cinta kepadaku' trending di jutaan video Reels dan TikTok.",
     description: 'Trek legendaris dari album Bintang Lima (2000) yang terjual jutaan keping kopi.',
-    coverUrl: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Dewa 19'),
     spotifyUrl: 'https://open.spotify.com/search/Risalah%20Hati%20Dewa%2019'
   },
   {
@@ -96,13 +100,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Dewa 19',
     album: 'Bintang Lima',
     year: 2000,
-    genre: 'Pop Rock',
+    genre: 'Rock',
     origin: 'Surabaya',
     whyViralNow: 'Intro bassline dan drum yang ikonik, selalu membakar semangat ribuan penonton festival musik modern.',
     description: 'Lagu anthemic pembuka konser Dewa 19 yang tak pernah lekang oleh waktu.',
-    coverUrl: 'https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Dewa 19'),
     spotifyUrl: 'https://open.spotify.com/search/Separuh%20Nafas%20Dewa%2019'
   },
+
+  // --- SHEILA ON 7 ---
   {
     id: 'song_dan',
     uri: 'http://indoviral.org/music#song_dan',
@@ -113,11 +119,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Sheila on 7',
     album: 'Sheila on 7',
     year: 1999,
-    genre: 'Pop Rock',
+    genre: 'Slow',
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu penyesalan cinta paling ikonik 90-an yang selalu dinyanyikan serempak di setiap festival musik.',
     description: 'Single fenomenal ciptaan Eross Candra yang meledakkan penjualan album debut Sheila on 7 hingga lebih dari 1 juta keping.',
-    coverUrl: 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Sheila on 7'),
     spotifyUrl: 'https://open.spotify.com/search/Dan%20Sheila%20on%207'
   },
   {
@@ -130,11 +136,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Sheila on 7',
     album: 'Sheila on 7',
     year: 1999,
-    genre: 'Pop Rock',
+    genre: 'Pop',
     origin: 'Yogyakarta',
     whyViralNow: 'Soundtrack era sinetron Lupus Millenia yang selalu memicu gelombang nostalgia persahabatan anak muda.',
     description: 'Single awal Sheila on 7 dengan progresi kord ceria dan lirik persahabatan remaja.',
-    coverUrl: 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Sheila on 7'),
     spotifyUrl: 'https://open.spotify.com/search/Kita%20Sheila%20on%207'
   },
   {
@@ -147,11 +153,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Sheila on 7',
     album: 'Kisah Klasik Untuk Masa Depan',
     year: 2000,
-    genre: 'Pop Rock',
+    genre: 'Pop',
     origin: 'Yogyakarta',
     whyViralNow: 'Menciptakan fenomena budaya istilah Sephia (kekasih gelap) dan urban legend misterius yang ramai dibahas.',
     description: 'Lagu mega-hits tahun 2000 yang meraih banyak penghargaan musik Indonesia dan Asia Tenggara.',
-    coverUrl: 'https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Sheila on 7'),
     spotifyUrl: 'https://open.spotify.com/search/Sephia%20Sheila%20on%207'
   },
   {
@@ -164,11 +170,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Sheila on 7',
     album: '07 Des',
     year: 2002,
-    genre: 'Pop',
+    genre: 'Romantis',
     origin: 'Yogyakarta',
     whyViralNow: 'Sering dijadikan backsound video romantis dan cover akustik di YouTube dan TikTok.',
     description: 'Karya cerdas Eross Candra dengan ritme catchy dan lirik pencarian kepastian cinta.',
-    coverUrl: 'https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Sheila on 7'),
     spotifyUrl: 'https://open.spotify.com/search/Seberapa%20Pantas%20Sheila%20on%207'
   },
   {
@@ -181,13 +187,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Sheila on 7',
     album: '07 Des / OST 30 Hari Mencari Cinta',
     year: 2003,
-    genre: 'Pop Rock',
+    genre: 'Rock',
     origin: 'Yogyakarta',
     whyViralNow: 'Soundtrack film 30 Hari Mencari Cinta yang sering diputar saat event kelulusan dan reuni.',
     description: 'Tembang pembakar semangat kaum muda dengan melodi gitar energik khas Eross Candra.',
-    coverUrl: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Sheila on 7'),
     spotifyUrl: 'https://open.spotify.com/search/Melompat%20Lebih%20Tinggi%20Sheila%20on%207'
   },
+
+  // --- PETERPAN ---
   {
     id: 'song_mungkin_nanti',
     uri: 'http://indoviral.org/music#song_mungkin_nanti',
@@ -198,11 +206,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Peterpan',
     album: 'Bintang di Surga',
     year: 2004,
-    genre: 'Alternative Rock',
+    genre: 'Rock',
     origin: 'Bandung',
     whyViralNow: 'Lagu legendaris yang viral kembali dalam versi aransemen akustik dan versi bahasa Jepang oleh Ariel.',
     description: 'Lagu dari album Bintang di Surga yang memecahkan rekor penjualan album fisik lebih dari 3 juta keping.',
-    coverUrl: 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Peterpan'),
     spotifyUrl: 'https://open.spotify.com/search/Mungkin%20Nanti%20Peterpan'
   },
   {
@@ -215,11 +223,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Peterpan',
     album: 'Bintang di Surga',
     year: 2004,
-    genre: 'Pop Rock',
+    genre: 'Pop',
     origin: 'Bandung',
     whyViralNow: 'Ketukan drum intro yang sangat khas langsung dikenali dalam 1 detik oleh semua generasi.',
     description: 'Single utama dari album fenomenal Bintang di Surga yang menguasai tangga lagu radio dan televisi berbulan-bulan.',
-    coverUrl: 'https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Peterpan'),
     spotifyUrl: 'https://open.spotify.com/search/Ada%20Apa%20Denganmu%20Peterpan'
   },
   {
@@ -232,11 +240,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Peterpan',
     album: 'Taman Langit',
     year: 2003,
-    genre: 'Pop',
+    genre: 'Slow',
     origin: 'Bandung',
     whyViralNow: 'Memicu tren viral berjalan di trotoar seperti video klip aslinya di TikTok oleh ribuan warganet dan selebriti.',
     description: 'Ballad emosional dari album Taman Langit ciptaan Ariel yang tetap digemari lintas usia.',
-    coverUrl: 'https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Peterpan'),
     spotifyUrl: 'https://open.spotify.com/search/Yang%20Terdalam%20Peterpan'
   },
   {
@@ -249,13 +257,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Peterpan',
     album: 'Hari yang Cerah',
     year: 2007,
-    genre: 'Pop Rock',
+    genre: 'Pop',
     origin: 'Bandung',
     whyViralNow: 'Koreografi ikonis Dian Sastro di video musiknya di-remake berkali-kali di media sosial.',
     description: 'Kolaborasi luar biasa Ariel dan Eross Candra yang menghasilkan melodi energik dan tak lekang oleh zaman.',
-    coverUrl: 'https://images.unsplash.com/photo-1445985543469-433ecba62447?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Peterpan'),
     spotifyUrl: 'https://open.spotify.com/search/Menghapus%20Jejakmu%20Peterpan'
   },
+
+  // --- PADI ---
   {
     id: 'song_sobat',
     uri: 'http://indoviral.org/music#song_sobat',
@@ -266,11 +276,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Padi',
     album: 'Lain Dunia',
     year: 1999,
-    genre: 'Alternative Rock',
+    genre: 'Rock',
     origin: 'Surabaya',
     whyViralNow: 'Lagu rock berkelas dengan raungan gitar Piyu dan vokal falsetto Fadly yang legendaris.',
     description: 'Debut single Padi yang langsung menggebrak industri musik tanah air dengan kualitas musikalitas tinggi.',
-    coverUrl: 'https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Padi'),
     spotifyUrl: 'https://open.spotify.com/search/Sobat%20Padi'
   },
   {
@@ -283,11 +293,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Padi',
     album: 'Sesuatu yang Tertunda',
     year: 2001,
-    genre: 'Pop Rock',
+    genre: 'Slow',
     origin: 'Surabaya',
     whyViralNow: 'Lagu patah hati paling elegan yang selalu didengarkan saat mengenang cinta tak terwujud.',
     description: 'Aransemen orkestrasi megah karya Erwin Gutawa dipadukan dengan penghayatan lirik mendalam dari Piyu.',
-    coverUrl: 'https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Padi'),
     spotifyUrl: 'https://open.spotify.com/search/Kasih%20Tak%20Sampai%20Padi'
   },
   {
@@ -300,13 +310,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Padi',
     album: 'Tak Hanya Diam',
     year: 2005,
-    genre: 'Pop Rock',
+    genre: 'Romantis',
     origin: 'Surabaya',
     whyViralNow: 'Soundtrack film Ungu Violet yang sering menjadi soundtrack rasa galau dalam hubungan asmara.',
     description: 'Karya penuh emosi Padi yang menonjolkan kekuatan aransemen vokal Fadly.',
-    coverUrl: 'https://images.unsplash.com/photo-1453090927415-5f45085b65c0?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Padi'),
     spotifyUrl: 'https://open.spotify.com/search/Menanti%20Sebuah%20Jawaban%20Padi'
   },
+
+  // --- GIGI ---
   {
     id: 'song_11_januari',
     uri: 'http://indoviral.org/music#song_11_januari',
@@ -317,11 +329,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Gigi',
     album: 'Peace, Love & Respect',
     year: 2007,
-    genre: 'Pop Rock',
+    genre: 'Romantis',
     origin: 'Bandung',
     whyViralNow: 'Selalu viral setiap tanggal 11 Januari di lini masa media sosial sebagai perayaan cinta dan kesetiaan.',
     description: 'Terinspirasi dari tanggal pernikahan Armand Maulana dan Dewi Gita, menjadi salah satu lagu cinta rock terlaris.',
-    coverUrl: 'https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Gigi'),
     spotifyUrl: 'https://open.spotify.com/search/11%20Januari%20Gigi'
   },
   {
@@ -334,13 +346,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Gigi',
     album: 'Kilas Balik',
     year: 1999,
-    genre: 'Pop Rock',
+    genre: 'Rock',
     origin: 'Bandung',
     whyViralNow: 'Lagu dengan riff gitar enerjik Dewa Budjana yang membangkitkan nostalgia musik 90-an.',
     description: 'Trek rock dinamis yang memperkokoh posisi Gigi sebagai band papan atas Indonesia.',
-    coverUrl: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Gigi'),
     spotifyUrl: 'https://open.spotify.com/search/Terbang%20Gigi'
   },
+
+  // --- KAHITNA ---
   {
     id: 'song_cantik',
     uri: 'http://indoviral.org/music#song_cantik',
@@ -351,11 +365,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Kahitna',
     album: 'Cantik',
     year: 1995,
-    genre: 'Pop Romantis',
+    genre: 'Romantis',
     origin: 'Bandung',
     whyViralNow: "Lirik 'Cantik, bukan ku ingin mengganggumu' menjadi template rayuan romantis favorit di media sosial.",
     description: 'Mahakarya pop jazz romantis ciptaan Yovie Widianto yang menjadi anthem pujian bagi kaum wanita.',
-    coverUrl: 'https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Kahitna'),
     spotifyUrl: 'https://open.spotify.com/search/Cantik%20Kahitna'
   },
   {
@@ -368,11 +382,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Kahitna',
     album: 'Cerita Cinta',
     year: 1994,
-    genre: 'Pop Romantis',
+    genre: 'Romantis',
     origin: 'Bandung',
     whyViralNow: 'Melodi manis khas 90-an yang selalu memikat penonton konser lintas generasi.',
     description: 'Lagu debut studio Kahitna yang mengawali reputasi legendaris mereka di industri musik pop Indonesia.',
-    coverUrl: 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Kahitna'),
     spotifyUrl: 'https://open.spotify.com/search/Cerita%20Cinta%20Kahitna'
   },
   {
@@ -385,13 +399,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Kahitna',
     album: 'Soulmate',
     year: 2006,
-    genre: 'Pop Romantis',
+    genre: 'Slow',
     origin: 'Bandung',
     whyViralNow: 'Lagu patah hati romantis yang sering dicover penyanyi muda dan viral di TikTok.',
     description: 'Harmonisasi vokal tiga pria andalan Kahitna dengan lirik merelakan pujaan hati.',
-    coverUrl: 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Kahitna'),
     spotifyUrl: 'https://open.spotify.com/search/Soulmate%20Kahitna'
   },
+
+  // --- COKELAT ---
   {
     id: 'song_bendera',
     uri: 'http://indoviral.org/music#song_bendera',
@@ -402,11 +418,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Cokelat',
     album: 'Rasa Baru',
     year: 2001,
-    genre: 'Pop Rock',
+    genre: 'Rock',
     origin: 'Bandung',
     whyViralNow: 'Lagu wajib perayaan HUT RI setiap bulan Agustus dan pertandingan timnas Indonesia.',
     description: 'Lagu nasionalisme modern paling berenergi yang dinyanyikan Kikan dengan power vokal luar biasa.',
-    coverUrl: 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Cokelat'),
     spotifyUrl: 'https://open.spotify.com/search/Bendera%20Cokelat'
   },
   {
@@ -419,13 +435,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Cokelat',
     album: 'Rasa Baru',
     year: 2001,
-    genre: 'Alternative Rock',
+    genre: 'Rock',
     origin: 'Bandung',
     whyViralNow: 'Lagu amarah patah hati dengan intro distorsi gitar tajam yang sering jadi anthem balas dendam elegan.',
     description: 'Salah satu trek rock alternatif wanita paling ikonik di awal dekade 2000-an.',
-    coverUrl: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Cokelat'),
     spotifyUrl: 'https://open.spotify.com/search/Karma%20Cokelat'
   },
+
+  // --- JAMRUD ---
   {
     id: 'song_pelangi_di_matamu',
     uri: 'http://indoviral.org/music#song_pelangi_di_matamu',
@@ -436,11 +454,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Jamrud',
     album: 'Ningrat',
     year: 2000,
-    genre: 'Slow Rock',
+    genre: 'Slow',
     origin: 'Cimahi',
     whyViralNow: 'Lagu slow rock pengakuan cinta yang pernah dinyanyikan Presiden SBY dan tetap populer di tongkrongan.',
     description: 'Ballad romantis dari band cadas Jamrud yang membawa album Ningrat terjual lebih dari 2 juta keping.',
-    coverUrl: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Jamrud'),
     spotifyUrl: 'https://open.spotify.com/search/Pelangi%20di%20Matamu%20Jamrud'
   },
   {
@@ -453,13 +471,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Jamrud',
     album: 'Ningrat',
     year: 2000,
-    genre: 'Comedy Rock',
+    genre: 'Rock',
     origin: 'Cimahi',
     whyViralNow: 'Lirik jenaka dan menggelitik tentang kepolosan desa dan gemerlap kota yang selalu mengundang tawa.',
     description: 'Lagu satir sosial berbalut humor pedas ciri khas Jamrud.',
-    coverUrl: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Jamrud'),
     spotifyUrl: 'https://open.spotify.com/search/Surti%20Tejo%20Jamrud'
   },
+
+  // --- CHRISYE ---
   {
     id: 'song_kala_cinta_menggoda',
     uri: 'http://indoviral.org/music#song_kala_cinta_menggoda',
@@ -474,7 +494,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Diremake oleh band NOAH menjadi versi ballad sedih yang trending nomor 1 di YouTube.',
     description: 'Lagu pop ceria legendaris karya Guruh Soekarnoputra yang sukses menyabet banyak penghargaan BASF dan AMI Awards.',
-    coverUrl: 'https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Chrisye'),
     spotifyUrl: 'https://open.spotify.com/search/Kala%20Cinta%20Menggoda%20Chrisye'
   },
   {
@@ -487,11 +507,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Solo Artist',
     album: 'Konser Tur 2001',
     year: 2001,
-    genre: 'Pop Ballad',
+    genre: 'Slow',
     origin: 'Jakarta',
     whyViralNow: 'Sering dibawakan di panggung ajang pencarian bakat seperti Indonesian Idol.',
     description: 'Sentuhan emosional Bebi Romeo dan Ahmad Dhani yang dibawakan sempurna oleh vokal emas Chrisye.',
-    coverUrl: 'https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Chrisye'),
     spotifyUrl: 'https://open.spotify.com/search/Andai%20Aku%20Bisa%20Chrisye'
   },
   {
@@ -504,13 +524,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Solo Artist',
     album: 'Dekade',
     year: 2002,
-    genre: 'Pop Ballad',
+    genre: 'Romantis',
     origin: 'Jakarta',
     whyViralNow: 'Lagu kerendahan hati dalam mencintai yang selalu abadi di playlist nostalgia Indonesia.',
     description: 'Kolaborasi emas antara komposer Pongki Barata dan sang legenda Chrisye.',
-    coverUrl: 'https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Chrisye'),
     spotifyUrl: 'https://open.spotify.com/search/Seperti%20Yang%20Kau%20Minta%20Chrisye'
   },
+
+  // --- RADJA ---
   {
     id: 'song_jujur',
     uri: 'http://indoviral.org/music#song_jujur',
@@ -521,11 +543,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Radja',
     album: 'Langkah Baru',
     year: 2004,
-    genre: 'Pop Melayu',
+    genre: 'Melayu',
     origin: 'Banjarmasin',
     whyViralNow: 'Kacamata hitam Ian Kasela dan cengkok khas lagu ini viral abadi sebagai pop kultur Indonesia.',
     description: 'Hits fenomenal yang mengantar Radja menjadi band paling dicari di seluruh pelosok negeri pada dekade 2000-an.',
-    coverUrl: 'https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Radja'),
     spotifyUrl: 'https://open.spotify.com/search/Jujur%20Radja'
   },
   {
@@ -538,13 +560,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Radja',
     album: 'Langkah Baru',
     year: 2004,
-    genre: 'Pop Rock',
+    genre: 'Rock',
     origin: 'Banjarmasin',
     whyViralNow: 'Reff penuh nada tinggi yang sering dijadikan ajang uji vokal di sesi karaoke bersama teman.',
     description: 'Single kedua album Langkah Baru yang menduduki puncak chart musik radio di Indonesia dan Malaysia.',
-    coverUrl: 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Radja'),
     spotifyUrl: 'https://open.spotify.com/search/Yakin%20Radja'
   },
+
+  // --- SAMSONS ---
   {
     id: 'song_kenangan_terindah',
     uri: 'http://indoviral.org/music#song_kenangan_terindah',
@@ -555,11 +579,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Samsons',
     album: 'Naluri Lelaki',
     year: 2005,
-    genre: 'Pop Ballad',
+    genre: 'Slow',
     origin: 'Jakarta',
     whyViralNow: 'Lagu perpisahan sekolah dan wisuda paling legendaris yang tetap mengalirkan air mata haru.',
     description: 'Balada megah dengan orkestra yang melahirkan popularitas luar biasa bagi grup musik Samsons.',
-    coverUrl: 'https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Samsons'),
     spotifyUrl: 'https://open.spotify.com/search/Kenangan%20Terindah%20Samsons'
   },
   {
@@ -572,13 +596,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Samsons',
     album: 'Naluri Lelaki',
     year: 2005,
-    genre: 'Pop Ballad',
+    genre: 'Romantis',
     origin: 'Jakarta',
     whyViralNow: 'Intro piano melankolis yang langsung menciptakan suasana syahdu bagi pendengar setia musik 2000-an.',
     description: 'Trek balada penuh penghayatan tentang titik akhir sebuah hubungan asmara.',
-    coverUrl: 'https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Samsons'),
     spotifyUrl: 'https://open.spotify.com/search/Akhir%20Rasa%20Ini%20Samsons'
   },
+
+  // --- D'MASIV ---
   {
     id: 'song_cinta_ini_membunuhku',
     uri: 'http://indoviral.org/music#song_cinta_ini_membunuhku',
@@ -589,11 +615,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: "D'Masiv",
     album: 'Perubahan',
     year: 2008,
-    genre: 'Pop Rock',
+    genre: 'Slow',
     origin: 'Jakarta',
     whyViralNow: 'Lagu kebangsaan anak galau era 2008 yang sampai saat ini jadi anthem wajib saat nongkrong malam.',
     description: "Debut gemilang D'Masiv setelah menjuarai festival musik nasional, meraih popularitas instan di tanah air.",
-    coverUrl: 'https://images.unsplash.com/photo-1453090927415-5f45085b65c0?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto("D'Masiv"),
     spotifyUrl: "https://open.spotify.com/search/Cinta%20Ini%20Membunuhku%20D'Masiv"
   },
   {
@@ -610,9 +636,11 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: "Lirik 'Syukuri apa yang ada, hidup adalah anugerah' menjadi kutipan motivasi paling terkenal di Indonesia.",
     description: 'Lagu bertema kemanusiaan dan kepasrahan positif yang menginspirasi jutaan masyarakat.',
-    coverUrl: 'https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto("D'Masiv"),
     spotifyUrl: "https://open.spotify.com/search/Jangan%20Menyerah%20D'Masiv"
   },
+
+  // --- UNGU ---
   {
     id: 'song_demi_waktu',
     uri: 'http://indoviral.org/music#song_demi_waktu',
@@ -623,11 +651,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Ungu',
     album: 'Melayang',
     year: 2005,
-    genre: 'Pop Melayu',
+    genre: 'Melayu',
     origin: 'Jakarta',
     whyViralNow: 'Melodi yang sangat catchy dan lirik cinta segitiga yang meledak di seluruh Asia Tenggara.',
     description: 'Single terobosan yang mengubah Ungu dari band biasa menjadi raksasa musik pop tanah air.',
-    coverUrl: 'https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Ungu'),
     spotifyUrl: 'https://open.spotify.com/search/Demi%20Waktu%20Ungu'
   },
   {
@@ -640,13 +668,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Ungu',
     album: 'Untukmu Selamanya',
     year: 2007,
-    genre: 'Pop Rock',
+    genre: 'Romantis',
     origin: 'Jakarta',
     whyViralNow: 'Soundtrack wajib drama romantis dan sering dipakai untuk sound video POV hubungan rahasia.',
     description: 'Lagu penuh emosi gubahan Enda Ungu yang sukses merajai chart musik tanah air.',
-    coverUrl: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Ungu'),
     spotifyUrl: 'https://open.spotify.com/search/Kekasih%20Gelapku%20Ungu'
   },
+
+  // --- RATU ---
   {
     id: 'song_teman_tapi_mesra',
     uri: 'http://indoviral.org/music#song_teman_tapi_mesra',
@@ -661,7 +691,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: "Menciptakan singkatan populer 'TTM' dalam kamus gaul Indonesia dan dicover band luar negeri seperti Ladylike.",
     description: 'Single fenomenal duo Maia dan Mulan Jameela yang mendominasi radio dan televisi selama bertahun-tahun.',
-    coverUrl: 'https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Ratu'),
     spotifyUrl: 'https://open.spotify.com/search/Teman%20Tapi%20Mesra%20Ratu'
   },
   {
@@ -674,13 +704,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Ratu',
     album: 'No. Satu',
     year: 2006,
-    genre: 'Pop Rock',
+    genre: 'Rock',
     origin: 'Jakarta',
     whyViralNow: 'Istilah satire untuk pria hidung belang yang terus relevan dan sering jadi sound komedi perempuan di media sosial.',
     description: 'Tembang pop rock enerjik yang mempertegas dominasi duo Ratu di puncak industri musik tanah air.',
-    coverUrl: 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Ratu'),
     spotifyUrl: 'https://open.spotify.com/search/Lelaki%20Buaya%20Darat%20Ratu'
   },
+
+  // --- NAIF ---
   {
     id: 'song_mobil_balap',
     uri: 'http://indoviral.org/music#song_mobil_balap',
@@ -691,11 +723,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Naif',
     album: 'Naif',
     year: 1998,
-    genre: 'Retro Pop',
+    genre: 'Rock',
     origin: 'Jakarta',
     whyViralNow: 'Lagu retro ceria yang sering jadi sound berkendara sore hari dan konten otomotif anak muda.',
     description: 'Debut single legendaris Naif dengan sentuhan musik 70-an yang fresh di tengah gelombang rock 90-an.',
-    coverUrl: 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Naif'),
     spotifyUrl: 'https://open.spotify.com/search/Mobil%20Balap%20Naif'
   },
   {
@@ -708,13 +740,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Naif',
     album: 'Planet Cinta',
     year: 2010,
-    genre: 'Retro Pop',
+    genre: 'Romantis',
     origin: 'Jakarta',
     whyViralNow: 'Lagu gombalan tulus yang sangat sering dipakai untuk backsound video pasangan kekasih di TikTok.',
     description: 'Sentuhan retro romantis yang sangat khas dari grup musik Naif di album Planet Cinta.',
-    coverUrl: 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Naif'),
     spotifyUrl: 'https://open.spotify.com/search/Karena%20Kamu%20Cuma%20Satu%20Naif'
   },
+
+  // --- TIPE-X ---
   {
     id: 'song_kamu_ngga_sendirian',
     uri: 'http://indoviral.org/music#song_kamu_ngga_sendirian',
@@ -725,11 +759,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Tipe-X',
     album: 'Super Surprise',
     year: 2003,
-    genre: 'Ska Rock',
+    genre: 'Rock',
     origin: 'Jakarta',
     whyViralNow: 'Lagu penyemangat tongkrongan yang selalu membuat satu stadion melompat dan berdendang gembira.',
     description: 'Anthem ska Indonesia paling populer yang membawa pesan persahabatan dan dukungan moril.',
-    coverUrl: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Tipe-X'),
     spotifyUrl: 'https://open.spotify.com/search/Kamu%20Ngga%20Sendirian%20Tipe%20X'
   },
   {
@@ -742,13 +776,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Tipe-X',
     album: 'Mereka Tak Pernah Mengerti',
     year: 2001,
-    genre: 'Ska Rock',
+    genre: 'Pop',
     origin: 'Jakarta',
     whyViralNow: 'Lagu rindu dengan irama ceria yang wajib dimainkan di panggung pentas seni (pensi) sekolah hingga sekarang.',
     description: 'Irama ska manis berpadu tiupan brass section yang membuat pendengar bergoyang riang.',
-    coverUrl: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Tipe-X'),
     spotifyUrl: 'https://open.spotify.com/search/Salam%20Rindu%20Tipe%20X'
   },
+
+  // --- LETTO ---
   {
     id: 'song_ruang_rindu',
     uri: 'http://indoviral.org/music#song_ruang_rindu',
@@ -759,11 +795,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Letto',
     album: 'Truth, Cry, and Lie',
     year: 2005,
-    genre: 'Pop Akustik',
+    genre: 'Slow',
     origin: 'Yogyakarta',
     whyViralNow: 'Lirik puitis sarat makna spiritual yang sering dijadikan backsound saat senja dan momen hening refleksi.',
     description: 'Debut magis Letto dengan nuansa akustik lembut yang menyentuh hati jutaan pendengar.',
-    coverUrl: 'https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Letto'),
     spotifyUrl: 'https://open.spotify.com/search/Ruang%20Rindu%20Letto'
   },
   {
@@ -776,13 +812,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Letto',
     album: 'Truth, Cry, and Lie',
     year: 2005,
-    genre: 'Pop Akustik',
+    genre: 'Romantis',
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu pembuka sinetron religi dan ost yang selalu diputar kembali saat bulan Ramadan dan nostalgia cinta.',
     description: 'Lagu penuh kepasrahan kepada Sang Pencipta dengan vokal khas Noe anak budayawan Cak Nun.',
-    coverUrl: 'https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Letto'),
     spotifyUrl: 'https://open.spotify.com/search/Sandaran%20Hati%20Letto'
   },
+
+  // --- ADA BAND ---
   {
     id: 'song_karena_wanita',
     uri: 'http://indoviral.org/music#song_karena_wanita',
@@ -793,11 +831,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Ada Band',
     album: 'Heaven of Love',
     year: 2004,
-    genre: 'Pop Romantis',
+    genre: 'Romantis',
     origin: 'Jakarta',
     whyViralNow: 'Kutipan liriknya menjadi panduan universal hubungan pria-wanita di Indonesia.',
     description: 'Balada romantis dengan permainan piano Krishna Balagita dan vokal empuk Donnie Sibarani.',
-    coverUrl: 'https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Ada Band'),
     spotifyUrl: 'https://open.spotify.com/search/Karena%20Wanita%20Ada%20Band'
   },
   {
@@ -810,13 +848,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Ada Band',
     album: 'Heaven of Love',
     year: 2004,
-    genre: 'Pop Romantis',
+    genre: 'Slow',
     origin: 'Jakarta',
     whyViralNow: 'Lagu ratapan korban cinta buta yang masih sering diputar saat sedang merenungi hubungan toxic.',
     description: 'Single dengan aransemen orkestrasi mewah yang melambungkan popularitas Ada Band.',
-    coverUrl: 'https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Ada Band'),
     spotifyUrl: 'https://open.spotify.com/search/Manusia%20Bodoh%20Ada%20Band'
   },
+
+  // --- KOTAK ---
   {
     id: 'song_beraksi',
     uri: 'http://indoviral.org/music#song_beraksi',
@@ -827,11 +867,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Kotak',
     album: 'Kotak Kedua',
     year: 2008,
-    genre: 'Hard Rock',
+    genre: 'Rock',
     origin: 'Jakarta',
     whyViralNow: 'Riff gitar cadas dan pekikan suara serak basah Tantri yang selalu membakar adrenalin arena konser.',
     description: 'Lagu rock keras wanita paling bertenaga yang menjadi identitas kebesaran band Kotak.',
-    coverUrl: 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Kotak'),
     spotifyUrl: 'https://open.spotify.com/search/Beraksi%20Kotak'
   },
   {
@@ -844,13 +884,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Kotak',
     album: 'Energi',
     year: 2010,
-    genre: 'Pop Rock',
+    genre: 'Slow',
     origin: 'Jakarta',
     whyViralNow: 'Lagu pelepasan cinta secara terhormat yang sangat sering dipakai untuk konten perpisahan tenang di media sosial.',
     description: 'Balada rock karya duet pencipta lagu legendaris Dewiq dan Pay yang dibawakan penuh penjiwaan oleh Tantri.',
-    coverUrl: 'https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Kotak'),
     spotifyUrl: 'https://open.spotify.com/search/Pelan%20Pelan%20Saja%20Kotak'
   },
+
+  // --- VAGETOZ ---
   {
     id: 'song_saat_kau_pergi',
     uri: 'http://indoviral.org/music#song_saat_kau_pergi',
@@ -861,13 +903,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Vagetoz',
     album: 'Sesuatu yang Beda',
     year: 2007,
-    genre: 'Pop Melayu',
+    genre: 'Melayu',
     origin: 'Cisaat, Sukabumi',
     whyViralNow: 'Nada tinggi falsetto Teguh pada bagian reffrain viral kembali di aplikasi video pendek TikTok.',
     description: 'Tembang pop melayu romantis yang merajai panggung musik Indonesia pada akhir dekade 2000-an.',
-    coverUrl: 'https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Vagetoz'),
     spotifyUrl: 'https://open.spotify.com/search/Saat%20Kau%20Pergi%20Vagetoz'
   },
+
+  // --- KANGEN BAND ---
   {
     id: 'song_tentang_aku_kau_dan_dia',
     uri: 'http://indoviral.org/music#song_tentang_aku_kau_dan_dia',
@@ -878,13 +922,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Kangen Band',
     album: 'Tentang Aku, Kau, dan Dia',
     year: 2007,
-    genre: 'Pop Melayu',
+    genre: 'Melayu',
     origin: 'Lampung',
     whyViralNow: 'Diputar di festival musik indie & pop modern sebagai bukti kebangkitan apresiasi musik pop melayu nusantara.',
     description: 'Fenomena musik rakyat Indonesia yang meledak dari lapak kaset bajakan hingga ke panggung televisi nasional.',
-    coverUrl: 'https://images.unsplash.com/photo-1453090927415-5f45085b65c0?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Kangen Band'),
     spotifyUrl: 'https://open.spotify.com/search/Tentang%20Aku%20Kau%20dan%20Dia%20Kangen%20Band'
   },
+
+  // --- WALI ---
   {
     id: 'song_dik',
     uri: 'http://indoviral.org/music#song_dik',
@@ -895,13 +941,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Wali',
     album: 'Orang Bilang',
     year: 2008,
-    genre: 'Pop Melayu',
+    genre: 'Melayu',
     origin: 'Tangerang Selatan',
     whyViralNow: 'Lagu lamaran sederhana dan merakyat yang sering diputar di hajatan pernikahan Indonesia.',
     description: 'Single terobosan Wali yang mencatatkan rekor download Ring Back Tone (RBT) puluhan juta pengguna ponsel.',
-    coverUrl: 'https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Wali'),
     spotifyUrl: 'https://open.spotify.com/search/Dik%20Wali'
   },
+
+  // --- ST12 ---
   {
     id: 'song_saat_terakhir',
     uri: 'http://indoviral.org/music#song_saat_terakhir',
@@ -912,13 +960,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'ST12',
     album: 'P.U.S.P.A',
     year: 2008,
-    genre: 'Pop Melayu',
+    genre: 'Melayu',
     origin: 'Bandung',
     whyViralNow: 'Diciptakan untuk mengenang mendiang sahabat, lagu ini selalu memicu haru air mata saat mengenang kepergian orang tersayang.',
     description: 'Karya paling monumental dari Charly van Houten dan ST12 yang memuncaki seluruh chart musik tanah air.',
-    coverUrl: 'https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('ST12'),
     spotifyUrl: 'https://open.spotify.com/search/Saat%20Terakhir%20ST12'
   },
+
+  // --- KERISPATIH ---
   {
     id: 'song_kejujuran_hati',
     uri: 'http://indoviral.org/music#song_kejujuran_hati',
@@ -929,11 +979,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Kerispatih',
     album: 'Kejujuran Hati',
     year: 2005,
-    genre: 'Pop Ballad',
+    genre: 'Romantis',
     origin: 'Jakarta',
     whyViralNow: 'Kombinasi melodi grand piano Badai dan vokal luar biasa Sammy Simorangkir yang tak tergantikan.',
     description: 'Debut gemilang Kerispatih yang mendefinisikan musik pop romantis berkelas di dekade 2000-an.',
-    coverUrl: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Kerispatih'),
     spotifyUrl: 'https://open.spotify.com/search/Kejujuran%20Hati%20Kerispatih'
   },
   {
@@ -946,13 +996,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Kerispatih',
     album: 'Tak Lekang Oleh Waktu',
     year: 2008,
-    genre: 'Pop Ballad',
+    genre: 'Romantis',
     origin: 'Jakarta',
     whyViralNow: 'Lirik pengorbanan cinta tulus yang terus menjadi lagu wajib karaoke di mana-mana.',
     description: 'Puncak kematangan bermusik Kerispatih dengan balutan string section yang begitu megah.',
-    coverUrl: 'https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Kerispatih'),
     spotifyUrl: 'https://open.spotify.com/search/Demi%20Cinta%20Kerispatih'
   },
+
+  // --- ROSSA ---
   {
     id: 'song_hati_yang_terpilih',
     uri: 'http://indoviral.org/music#song_hati_yang_terpilih',
@@ -963,13 +1015,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Solo Artist',
     album: 'Hati Yang Terpilih',
     year: 2000,
-    genre: 'Pop Ballad',
+    genre: 'Slow',
     origin: 'Sumedang',
     whyViralNow: 'Soundtrack sinetron legendaris yang mengukuhkan Rossa sebagai diva pop dan ratu soundtrack Indonesia.',
     description: 'Lagu ciptaan Melly Goeslaw dengan penghayatan emosional tinggi khas Rossa.',
-    coverUrl: 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Rossa'),
     spotifyUrl: 'https://open.spotify.com/search/Hati%20Yang%20Terpilih%20Rossa'
   },
+
+  // --- GLENN FREDLY ---
   {
     id: 'song_januari',
     uri: 'http://indoviral.org/music#song_januari',
@@ -980,11 +1034,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Solo Artist',
     album: 'Selamat Pagi, Dunia!',
     year: 2002,
-    genre: 'R&B / Soul',
+    genre: 'Slow',
     origin: 'Ambon',
     whyViralNow: 'Setiap bulan Januari, lagu ini diputar jutaan kali di radio, Spotify, dan media sosial.',
     description: 'Mahakarya soul R&B Indonesia tentang perpisahan manis yang tak lekang oleh waktu.',
-    coverUrl: 'https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Glenn Fredly'),
     spotifyUrl: 'https://open.spotify.com/search/Januari%20Glenn%20Fredly'
   },
   {
@@ -997,13 +1051,15 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Solo Artist',
     album: 'Selamat Pagi, Dunia!',
     year: 2002,
-    genre: 'Pop Ballad',
+    genre: 'Romantis',
     origin: 'Ambon',
     whyViralNow: 'Salah satu ballad paling menyayat hati yang selalu dinyanyikan dengan penuh penghayatan di konser musik.',
     description: 'Karya cipta Glenn Fredly yang menunjukkan kejeniusan melodi dan kedalaman rasa vokalnya.',
-    coverUrl: 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Glenn Fredly'),
     spotifyUrl: 'https://open.spotify.com/search/Akhir%20Cerita%20Cinta%20Glenn%20Fredly'
   },
+
+  // --- PROJECT POP ---
   {
     id: 'song_ingat_ingat_lupa',
     uri: 'http://indoviral.org/music#song_ingat_ingat_lupa',
@@ -1014,11 +1070,11 @@ export const FALLBACK_SONGS: Song[] = [
     band: 'Project Pop',
     album: 'Pop OK',
     year: 2003,
-    genre: 'Pop Komedi',
+    genre: 'Pop',
     origin: 'Bandung',
     whyViralNow: 'Lagu ceria penuh humor dengan tarian khas yang sering jadi sound parodi di TikTok.',
     description: 'Single hits paling ikonik dari grup komedi musik legendaris Indonesia Project Pop.',
-    coverUrl: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop',
+    coverUrl: getArtistPhoto('Project Pop'),
     spotifyUrl: 'https://open.spotify.com/search/Ingat%20Ingat%20Lupa%20Project%20Pop'
   }
 ];
