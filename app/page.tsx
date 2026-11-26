@@ -5,6 +5,7 @@ import { Song } from '@/lib/types';
 import { buildSearchQuery } from '@/lib/sparql';
 import { FALLBACK_SONGS } from '@/lib/fallback-data';
 import { calculateFuzzyScore } from '@/lib/fuzzy';
+import { getArtistPhoto } from '@/lib/artist-photos';
 
 export default function HomePage() {
   const [query, setQuery] = useState('');
@@ -16,7 +17,7 @@ export default function HomePage() {
   const [activeRdfView, setActiveRdfView] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  // Daftar genre unik dari dataset
+  // Daftar genre musik
   const genres = [
     { id: 'all', label: 'Semua Genre' },
     { id: 'Pop Rock', label: 'Pop Rock' },
@@ -33,7 +34,7 @@ export default function HomePage() {
     { id: 'Pop Komedi', label: 'Pop Komedi' },
   ];
 
-  // SPARQL Query yang di-generate secara live berdasarkan filter aktif
+  // SPARQL Query yang di-generate live
   const currentSparqlQuery = useMemo(() => {
     return buildSearchQuery({
       query,
@@ -41,7 +42,7 @@ export default function HomePage() {
     });
   }, [query, selectedGenre]);
 
-  // Fetch hasil pencarian (via API route yang menghubungkan ke Fuseki / fallback dengan Fuzzy Typo-Tolerance)
+  // Fetch hasil pencarian dengan toleransi salah ketik (Fuzzy Typo-Tolerance)
   useEffect(() => {
     const fetchResults = async () => {
       setLoading(true);
@@ -57,7 +58,7 @@ export default function HomePage() {
           setDataSource(json.source || 'local_rdf');
         }
       } catch {
-        // Fallback local fuzzy matching
+        // Fallback pencarian lokal jika fetch gagal
         let filtered = FALLBACK_SONGS.filter((s) => {
           if (s.year < 1990 || s.year > 2010) return false;
           if (selectedGenre !== 'all' && !s.genre.toLowerCase().includes(selectedGenre.toLowerCase())) return false;
@@ -94,7 +95,7 @@ export default function HomePage() {
     return () => clearTimeout(timer);
   }, [query, selectedGenre]);
 
-  // Rekomendasi lagu berdasarkan PENYANYI / BAND YANG SAMA
+  // Rekomendasi lagu dari PENYANYI / BAND YANG SAMA
   const sameArtistRecommendations = useMemo(() => {
     if (!activeSongDetail) return [];
     return FALLBACK_SONGS.filter(
@@ -106,7 +107,7 @@ export default function HomePage() {
     ).slice(0, 4);
   }, [activeSongDetail]);
 
-  // Rekomendasi lagu berdasarkan GENRE YANG SAMA
+  // Rekomendasi lagu dari GENRE YANG SAMA
   const sameGenreRecommendations = useMemo(() => {
     if (!activeSongDetail) return [];
     return FALLBACK_SONGS.filter(
@@ -118,87 +119,65 @@ export default function HomePage() {
   }, [activeSongDetail]);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col justify-between selection:bg-emerald-500 selection:text-black">
-      {/* 1. HEADER & NAVIGATION BAR */}
-      <header className="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+    <div className="min-h-screen bg-slate-900 text-slate-100 flex flex-col justify-between font-sans">
+      {/* 1. HEADER (DESAIN POLOS & BERSIH) */}
+      <header className="border-b border-slate-800 bg-slate-900/95 sticky top-0 z-30">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center shadow-lg shadow-emerald-500/20">
-              <svg className="w-5 h-5 text-slate-950" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
-              </svg>
-            </div>
-            <div>
-              <div className="flex items-center space-x-2">
-                <span className="text-xl font-bold tracking-tight text-white">IndoViral</span>
-                <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 font-semibold border border-emerald-500/30">
-                  1990 - 2010
-                </span>
-              </div>
-              <p className="text-[11px] text-slate-400">Semantic Music Search Engine • RDF & SPARQL</p>
-            </div>
+            <span className="text-lg font-bold text-white tracking-tight">
+              IndoViral <span className="text-xs font-normal text-slate-400">1990–2010</span>
+            </span>
+            <span className="hidden sm:inline-block text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-400 border border-slate-700">
+              Web Semantik
+            </span>
           </div>
 
-          <div className="flex items-center space-x-3">
-            {/* Status Indicator Apache Jena Fuseki */}
-            <div className="hidden sm:flex items-center space-x-2 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs">
+          <div className="flex items-center space-x-3 text-xs">
+            {/* Status Sumber Data */}
+            <div className="flex items-center space-x-2 px-2.5 py-1 rounded-md bg-slate-800/80 border border-slate-700/60 text-slate-300">
               <span
                 className={`w-2 h-2 rounded-full ${
-                  dataSource === 'fuseki' ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'
+                  dataSource === 'fuseki' ? 'bg-emerald-400' : 'bg-amber-400'
                 }`}
               />
-              <span className="text-slate-300">
-                {dataSource === 'fuseki' ? 'Fuseki Live (Online)' : 'Dataset RDF (Local)'}
-              </span>
+              <span>{dataSource === 'fuseki' ? 'Fuseki Live' : 'RDF Lokal'}</span>
             </div>
 
             {/* Tombol Lihat SPARQL Query */}
             <button
               onClick={() => setShowSparqlModal(true)}
-              className="flex items-center space-x-2 px-3.5 py-1.5 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-xs font-medium transition cursor-pointer"
+              className="px-3 py-1 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-medium transition cursor-pointer"
             >
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2"
-                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
-                />
-              </svg>
-              <span>Live SPARQL Query</span>
+              SPARQL Query
             </button>
           </div>
         </div>
       </header>
 
-      {/* 2. MAIN HERO & SEARCH CONTROLS */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full flex-1">
-        {/* HERO TITLE */}
-        <div className="text-center max-w-3xl mx-auto mb-8">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
-            Pencarian Lagu Viral Indonesia{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">
-              (1990 - 2010)
-            </span>
+      {/* 2. AREA UTAMA */}
+      <main className="max-w-6xl mx-auto px-4 sm:px-6 py-8 w-full flex-1">
+        {/* JUDUL UTAMA (TENANG & POLOS) */}
+        <div className="max-w-2xl mx-auto text-center mb-8">
+          <h1 className="text-2xl sm:text-3xl font-bold text-white">
+            Pencarian Lagu Indonesia (1990 - 2010)
           </h1>
-          <p className="mt-3 text-sm sm:text-base text-slate-400">
-            Temukan lagu legendaris era 90-an & 2000-an yang tetap hits sampai sekarang. Dilengkapi pencarian cerdas{' '}
-            <span className="text-emerald-400 font-medium">Toleran Typo (Fuzzy Search)</span> dan relasi semantik RDF/SPARQL.
+          <p className="mt-2 text-sm text-slate-400">
+            Katalog 60 lagu legendaris era 90-an dan 2000-an berbasis RDF & SPARQL.
           </p>
         </div>
 
-        {/* SEARCH INPUT BAR */}
+        {/* INPUT PENCARIAN (POLOS & ELEGAN) */}
         <div className="max-w-2xl mx-auto mb-6">
           <div className="relative">
             <input
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Cari lagu, penyanyi, pencipta, band, atau album (tetap ketemu walau typo)..."
-              className="w-full pl-12 pr-10 py-3.5 bg-slate-900 border border-slate-700/80 rounded-2xl text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500 shadow-xl text-sm transition"
+              placeholder="Cari judul lagu, penyanyi, pencipta, atau band..."
+              className="w-full pl-10 pr-10 py-3 bg-slate-800/90 border border-slate-700 rounded-xl text-white placeholder-slate-400 text-sm focus:outline-none focus:border-slate-500 focus:ring-1 focus:ring-slate-500 transition"
             />
-            <div className="absolute left-4 top-3.5 text-slate-400">
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div className="absolute left-3.5 top-3.5 text-slate-400">
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -210,45 +189,35 @@ export default function HomePage() {
             {query && (
               <button
                 onClick={() => setQuery('')}
-                className="absolute right-4 top-3.5 text-slate-400 hover:text-white transition"
+                className="absolute right-3.5 top-3 text-slate-400 hover:text-white transition"
               >
                 ✕
               </button>
             )}
           </div>
-
-          <div className="flex items-center justify-between mt-2 px-1 text-[11px] text-slate-500">
-            <span className="flex items-center gap-1.5 text-emerald-400/90 font-medium">
-              <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
-              Typo-Tolerance Aktif (Levenshtein & Fuzzy Match)
-            </span>
-            <span>Contoh: &quot;shela on 7&quot;, &quot;kngn dewa&quot;, &quot;terllu manis&quot;, &quot;peterpen&quot;</span>
-          </div>
+          <p className="mt-1.5 text-[11px] text-slate-400">
+            * Mendukung toleransi salah ketik (typo). Contoh: &quot;shela on 7&quot;, &quot;kngn dewa&quot;, &quot;peterpen&quot;.
+          </p>
         </div>
 
-        {/* GENRE FILTER CHIPS (TIDAK ADA PEMBAGIAN TAHUN, SEMUA DIGABUNG) */}
-        <div className="mb-8">
-          <div className="flex items-center justify-between mb-2.5">
-            <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
-              Filter Berdasarkan Genre Musik:
-            </span>
-            <span className="text-xs text-slate-400 font-medium">
-              Menampilkan {songs.length} lagu (Periode 1990 - 2010)
-            </span>
+        {/* FILTER GENRE (CHIPS POLOS) */}
+        <div className="mb-6">
+          <div className="flex items-center justify-between mb-2">
+            <span className="text-xs text-slate-400 font-medium">Pilih Genre:</span>
+            <span className="text-xs text-slate-400 font-medium">{songs.length} lagu ditemukan</span>
           </div>
-          <div className="flex flex-wrap gap-2">
+
+          <div className="flex flex-wrap gap-1.5">
             {genres.map((g) => {
               const active = selectedGenre === g.id;
               return (
                 <button
                   key={g.id}
                   onClick={() => setSelectedGenre(g.id)}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-medium transition cursor-pointer border ${
+                  className={`px-3 py-1 rounded-lg text-xs transition cursor-pointer border ${
                     active
-                      ? 'bg-emerald-500 text-slate-950 font-bold border-emerald-400 shadow-md shadow-emerald-500/20'
-                      : 'bg-slate-900/90 text-slate-300 border-slate-800 hover:border-slate-700 hover:bg-slate-800'
+                      ? 'bg-slate-200 text-slate-900 font-semibold border-slate-300'
+                      : 'bg-slate-800/80 text-slate-300 border-slate-700 hover:bg-slate-700'
                   }`}
                 >
                   {g.label}
@@ -258,362 +227,279 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* 3. SONG RESULTS GRID */}
+        {/* 3. DAFTAR KARTU LAGU (FOTO BAND / PENYANYI) */}
         {loading ? (
-          <div className="flex flex-col items-center justify-center py-20">
-            <div className="w-10 h-10 border-4 border-emerald-500/20 border-t-emerald-500 rounded-full animate-spin mb-4" />
-            <p className="text-sm text-slate-400">Mengeksekusi SPARQL Query & Analisis Fuzzy...</p>
+          <div className="text-center py-16 text-slate-400 text-sm">
+            Memuat data lagu...
           </div>
         ) : songs.length === 0 ? (
-          <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-12 text-center max-w-lg mx-auto">
-            <div className="w-16 h-16 bg-slate-800 rounded-full flex items-center justify-center mx-auto mb-4 text-slate-500">
-              <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
-              </svg>
-            </div>
-            <h3 className="text-lg font-bold text-white mb-1">Lagu Tidak Ditemukan</h3>
-            <p className="text-xs text-slate-400 mb-4">
-              Coba gunakan kata kunci lain atau pilih filter &apos;Semua Genre&apos;.
+          <div className="border border-slate-800 rounded-xl p-8 text-center bg-slate-850/50 max-w-md mx-auto">
+            <p className="text-sm font-semibold text-white mb-1">Lagu Tidak Ditemukan</p>
+            <p className="text-xs text-slate-400 mb-3">
+              Coba gunakan kata kunci lain atau pilih &apos;Semua Genre&apos;.
             </p>
             <button
               onClick={() => {
                 setQuery('');
                 setSelectedGenre('all');
               }}
-              className="px-4 py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-semibold rounded-lg transition"
+              className="px-3 py-1.5 bg-slate-700 hover:bg-slate-600 text-white text-xs rounded-md transition"
             >
-              Reset Pencarian
+              Reset
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
-            {songs.map((song) => (
-              <div
-                key={song.id}
-                onClick={() => {
-                  setActiveSongDetail(song);
-                  setActiveRdfView(false);
-                }}
-                className="group bg-slate-900/80 hover:bg-slate-850 border border-slate-800/80 hover:border-emerald-500/50 rounded-2xl p-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-emerald-500/10 cursor-pointer flex flex-col justify-between"
-              >
-                <div>
-                  {/* VINYL / COVER ART */}
-                  <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-slate-950 mb-3 border border-slate-800/80 group-hover:border-slate-700">
-                    <img
-                      src={song.coverUrl}
-                      alt={song.title}
-                      className="w-full h-full object-cover transition duration-500 group-hover:scale-105"
-                    />
-                    <div className="absolute top-2 right-2 bg-slate-950/80 backdrop-blur-md px-2 py-0.5 rounded-md border border-slate-700/60 text-[10px] font-bold text-emerald-400">
-                      {song.year}
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+            {songs.map((song) => {
+              const artistImg = getArtistPhoto(song.artist);
+
+              return (
+                <div
+                  key={song.id}
+                  onClick={() => {
+                    setActiveSongDetail(song);
+                    setActiveRdfView(false);
+                  }}
+                  className="bg-slate-800/60 hover:bg-slate-800 border border-slate-700/70 hover:border-slate-600 rounded-xl p-3.5 transition cursor-pointer flex flex-col justify-between"
+                >
+                  <div>
+                    {/* FOTO BAND / PENYANYI */}
+                    <div className="w-full h-44 rounded-lg overflow-hidden bg-slate-900 mb-3 relative">
+                      <img
+                        src={artistImg}
+                        alt={`Foto ${song.artist}`}
+                        className="w-full h-full object-cover"
+                        loading="lazy"
+                      />
+                      <div className="absolute bottom-2 left-2 bg-slate-900/80 backdrop-blur-sm px-2 py-0.5 rounded text-[10px] text-slate-300 font-medium border border-slate-700/60">
+                        {song.artist}
+                      </div>
+                      <div className="absolute top-2 right-2 bg-slate-900/80 backdrop-blur-sm px-2 py-0.5 rounded text-[10px] text-slate-200 font-medium border border-slate-700/60">
+                        {song.year}
+                      </div>
                     </div>
-                    <div className="absolute bottom-2 left-2 bg-slate-950/80 backdrop-blur-md px-2 py-0.5 rounded-md border border-slate-700/60 text-[10px] font-medium text-slate-300">
-                      {song.genre}
+
+                    {/* JUDUL & ARTIS */}
+                    <h3 className="font-semibold text-white text-base leading-snug truncate">
+                      {song.title}
+                    </h3>
+                    <p className="text-xs text-slate-300 truncate mt-0.5">
+                      {song.artist}
+                    </p>
+
+                    {/* METADATA SEDERHANA */}
+                    <div className="mt-2.5 pt-2 border-t border-slate-700/60 text-[11px] text-slate-400 space-y-0.5">
+                      <div className="truncate">
+                        <span className="text-slate-400">Pencipta: </span>
+                        <span className="text-slate-200">{song.composer}</span>
+                      </div>
+                      <div className="truncate">
+                        <span className="text-slate-400">Genre: </span>
+                        <span className="text-slate-200">{song.genre}</span>
+                      </div>
                     </div>
                   </div>
 
-                  {/* TITLE & ARTIST */}
-                  <h3 className="font-bold text-white text-base truncate group-hover:text-emerald-400 transition">
-                    {song.title}
-                  </h3>
-                  <p className="text-xs font-medium text-emerald-400/90 truncate mb-1">
-                    {song.artist}
-                  </p>
-
-                  {/* BAND / SINGER & COMPOSER INFO */}
-                  <div className="text-[11px] text-slate-400 space-y-0.5 mt-2 bg-slate-950/50 p-2 rounded-lg border border-slate-800/50">
-                    <div className="truncate">
-                      <span className="text-slate-500">Penyanyi: </span>
-                      <span className="text-slate-300 font-medium">{song.singer}</span>
-                    </div>
-                    <div className="truncate">
-                      <span className="text-slate-500">Pencipta: </span>
-                      <span className="text-slate-300 font-medium">{song.composer}</span>
-                    </div>
-                    <div className="truncate">
-                      <span className="text-slate-500">Band: </span>
-                      <span className="text-slate-300 font-medium">{song.band}</span>
-                    </div>
-                  </div>
-
-                  {/* WHY VIRAL NOW */}
-                  <p className="text-[11px] text-slate-400 line-clamp-2 mt-2.5 leading-relaxed">
-                    💡 <span className="italic">{song.whyViralNow}</span>
-                  </p>
-                </div>
-
-                {/* CARD FOOTER */}
-                <div className="mt-4 pt-3 border-t border-slate-800/60 flex items-center justify-between text-xs">
-                  <span className="text-[11px] text-emerald-400 group-hover:underline flex items-center gap-1 font-semibold">
-                    <span>Lihat Detail & Relasi</span>
+                  {/* TOMBOL LIHAT DETAIL */}
+                  <div className="mt-3 pt-2 text-[11px] text-slate-400 hover:text-white flex items-center justify-between">
+                    <span>Lihat detail & rekomendasi</span>
                     <span>&rarr;</span>
-                  </span>
-                  <a
-                    href={song.spotifyUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    onClick={(e) => e.stopPropagation()}
-                    className="p-1.5 rounded-full bg-emerald-500/10 hover:bg-emerald-500 text-emerald-400 hover:text-slate-950 transition"
-                    title="Buka di Spotify"
-                  >
-                    <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.503 17.308c-.215.353-.674.464-1.027.249-2.812-1.718-6.352-2.107-10.521-1.155-.404.093-.804-.16-.897-.564-.092-.404.161-.804.564-.897 4.569-1.042 8.487-.6 11.632 1.34.353.215.464.674.249 1.027zm1.469-3.267c-.27.439-.844.58-1.283.31-3.218-1.978-8.124-2.55-11.93-1.394-.494.15-1.02-.132-1.17-.626-.15-.494.132-1.02.626-1.17 4.354-1.321 9.774-.683 13.447 1.576.439.27.58.844.31 1.283zm.126-3.411c-3.858-2.29-10.222-2.502-13.886-1.39-.59.179-1.218-.16-1.397-.75-.179-.59.16-1.218.75-1.397 4.218-1.281 11.233-1.034 15.688 1.611.531.314.707 1.002.393 1.533-.314.531-1.002.707-1.533.393z" />
-                    </svg>
-                  </a>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         )}
       </main>
 
-      {/* 4. DETAIL MODAL (PENCIPTA, PENYANYI, BAND, TAHUN, GENRE, & REKOMENDASI LENGKAP) */}
+      {/* 4. MODAL DETAIL LAGU (POLOS, BERSIH & RAPI) */}
       {activeSongDetail && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm overflow-y-auto">
-          <div className="bg-slate-900 border border-slate-700/80 rounded-2xl max-w-3xl w-full p-6 sm:p-7 max-h-[90vh] overflow-y-auto shadow-2xl relative">
-            {/* CLOSE BUTTON */}
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-xs">
+          <div className="bg-slate-800 border border-slate-700 rounded-xl max-w-2xl w-full p-5 sm:p-6 max-h-[90vh] overflow-y-auto shadow-xl relative">
+            {/* TOMBOL TUTUP */}
             <button
               onClick={() => setActiveSongDetail(null)}
-              className="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition cursor-pointer"
+              className="absolute top-4 right-4 w-7 h-7 rounded-md bg-slate-700 hover:bg-slate-600 text-slate-300 hover:text-white flex items-center justify-center text-xs transition cursor-pointer"
             >
               ✕
             </button>
 
-            {/* HEADER DETAIL */}
-            <div className="flex flex-col sm:flex-row gap-5 items-start mb-6">
-              <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl overflow-hidden bg-slate-950 shrink-0 border border-slate-700/80 shadow-md">
+            {/* HEADER DETAIL DENGAN FOTO BAND/PENYANYI */}
+            <div className="flex flex-col sm:flex-row gap-4 items-start mb-5">
+              <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-lg overflow-hidden bg-slate-900 shrink-0 border border-slate-700">
                 <img
-                  src={activeSongDetail.coverUrl}
-                  alt={activeSongDetail.title}
+                  src={getArtistPhoto(activeSongDetail.artist)}
+                  alt={activeSongDetail.artist}
                   className="w-full h-full object-cover"
                 />
               </div>
 
               <div className="flex-1">
-                <div className="flex items-center gap-2 mb-1">
-                  <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 text-xs font-semibold">
+                <div className="flex items-center gap-2 mb-1 text-xs">
+                  <span className="px-2 py-0.5 rounded bg-slate-700 text-slate-200">
                     {activeSongDetail.genre}
                   </span>
-                  <span className="px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700 text-xs font-semibold">
+                  <span className="text-slate-400">
                     Tahun {activeSongDetail.year}
                   </span>
                 </div>
 
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                <h2 className="text-xl sm:text-2xl font-bold text-white">
                   {activeSongDetail.title}
                 </h2>
-                <p className="text-sm font-semibold text-emerald-400 mt-0.5 mb-2">
-                  {activeSongDetail.artist} • Album: &quot;{activeSongDetail.album}&quot;
+                <p className="text-xs text-slate-300 mt-0.5">
+                  Oleh: <span className="font-semibold text-white">{activeSongDetail.artist}</span> • Album: &quot;{activeSongDetail.album}&quot;
                 </p>
 
-                <p className="text-xs text-slate-300 leading-relaxed mb-3">
+                <p className="text-xs text-slate-300 mt-2 leading-relaxed">
                   {activeSongDetail.description}
                 </p>
-
-                <a
-                  href={activeSongDetail.spotifyUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-bold transition shadow-lg shadow-emerald-500/20"
-                >
-                  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.503 17.308c-.215.353-.674.464-1.027.249-2.812-1.718-6.352-2.107-10.521-1.155-.404.093-.804-.16-.897-.564-.092-.404.161-.804.564-.897 4.569-1.042 8.487-.6 11.632 1.34.353.215.464.674.249 1.027zm1.469-3.267c-.27.439-.844.58-1.283.31-3.218-1.978-8.124-2.55-11.93-1.394-.494.15-1.02-.132-1.17-.626-.15-.494.132-1.02.626-1.17 4.354-1.321 9.774-.683 13.447 1.576.439.27.58.844.31 1.283zm.126-3.411c-3.858-2.29-10.222-2.502-13.886-1.39-.59.179-1.218-.16-1.397-.75-.179-.59.16-1.218.75-1.397 4.218-1.281 11.233-1.034 15.688 1.611.531.314.707 1.002.393 1.533-.314.531-1.002.707-1.533.393z" />
-                  </svg>
-                  <span>Putar Lagu di Spotify</span>
-                </a>
               </div>
             </div>
 
-            {/* TABEL ATRIBUT UTAMA (PENCIPTA, PENYANYI, BAND, TAHUN, GENRE) */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-6 bg-slate-950 p-4 rounded-xl border border-slate-800">
+            {/* TABEL ATRIBUT LENGKAP */}
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 mb-4 bg-slate-900/70 p-3 rounded-lg border border-slate-700/60 text-xs">
               <div>
-                <span className="text-[11px] text-slate-500 uppercase tracking-wider block font-semibold">
-                  Pencipta Lagu
-                </span>
-                <span className="text-xs font-bold text-slate-200">
-                  {activeSongDetail.composer}
-                </span>
+                <span className="text-[11px] text-slate-400 block">Pencipta Lagu:</span>
+                <span className="font-medium text-slate-200">{activeSongDetail.composer}</span>
               </div>
               <div>
-                <span className="text-[11px] text-slate-500 uppercase tracking-wider block font-semibold">
-                  Penyanyi / Vokalis
-                </span>
-                <span className="text-xs font-bold text-emerald-400">
-                  {activeSongDetail.singer}
-                </span>
+                <span className="text-[11px] text-slate-400 block">Penyanyi / Vokalis:</span>
+                <span className="font-medium text-slate-200">{activeSongDetail.singer}</span>
               </div>
               <div>
-                <span className="text-[11px] text-slate-500 uppercase tracking-wider block font-semibold">
-                  Band / Grup Musik
-                </span>
-                <span className="text-xs font-bold text-slate-200">
-                  {activeSongDetail.band}
-                </span>
+                <span className="text-[11px] text-slate-400 block">Band / Grup Musik:</span>
+                <span className="font-medium text-slate-200">{activeSongDetail.band}</span>
               </div>
               <div>
-                <span className="text-[11px] text-slate-500 uppercase tracking-wider block font-semibold">
-                  Tahun Lagu Dibuat
-                </span>
-                <span className="text-xs font-bold text-slate-200">
-                  {activeSongDetail.year} (1990 - 2010)
-                </span>
+                <span className="text-[11px] text-slate-400 block">Tahun Rilis:</span>
+                <span className="font-medium text-slate-200">{activeSongDetail.year}</span>
               </div>
               <div>
-                <span className="text-[11px] text-slate-500 uppercase tracking-wider block font-semibold">
-                  Genre Musik
-                </span>
-                <span className="text-xs font-bold text-slate-200">
-                  {activeSongDetail.genre}
-                </span>
+                <span className="text-[11px] text-slate-400 block">Genre:</span>
+                <span className="font-medium text-slate-200">{activeSongDetail.genre}</span>
               </div>
               <div>
-                <span className="text-[11px] text-slate-500 uppercase tracking-wider block font-semibold">
-                  Kota Asal
-                </span>
-                <span className="text-xs font-bold text-slate-200">
-                  {activeSongDetail.origin}
-                </span>
+                <span className="text-[11px] text-slate-400 block">Kota Asal:</span>
+                <span className="font-medium text-slate-200">{activeSongDetail.origin}</span>
               </div>
             </div>
 
             {/* ALASAN MASIH VIRAL */}
-            <div className="mb-6 bg-emerald-950/20 border border-emerald-500/20 p-3.5 rounded-xl">
-              <span className="text-xs font-bold text-emerald-400 block mb-1">
-                🔥 Kenapa Masih Viral & Hits Sampai Sekarang?
+            <div className="mb-4 bg-slate-900/50 border border-slate-700/60 p-3 rounded-lg text-xs">
+              <span className="font-semibold text-slate-200 block mb-0.5">
+                Kenapa Masih Viral & Hits Sekarang:
               </span>
-              <p className="text-xs text-slate-300 leading-relaxed">
+              <p className="text-slate-300 leading-relaxed">
                 {activeSongDetail.whyViralNow}
               </p>
             </div>
 
-            {/* SECTION REKOMENDASI 1: PENYANYI / BAND YANG SAMA */}
-            <div className="mb-6">
-              <div className="flex items-center justify-between mb-2.5">
-                <h4 className="text-xs font-bold text-slate-300 uppercase tracking-wider flex items-center gap-1.5">
-                  <span>🎤</span>
-                  <span>
-                    Lagu Lain dari Penyanyi / Band yang Sama ({activeSongDetail.artist}):
-                  </span>
-                </h4>
-              </div>
+            {/* REKOMENDASI 1: PENYANYI / BAND YANG SAMA */}
+            <div className="mb-4">
+              <h4 className="text-xs font-semibold text-slate-300 mb-2">
+                Lagu Lain dari Penyanyi / Band yang Sama:
+              </h4>
 
               {sameArtistRecommendations.length === 0 ? (
-                <p className="text-xs text-slate-500 italic bg-slate-950 p-3 rounded-lg border border-slate-800">
-                  Tidak ada lagu lain dari penyanyi ini dalam database 1990-2010.
+                <p className="text-xs text-slate-400 italic">
+                  Tidak ada lagu lain dari artis ini dalam katalog 1990-2010.
                 </p>
               ) : (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {sameArtistRecommendations.map((rec) => (
                     <div
                       key={rec.id}
                       onClick={() => setActiveSongDetail(rec)}
-                      className="p-3 bg-slate-950 hover:bg-slate-800/80 rounded-xl border border-slate-800 hover:border-emerald-500/40 transition cursor-pointer flex items-center justify-between group"
+                      className="p-2.5 bg-slate-900/60 hover:bg-slate-700/60 rounded-lg border border-slate-700/60 transition cursor-pointer flex items-center justify-between"
                     >
-                      <div className="flex items-center space-x-3 truncate">
-                        <img
-                          src={rec.coverUrl}
-                          alt={rec.title}
-                          className="w-10 h-10 rounded-lg object-cover shrink-0"
-                        />
-                        <div className="truncate">
-                          <p className="text-xs font-bold text-white group-hover:text-emerald-400 truncate">
-                            {rec.title}
-                          </p>
-                          <p className="text-[11px] text-slate-400 truncate">
-                            Tahun {rec.year} • {rec.genre}
-                          </p>
-                        </div>
+                      <div className="truncate">
+                        <p className="text-xs font-semibold text-white truncate">{rec.title}</p>
+                        <p className="text-[11px] text-slate-400 truncate">
+                          Tahun {rec.year} • {rec.genre}
+                        </p>
                       </div>
-                      <span className="text-xs text-emerald-400 font-bold ml-2">&rarr;</span>
+                      <span className="text-xs text-slate-400 ml-2">&rarr;</span>
                     </div>
                   ))}
                 </div>
               )}
             </div>
 
-            {/* SECTION REKOMENDASI 2: GENRE YANG SAMA */}
-            <div className="mb-6">
-              <div className="flex items-center justify-between mb-2.5">
-                <h4 className="text-xs font-bold text-slate-300 uppercase tracking-wider flex items-center gap-1.5">
-                  <span>🎸</span>
-                  <span>
-                    Rekomendasi Lagu Serupa dengan Genre yang Sama ({activeSongDetail.genre}):
-                  </span>
-                </h4>
-              </div>
+            {/* REKOMENDASI 2: GENRE YANG SAMA */}
+            <div className="mb-4">
+              <h4 className="text-xs font-semibold text-slate-300 mb-2">
+                Rekomendasi Lagu dengan Genre yang Sama ({activeSongDetail.genre}):
+              </h4>
 
               {sameGenreRecommendations.length === 0 ? (
-                <p className="text-xs text-slate-500 italic bg-slate-950 p-3 rounded-lg border border-slate-800">
+                <p className="text-xs text-slate-400 italic">
                   Belum ada lagu lain dalam genre ini.
                 </p>
               ) : (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {sameGenreRecommendations.map((rec) => (
                     <div
                       key={rec.id}
                       onClick={() => setActiveSongDetail(rec)}
-                      className="p-3 bg-slate-950 hover:bg-slate-800/80 rounded-xl border border-slate-800 hover:border-emerald-500/40 transition cursor-pointer flex items-center justify-between group"
+                      className="p-2.5 bg-slate-900/60 hover:bg-slate-700/60 rounded-lg border border-slate-700/60 transition cursor-pointer flex items-center justify-between"
                     >
-                      <div className="flex items-center space-x-3 truncate">
-                        <img
-                          src={rec.coverUrl}
-                          alt={rec.title}
-                          className="w-10 h-10 rounded-lg object-cover shrink-0"
-                        />
-                        <div className="truncate">
-                          <p className="text-xs font-bold text-white group-hover:text-emerald-400 truncate">
-                            {rec.title}
-                          </p>
-                          <p className="text-[11px] text-slate-400 truncate">
-                            {rec.artist} • {rec.year}
-                          </p>
-                        </div>
+                      <div className="truncate">
+                        <p className="text-xs font-semibold text-white truncate">{rec.title}</p>
+                        <p className="text-[11px] text-slate-400 truncate">
+                          {rec.artist} • {rec.year}
+                        </p>
                       </div>
-                      <span className="text-xs text-emerald-400 font-bold ml-2">&rarr;</span>
+                      <span className="text-xs text-slate-400 ml-2">&rarr;</span>
                     </div>
                   ))}
                 </div>
               )}
             </div>
 
-            {/* TOMBOL TOGGLE TRIPLE RDF */}
-            <div className="border-t border-slate-800 pt-4">
+            {/* FOOTER MODAL (SPOTIFY & TOGGLE RDF) */}
+            <div className="border-t border-slate-700 pt-3 flex items-center justify-between text-xs">
+              <a
+                href={activeSongDetail.spotifyUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="px-3 py-1.5 rounded-md bg-emerald-600 hover:bg-emerald-500 text-white font-medium transition inline-flex items-center gap-1.5"
+              >
+                <span>Putar di Spotify</span>
+                <span>↗</span>
+              </a>
+
               <button
                 onClick={() => setActiveRdfView(!activeRdfView)}
-                className="text-xs text-slate-400 hover:text-emerald-400 flex items-center gap-1.5 font-medium transition cursor-pointer"
+                className="text-slate-400 hover:text-slate-200 transition cursor-pointer"
               >
-                <span>{activeRdfView ? '▲ Sembunyikan' : '▼ Tampilkan'} Triples RDF Semantik (Subject-Predicate-Object)</span>
+                {activeRdfView ? 'Tutup Triples RDF' : 'Lihat Triples RDF'}
               </button>
-
-              {activeRdfView && (
-                <div className="mt-3 bg-slate-950 p-3.5 rounded-xl border border-slate-800 text-[11px] font-mono text-slate-300 overflow-x-auto space-y-1">
-                  <div>&lt;{activeSongDetail.uri}&gt; a ex:Song, schema:MusicRecording .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; schema:name &quot;{activeSongDetail.title}&quot; .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; schema:byArtist &quot;{activeSongDetail.artist}&quot; .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; schema:composer &quot;{activeSongDetail.composer}&quot; .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; ex:singer &quot;{activeSongDetail.singer}&quot; .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; ex:band &quot;{activeSongDetail.band}&quot; .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; schema:datePublished &quot;{activeSongDetail.year}&quot;^^xsd:gYear .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; schema:genre &quot;{activeSongDetail.genre}&quot; .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; schema:inAlbum &quot;{activeSongDetail.album}&quot; .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; ex:origin &quot;{activeSongDetail.origin}&quot; .</div>
-                  <div>&lt;{activeSongDetail.uri}&gt; ex:whyViralNow &quot;{activeSongDetail.whyViralNow}&quot; .</div>
-                </div>
-              )}
             </div>
+
+            {/* TRIPLE RDF PREVIEW */}
+            {activeRdfView && (
+              <div className="mt-3 bg-slate-900 p-3 rounded-lg border border-slate-700 text-[11px] font-mono text-slate-300 overflow-x-auto space-y-1">
+                <div>&lt;{activeSongDetail.uri}&gt; a ex:Song, schema:MusicRecording .</div>
+                <div>&lt;{activeSongDetail.uri}&gt; schema:name &quot;{activeSongDetail.title}&quot; .</div>
+                <div>&lt;{activeSongDetail.uri}&gt; schema:byArtist &quot;{activeSongDetail.artist}&quot; .</div>
+                <div>&lt;{activeSongDetail.uri}&gt; schema:composer &quot;{activeSongDetail.composer}&quot; .</div>
+                <div>&lt;{activeSongDetail.uri}&gt; ex:singer &quot;{activeSongDetail.singer}&quot; .</div>
+                <div>&lt;{activeSongDetail.uri}&gt; ex:band &quot;{activeSongDetail.band}&quot; .</div>
+                <div>&lt;{activeSongDetail.uri}&gt; schema:datePublished &quot;{activeSongDetail.year}&quot;^^xsd:gYear .</div>
+                <div>&lt;{activeSongDetail.uri}&gt; schema:genre &quot;{activeSongDetail.genre}&quot; .</div>
+              </div>
+            )}
           </div>
         </div>
       )}
 
-      {/* 5. SPARQL QUERY INSPECTOR MODAL */}
+      {/* 5. MODAL SPARQL QUERY (BERSIH) */}
       {showSparqlModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm">
-          <div className="bg-slate-900 border border-slate-700/80 rounded-2xl max-w-2xl w-full p-6 shadow-2xl relative">
-            <div className="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
-              <div className="flex items-center space-x-2">
-                <span className="w-3 h-3 rounded-full bg-emerald-400" />
-                <h3 className="font-bold text-white text-base">Live SPARQL 1.1 Query</h3>
-              </div>
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-xs">
+          <div className="bg-slate-800 border border-slate-700 rounded-xl max-w-2xl w-full p-5 shadow-xl relative">
+            <div className="flex items-center justify-between mb-3 pb-2 border-b border-slate-700">
+              <h3 className="font-semibold text-white text-sm">Syntax SPARQL 1.1 Query</h3>
               <button
                 onClick={() => setShowSparqlModal(false)}
                 className="text-slate-400 hover:text-white transition"
@@ -622,22 +508,17 @@ export default function HomePage() {
               </button>
             </div>
 
-            <p className="text-xs text-slate-400 mb-3">
-              Query ini otomatis di-generate dan dikirim ke Apache Jena Fuseki endpoint{' '}
-              <code className="text-emerald-400">/nostalgia_music/sparql</code>:
-            </p>
-
-            <pre className="p-4 bg-slate-950 rounded-xl text-xs font-mono text-emerald-300 border border-slate-800 overflow-x-auto max-h-72">
+            <pre className="p-3 bg-slate-900 rounded-lg text-xs font-mono text-slate-200 border border-slate-700 overflow-x-auto max-h-72">
               {currentSparqlQuery}
             </pre>
 
-            <div className="mt-4 flex justify-end space-x-3">
+            <div className="mt-3 flex justify-end">
               <button
                 onClick={() => {
                   navigator.clipboard.writeText(currentSparqlQuery);
                   alert('Query SPARQL berhasil disalin!');
                 }}
-                className="px-4 py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-bold rounded-lg transition"
+                className="px-3 py-1.5 bg-slate-700 hover:bg-slate-600 text-white text-xs rounded-md transition"
               >
                 Salin Query
               </button>
@@ -647,11 +528,8 @@ export default function HomePage() {
       )}
 
       {/* 6. FOOTER */}
-      <footer className="border-t border-slate-800/80 bg-slate-950 py-6 text-center text-xs text-slate-500">
+      <footer className="border-t border-slate-800 bg-slate-900 py-4 text-center text-xs text-slate-400">
         <p>&copy; 2026 IndoViral Music Search • Tugas Besar Web Semantik</p>
-        <p className="text-[11px] text-slate-600 mt-1">
-          Built with Next.js 16, Apache Jena Fuseki, RDF/Turtle (60 Lagu 1990-2010), & SPARQL 1.1
-        </p>
       </footer>
     </div>
   );
