@@ -959,3 +959,2631 @@ ex:song_ingat_ingat_lupa a ex:Song, schema:MusicRecording ;
     schema:description "Single hits paling ikonik dari grup komedi musik legendaris Indonesia Project Pop." ;
     ex:coverUrl "https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop" ;
     ex:spotifyUrl "https://open.spotify.com/search/Ingat%20Ingat%20Lupa%20Project%20Pop" .
+
+
+
+
+
+# ========================================================
+# DATASET TAMBAHAN: 50 LAGU INDONESIA (1990-2010)
+# TOTAL DATASET: 110 LAGU
+# ========================================================
+
+# --- NIKE ARDILLA ---
+
+ex:song_bintang_kehidupan a ex:Song, schema:MusicRecording ;
+    schema:name "Bintang Kehidupan" ;
+    schema:byArtist "Nike Ardilla" ;
+    schema:composer "Deddy Dores" ;
+    ex:singer "Nike Ardilla" ;
+    ex:band "Nike Ardilla" ;
+    schema:inAlbum "Bintang Kehidupan" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu nostalgia yang terus dikenal generasi baru melalui cover dan konten musik lawas." ;
+    schema:description "Salah satu lagu paling terkenal Nike Ardilla yang menjadi ikon musik pop Indonesia era 1990-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bintang%20Kehidupan%20Nike%20Ardilla" .
+
+ex:song_seberkas_sinar a ex:Song, schema:MusicRecording ;
+    schema:name "Seberkas Sinar" ;
+    schema:byArtist "Nike Ardilla" ;
+    schema:composer "Deddy Dores" ;
+    ex:singer "Nike Ardilla" ;
+    ex:band "Nike Ardilla" ;
+    schema:inAlbum "Seberkas Sinar" ;
+    schema:datePublished 1989 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Sering diputar kembali dalam playlist nostalgia musik Indonesia." ;
+    schema:description "Lagu populer Nike Ardilla yang memperkuat popularitasnya di industri musik Indonesia." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Seberkas%20Sinar%20Nike%20Ardilla" .
+
+# --- KAHITNA ---
+
+ex:song_cantik a ex:Song, schema:MusicRecording ;
+    schema:name "Cantik" ;
+    schema:byArtist "Kahitna" ;
+    schema:composer "Yovie Widianto" ;
+    ex:singer "Hedi Yunus" ;
+    ex:band "Kahitna" ;
+    schema:inAlbum "Cantik" ;
+    schema:datePublished 1996 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Sering menjadi lagu romantis untuk video pasangan dan acara pernikahan." ;
+    schema:description "Lagu romantis Kahitna dengan melodi khas Yovie Widianto yang populer sejak 1990-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cantik%20Kahitna" .
+
+ex:song_andai_dia_tahu a ex:Song, schema:MusicRecording ;
+    schema:name "Andai Dia Tahu" ;
+    schema:byArtist "Kahitna" ;
+    schema:composer "Yovie Widianto" ;
+    ex:singer "Hedi Yunus" ;
+    ex:band "Kahitna" ;
+    schema:inAlbum "Kahitna 2" ;
+    schema:datePublished 1994 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu cinta klasik yang sering dibawakan ulang dalam format akustik." ;
+    schema:description "Lagu Kahitna yang menggambarkan perasaan cinta yang belum tersampaikan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Andai%20Dia%20Tahu%20Kahitna" .
+
+ex:song_sampai_nanti a ex:Song, schema:MusicRecording ;
+    schema:name "Sampai Nanti" ;
+    schema:byArtist "Kahitna" ;
+    schema:composer "Yovie Widianto" ;
+    ex:singer "Kahitna" ;
+    ex:band "Kahitna" ;
+    schema:inAlbum "Kahitna" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Dikenal sebagai lagu nostalgia yang masih sering diputar oleh penggemar musik pop lama." ;
+    schema:description "Lagu awal Kahitna yang memperlihatkan karakter musik pop romantis grup tersebut." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sampai%20Nanti%20Kahitna" .
+
+# --- CHRISYE ---
+
+ex:song_kala_cinta_menggoda a ex:Song, schema:MusicRecording ;
+    schema:name "Kala Cinta Menggoda" ;
+    schema:byArtist "Chrisye" ;
+    schema:composer "Guruh Soekarnoputra" ;
+    ex:singer "Chrisye" ;
+    ex:band "Chrisye" ;
+    schema:inAlbum "Kala Cinta Menggoda" ;
+    schema:datePublished 1997 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Video musik dan aransemen uniknya sering dikenang dalam pembahasan musik Indonesia." ;
+    schema:description "Lagu Chrisye dengan sentuhan musik khas Guruh Soekarnoputra." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kala%20Cinta%20Menggoda%20Chrisye" .
+
+ex:song_kisah_kasih_di_sekolah a ex:Song, schema:MusicRecording ;
+    schema:name "Kisah Kasih di Sekolah" ;
+    schema:byArtist "Chrisye" ;
+    schema:composer "Obbie Messakh" ;
+    ex:singer "Chrisye" ;
+    ex:band "Chrisye" ;
+    schema:inAlbum "Resesi" ;
+    schema:datePublished 1983 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu sekolah yang sering digunakan dalam konten nostalgia masa remaja." ;
+    schema:description "Lagu populer Chrisye yang menggambarkan kenangan cinta di masa sekolah." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kisah%20Kasih%20di%20Sekolah%20Chrisye" .
+
+# --- ROSSA ---
+
+ex:song_tegar a ex:Song, schema:MusicRecording ;
+    schema:name "Tegar" ;
+    schema:byArtist "Rossa" ;
+    schema:composer "Ricky Siahaan" ;
+    ex:singer "Rossa" ;
+    ex:band "Rossa" ;
+    schema:inAlbum "Tegar" ;
+    schema:datePublished 1999 ;
+    schema:genre "Pop" ;
+    ex:origin "Sumedang" ;
+    ex:whyViralNow "Lagu galau klasik yang sering muncul dalam playlist nostalgia dan cover penyanyi." ;
+    schema:description "Lagu yang menjadi salah satu titik penting popularitas Rossa sebagai penyanyi solo." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tegar%20Rossa" .
+
+ex:song_atas_nama_cinta a ex:Song, schema:MusicRecording ;
+    schema:name "Atas Nama Cinta" ;
+    schema:byArtist "Rossa" ;
+    schema:composer "Aji Mirza Hakim" ;
+    ex:singer "Rossa" ;
+    ex:band "Rossa" ;
+    schema:inAlbum "Kembali" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Sumedang" ;
+    ex:whyViralNow "Sering digunakan sebagai soundtrack konten romantis dan perpisahan." ;
+    schema:description "Lagu balada Rossa yang dikenal dengan vokal emosional dan tema cinta." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Atas%20Nama%20Cinta%20Rossa" .
+
+ex:song_hati_yang_kau_sakiti a ex:Song, schema:MusicRecording ;
+    schema:name "Hati yang Kau Sakiti" ;
+    schema:byArtist "Rossa" ;
+    schema:composer "Enda" ;
+    ex:singer "Rossa" ;
+    ex:band "Rossa" ;
+    schema:inAlbum "Yang Terpilih" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop" ;
+    ex:origin "Sumedang" ;
+    ex:whyViralNow "Kembali populer melalui cover dan tren video emosional di media sosial." ;
+    schema:description "Lagu Rossa yang dikenal luas sebagai balada tentang kekecewaan dalam hubungan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Hati%20yang%20Kau%20Sakiti%20Rossa" .
+
+# --- POTRET ---
+
+ex:song_bagaikan_langit a ex:Song, schema:MusicRecording ;
+    schema:name "Bagaikan Langit" ;
+    schema:byArtist "Potret" ;
+    schema:composer "Melly Goeslaw" ;
+    ex:singer "Melly Goeslaw" ;
+    ex:band "Potret" ;
+    schema:inAlbum "Potret II" ;
+    schema:datePublished 1997 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu ceria yang sering dipakai untuk konten nostalgia dan video ringan." ;
+    schema:description "Lagu Potret dengan karakter vokal Melly Goeslaw dan aransemen pop yang khas." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bagaikan%20Langit%20Potret" .
+
+ex:song_bunda a ex:Song, schema:MusicRecording ;
+    schema:name "Bunda" ;
+    schema:byArtist "Potret" ;
+    schema:composer "Melly Goeslaw" ;
+    ex:singer "Melly Goeslaw" ;
+    ex:band "Potret" ;
+    schema:inAlbum "Potret III" ;
+    schema:datePublished 1998 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Sering diputar pada Hari Ibu dan digunakan dalam video penghormatan kepada orang tua." ;
+    schema:description "Lagu emosional Potret yang menjadi salah satu lagu bertema ibu paling dikenal." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bunda%20Potret" .
+
+# --- GIGI ---
+
+ex:song_11_januari a ex:Song, schema:MusicRecording ;
+    schema:name "11 Januari" ;
+    schema:byArtist "Gigi" ;
+    schema:composer "Armand Maulana" ;
+    ex:singer "Armand Maulana" ;
+    ex:band "Gigi" ;
+    schema:inAlbum "Peace, Love & Respect" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu romantis yang sering digunakan untuk memperingati tanggal spesial pasangan." ;
+    schema:description "Lagu Gigi yang dikenal dengan tema cinta dan tanggal yang memiliki makna khusus." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/11%20Januari%20Gigi" .
+
+ex:song_janji a ex:Song, schema:MusicRecording ;
+    schema:name "Janji" ;
+    schema:byArtist "Gigi" ;
+    schema:composer "Dewa Budjana" ;
+    ex:singer "Armand Maulana" ;
+    ex:band "Gigi" ;
+    schema:inAlbum "3/4" ;
+    schema:datePublished 1996 ;
+    schema:genre "Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu rock Indonesia yang tetap dikenal melalui penampilan live dan playlist klasik." ;
+    schema:description "Lagu Gigi dengan permainan gitar Dewa Budjana dan vokal khas Armand Maulana." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Janji%20Gigi" .
+
+# --- UNGU ---
+
+ex:song_cinta_dalam_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Cinta dalam Hati" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Untukmu Selamanya" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu galau yang sering digunakan untuk konten kisah cinta dan perpisahan." ;
+    schema:description "Balada Ungu yang populer dengan tema cinta yang dipendam." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cinta%20dalam%20Hati%20Ungu" .
+
+ex:song_demi_waktu a ex:Song, schema:MusicRecording ;
+    schema:name "Demi Waktu" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Melayang" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu patah hati yang sering muncul dalam video nostalgia musik 2000-an." ;
+    schema:description "Single Ungu yang membantu memperkuat popularitas band pada pertengahan 2000-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Demi%20Waktu%20Ungu" .
+
+ex:song_sejauh_mungkin a ex:Song, schema:MusicRecording ;
+    schema:name "Sejauh Mungkin" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Melayang" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Masih dikenal dalam playlist pop rock Indonesia era 2000-an." ;
+    schema:description "Lagu Ungu dengan nuansa pop rock dan tema hubungan yang penuh perasaan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sejauh%20Mungkin%20Ungu" .
+
+# --- ADA BAND ---
+
+ex:song_manusia_bodoh a ex:Song, schema:MusicRecording ;
+    schema:name "Manusia Bodoh" ;
+    schema:byArtist "Ada Band" ;
+    schema:composer "Donnie Sibarani" ;
+    ex:singer "Donnie Sibarani" ;
+    ex:band "Ada Band" ;
+    schema:inAlbum "Heaven of Love" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Sering menjadi soundtrack video galau dan cover vokal di media sosial." ;
+    schema:description "Lagu Ada Band yang populer karena melodi dan tema penyesalan dalam cinta." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Manusia%20Bodoh%20Ada%20Band" .
+
+ex:song_haruskah_ku_mati a ex:Song, schema:MusicRecording ;
+    schema:name "Haruskah Ku Mati" ;
+    schema:byArtist "Ada Band" ;
+    schema:composer "Krishna Balagita" ;
+    ex:singer "Donnie Sibarani" ;
+    ex:band "Ada Band" ;
+    schema:inAlbum "Romantic Rhapsody" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Balada populer yang sering dipakai dalam konten nostalgia musik 2000-an." ;
+    schema:description "Lagu Ada Band dengan aransemen romantis dan vokal emosional Donnie Sibarani." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Haruskah%20Ku%20Mati%20Ada%20Band" .
+
+# --- ARMADA ---
+
+ex:song_buka_hatimu a ex:Song, schema:MusicRecording ;
+    schema:name "Buka Hatimu" ;
+    schema:byArtist "Armada" ;
+    schema:composer "Rizal" ;
+    ex:singer "Rizal" ;
+    ex:band "Armada" ;
+    schema:inAlbum "Hal Terbesar" ;
+    schema:datePublished 2009 ;
+    schema:genre "Pop" ;
+    ex:origin "Palembang" ;
+    ex:whyViralNow "Lagu pop yang sering digunakan untuk konten romantis dan video nostalgia." ;
+    schema:description "Lagu Armada yang dikenal dengan melodi sederhana dan tema cinta." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Buka%20Hatimu%20Armada" .
+
+ex:song_mau_dibawa_kemana a ex:Song, schema:MusicRecording ;
+    schema:name "Mau Dibawa Kemana" ;
+    schema:byArtist "Armada" ;
+    schema:composer "Rizal" ;
+    ex:singer "Rizal" ;
+    ex:band "Armada" ;
+    schema:inAlbum "Hal Terbesar" ;
+    schema:datePublished 2009 ;
+    schema:genre "Pop" ;
+    ex:origin "Palembang" ;
+    ex:whyViralNow "Lagu tentang kepastian hubungan yang sering menjadi backsound konten pasangan." ;
+    schema:description "Salah satu lagu populer Armada yang dikenal luas pada akhir 2000-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Mau%20Dibawa%20Kemana%20Armada" .
+
+# --- MARCELL ---
+
+ex:song_f peri a ex:Song, schema:MusicRecording ;
+    schema:name "Firasat" ;
+    schema:byArtist "Marcell" ;
+    schema:composer "Dewi Lestari" ;
+    ex:singer "Marcell" ;
+    ex:band "Marcell" ;
+    schema:inAlbum "Marcell" ;
+    schema:datePublished 2003 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu romantis yang sering dibawakan ulang dalam format akustik." ;
+    schema:description "Lagu Marcell yang dikenal dengan tema perasaan dan firasat dalam hubungan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Firasat%20Marcell" .
+
+ex:song_semusim a ex:Song, schema:MusicRecording ;
+    schema:name "Semusim" ;
+    schema:byArtist "Marcell" ;
+    schema:composer "Marcell Siahaan" ;
+    ex:singer "Marcell" ;
+    ex:band "Marcell" ;
+    schema:inAlbum "Marcell" ;
+    schema:datePublished 2003 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu pop nostalgia yang masih dikenal dalam playlist romantis Indonesia." ;
+    schema:description "Balada Marcell dengan melodi lembut dan tema hubungan yang berkesan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Semusim%20Marcell" .
+
+# --- JUDIKA ---
+
+ex:song_bukan_dia_tapi_aku a ex:Song, schema:MusicRecording ;
+    schema:name "Bukan Dia Tapi Aku" ;
+    schema:byArtist "Judika" ;
+    schema:composer "Judika" ;
+    ex:singer "Judika" ;
+    ex:band "Judika" ;
+    schema:inAlbum "Setengah Mati Merindu" ;
+    schema:datePublished 2010 ;
+    schema:genre "Pop" ;
+    ex:origin "Sidikalang" ;
+    ex:whyViralNow "Lagu galau yang sering menjadi pilihan cover vokal dan konten patah hati." ;
+    schema:description "Balada Judika yang dikenal dengan vokal kuat dan tema cinta yang menyakitkan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bukan%20Dia%20Tapi%20Aku%20Judika" .
+
+ex:song_sampai_akhir a ex:Song, schema:MusicRecording ;
+    schema:name "Sampai Akhir" ;
+    schema:byArtist "Judika" ;
+    schema:composer "Judika" ;
+    ex:singer "Judika" ;
+    ex:band "Judika" ;
+    schema:inAlbum "Setengah Mati Merindu" ;
+    schema:datePublished 2010 ;
+    schema:genre "Pop" ;
+    ex:origin "Sidikalang" ;
+    ex:whyViralNow "Lagu romantis yang sering digunakan dalam video pernikahan dan kisah pasangan." ;
+    schema:description "Lagu Judika dengan tema kesetiaan dan komitmen dalam hubungan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sampai%20Akhir%20Judika" .
+
+# --- VAGETOZ ---
+
+ex:song_saat_kau_pergi a ex:Song, schema:MusicRecording ;
+    schema:name "Saat Kau Pergi" ;
+    schema:byArtist "Vagetoz" ;
+    schema:composer "Vagetoz" ;
+    ex:singer "Teguh" ;
+    ex:band "Vagetoz" ;
+    schema:inAlbum "Kehadiranmu" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop" ;
+    ex:origin "Cirebon" ;
+    ex:whyViralNow "Lagu galau populer yang sering muncul dalam video nostalgia musik 2000-an." ;
+    schema:description "Lagu Vagetoz yang dikenal dengan melodi sederhana dan tema kehilangan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Saat%20Kau%20Pergi%20Vagetoz" .
+
+ex:song_kehadiranmu a ex:Song, schema:MusicRecording ;
+    schema:name "Kehadiranmu" ;
+    schema:byArtist "Vagetoz" ;
+    schema:composer "Vagetoz" ;
+    ex:singer "Teguh" ;
+    ex:band "Vagetoz" ;
+    schema:inAlbum "Kehadiranmu" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop" ;
+    ex:origin "Cirebon" ;
+    ex:whyViralNow "Sering digunakan dalam playlist nostalgia dan video kenangan pasangan." ;
+    schema:description "Lagu populer Vagetoz yang mengangkat tema cinta dan kehadiran seseorang." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kehadiranmu%20Vagetoz" .
+
+# --- LETTO ---
+
+ex:song_ruang_rindu a ex:Song, schema:MusicRecording ;
+    schema:name "Ruang Rindu" ;
+    schema:byArtist "Letto" ;
+    schema:composer "Noe" ;
+    ex:singer "Noe" ;
+    ex:band "Letto" ;
+    schema:inAlbum "Truth, Cry and Lie" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu nostalgia yang sering digunakan dalam konten rindu dan kenangan." ;
+    schema:description "Lagu Letto dengan melodi lembut dan tema kerinduan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Ruang%20Rindu%20Letto" .
+
+ex:song_sebelum_cahaya a ex:Song, schema:MusicRecording ;
+    schema:name "Sebelum Cahaya" ;
+    schema:byArtist "Letto" ;
+    schema:composer "Noe" ;
+    ex:singer "Noe" ;
+    ex:band "Letto" ;
+    schema:inAlbum "Don't Make Me Sad" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu emosional yang sering muncul dalam playlist musik Indonesia era 2000-an." ;
+    schema:description "Lagu Letto yang dikenal dengan aransemen pop lembut dan lirik reflektif." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sebelum%20Cahaya%20Letto" .
+
+# --- SAMSONS ---
+
+ex:song_kenangan_terindah a ex:Song, schema:MusicRecording ;
+    schema:name "Kenangan Terindah" ;
+    schema:byArtist "Samsons" ;
+    schema:composer "Bams" ;
+    ex:singer "Bams" ;
+    ex:band "Samsons" ;
+    schema:inAlbum "Naluri Lelaki" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu nostalgia yang sering digunakan dalam video kenangan dan perpisahan." ;
+    schema:description "Balada Samsons yang menjadi salah satu lagu pop rock terkenal pada 2000-an." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kenangan%20Terindah%20Samsons" .
+
+ex:song_naluri_lelaki a ex:Song, schema:MusicRecording ;
+    schema:name "Naluri Lelaki" ;
+    schema:byArtist "Samsons" ;
+    schema:composer "Bams" ;
+    ex:singer "Bams" ;
+    ex:band "Samsons" ;
+    schema:inAlbum "Naluri Lelaki" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Sering dikenang sebagai lagu pop rock Indonesia era 2000-an." ;
+    schema:description "Lagu Samsons yang memperkenalkan karakter musik pop rock grup tersebut." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Naluri%20Lelaki%20Samsons" .
+
+# --- DRIVE ---
+
+ex:song_bersama_bintang a ex:Song, schema:MusicRecording ;
+    schema:name "Bersama Bintang" ;
+    schema:byArtist "Drive" ;
+    schema:composer "Anji" ;
+    ex:singer "Anji" ;
+    ex:band "Drive" ;
+    schema:inAlbum "Esok Lebih Baik" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu nostalgia yang kerap digunakan dalam konten romantis dan kenangan." ;
+    schema:description "Lagu Drive yang dikenal luas melalui melodi pop rock dan vokal Anji." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bersama%20Bintang%20Drive" .
+
+ex:song_melepasmu a ex:Song, schema:MusicRecording ;
+    schema:name "Melepasmu" ;
+    schema:byArtist "Drive" ;
+    schema:composer "Anji" ;
+    ex:singer "Anji" ;
+    ex:band "Drive" ;
+    schema:inAlbum "Esok Lebih Baik" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu perpisahan yang sering digunakan dalam video galau dan nostalgia." ;
+    schema:description "Balada Drive tentang merelakan seseorang yang dicintai." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Melepasmu%20Drive" .
+
+# --- RADJA ---
+
+ex:song_jujur a ex:Song, schema:MusicRecording ;
+    schema:name "Jujur" ;
+    schema:byArtist "Radja" ;
+    schema:composer "Ian Kasela" ;
+    ex:singer "Ian Kasela" ;
+    ex:band "Radja" ;
+    schema:inAlbum "Manusia Biasa" ;
+    schema:datePublished 2003 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Banjarmasin" ;
+    ex:whyViralNow "Lagu pop rock yang sering dibawakan ulang dalam acara musik dan konten nostalgia." ;
+    schema:description "Single Radja yang membantu band tersebut meraih popularitas nasional." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jujur%20Radja" .
+
+ex:song_bulan a ex:Song, schema:MusicRecording ;
+    schema:name "Bulan" ;
+    schema:byArtist "Radja" ;
+    schema:composer "Ian Kasela" ;
+    ex:singer "Ian Kasela" ;
+    ex:band "Radja" ;
+    schema:inAlbum "Langkah Baru" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Banjarmasin" ;
+    ex:whyViralNow "Lagu Radja yang masih dikenal dalam playlist musik Indonesia awal 2000-an." ;
+    schema:description "Lagu pop rock Radja dengan melodi yang mudah diingat." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bulan%20Radja" .
+
+# --- NAFF ---
+
+ex:song_akhirnya_ku_menemukanmu a ex:Song, schema:MusicRecording ;
+    schema:name "Akhirnya Ku Menemukanmu" ;
+    schema:byArtist "Naff" ;
+    schema:composer "Dedi Setiawan" ;
+    ex:singer "Ady" ;
+    ex:band "Naff" ;
+    schema:inAlbum "Isyarat Hati" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu romantis yang sering digunakan dalam video pasangan dan pernikahan." ;
+    schema:description "Lagu Naff yang populer dengan tema menemukan cinta sejati." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Akhirnya%20Ku%20Menemukanmu%20Naff" .
+
+ex:song_kau_masih_kekasihku a ex:Song, schema:MusicRecording ;
+    schema:name "Kau Masih Kekasihku" ;
+    schema:byArtist "Naff" ;
+    schema:composer "Dedi Setiawan" ;
+    ex:singer "Ady" ;
+    ex:band "Naff" ;
+    schema:inAlbum "Isyarat Hati" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Sering dikenang sebagai lagu cinta dan nostalgia musik pop rock Indonesia." ;
+    schema:description "Lagu Naff dengan tema cinta yang masih tersimpan setelah perpisahan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kau%20Masih%20Kekasihku%20Naff" .
+
+# --- KERISPATIH ---
+
+ex:song_tapi_bukan_aku a ex:Song, schema:MusicRecording ;
+    schema:name "Tapi Bukan Aku" ;
+    schema:byArtist "Kerispatih" ;
+    schema:composer "Badai" ;
+    ex:singer "Sammy Simorangkir" ;
+    ex:band "Kerispatih" ;
+    schema:inAlbum "Kejujuran Hati" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Balada galau yang sering menjadi pilihan cover penyanyi dan konten perpisahan." ;
+    schema:description "Lagu Kerispatih yang dikenal dengan tema cinta tak berbalas." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tapi%20Bukan%20Aku%20Kerispatih" .
+
+ex:song_kejujuran_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Kejujuran Hati" ;
+    schema:byArtist "Kerispatih" ;
+    schema:composer "Badai" ;
+    ex:singer "Sammy Simorangkir" ;
+    ex:band "Kerispatih" ;
+    schema:inAlbum "Kejujuran Hati" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu nostalgia yang masih populer dalam playlist balada Indonesia." ;
+    schema:description "Lagu Kerispatih yang mengangkat tema ketulusan dan kejujuran dalam cinta." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kejujuran%20Hati%20Kerispatih" .
+
+# --- PETERPAN / NOAH ---
+
+ex:song_bintang_di_surga a ex:Song, schema:MusicRecording ;
+    schema:name "Bintang di Surga" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Bintang di Surga" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu ikonik yang sering dibawakan ulang dalam konser dan konten nostalgia." ;
+    schema:description "Lagu utama album Peterpan yang menjadi salah satu karya paling terkenal band tersebut." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bintang%20di%20Surga%20Peterpan" .
+
+ex:song_kukatakan_dengan_indah a ex:Song, schema:MusicRecording ;
+    schema:name "Kukatakan dengan Indah" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Bintang di Surga" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu yang sering diputar kembali dalam playlist pop rock Indonesia." ;
+    schema:description "Lagu Peterpan dengan aransemen gitar dan vokal khas Ariel." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kukatakan%20dengan%20Indah%20Peterpan" .
+
+# --- DEWA 19 ---
+
+ex:song_cinta_gila a ex:Song, schema:MusicRecording ;
+    schema:name "Cinta Gila" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Laskar Cinta" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu Dewa 19 yang sering dikenang dalam playlist rock Indonesia era 2000-an." ;
+    schema:description "Lagu Dewa 19 dengan karakter rock dan tema cinta yang intens." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cinta%20Gila%20Dewa%2019" .
+
+ex:song_laskar_cinta a ex:Song, schema:MusicRecording ;
+    schema:name "Laskar Cinta" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Laskar Cinta" ;
+    schema:datePublished 2004 ;
+    schema:genre "Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu dengan energi konser yang sering dinyanyikan bersama oleh penggemar." ;
+    schema:description "Lagu Dewa 19 yang memadukan rock dan pesan persatuan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Laskar%20Cinta%20Dewa%2019" .
+
+# --- SHEILA ON 7 ---
+
+ex:song_pemuja_rahasia a ex:Song, schema:MusicRecording ;
+    schema:name "Pemuja Rahasia" ;
+    schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
+    schema:inAlbum "Pejantan Tangguh" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Tema cinta diam-diam sering digunakan dalam konten romantis dan nostalgia." ;
+    schema:description "Lagu Sheila on 7 tentang seseorang yang menyimpan perasaan secara diam-diam." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Pemuja%20Rahasia%20Sheila%20on%207" .
+
+ex:song_jadikan_aku_pacarmu a ex:Song, schema:MusicRecording ;
+    schema:name "Jadikan Aku Pacarmu" ;
+    schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
+    schema:inAlbum "07 Des" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu ceria yang sering dipakai dalam konten pendek bertema cinta." ;
+    schema:description "Lagu Sheila on 7 dengan nuansa pop ringan dan ajakan romantis." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jadikan%20Aku%20Pacarmu%20Sheila%20on%207" .
+
+# --- PADI ---
+
+ex:song_semua_tak_sama a ex:Song, schema:MusicRecording ;
+    schema:name "Semua Tak Sama" ;
+    schema:byArtist "Padi" ;
+    schema:composer "Piyu" ;
+    ex:singer "Fadly" ;
+    ex:band "Padi" ;
+    schema:inAlbum "Sesuatu yang Tertunda" ;
+    schema:datePublished 2001 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu nostalgia yang sering muncul dalam playlist musik Indonesia awal 2000-an." ;
+    schema:description "Lagu Padi dengan tema perubahan dan kenangan dalam hubungan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Semua%20Tak%20Sama%20Padi" .
+
+ex:song_sang_penghibur a ex:Song, schema:MusicRecording ;
+    schema:name "Sang Penghibur" ;
+    schema:byArtist "Padi" ;
+    schema:composer "Piyu" ;
+    ex:singer "Fadly" ;
+    ex:band "Padi" ;
+    schema:inAlbum "Tak Hanya Diam" ;
+    schema:datePublished 2007 ;
+    schema:genre "Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu rock yang tetap dikenal melalui penampilan panggung dan playlist klasik." ;
+    schema:description "Lagu Padi dengan aransemen rock dan karakter vokal Fadly." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sang%20Penghibur%20Padi" .
+
+# --- LAGU POP INDONESIA LAINNYA ---
+
+ex:song_cinta_terlarang a ex:Song, schema:MusicRecording ;
+    schema:name "Cinta Terlarang" ;
+    schema:byArtist "The Virgin" ;
+    schema:composer "Mita & Dara" ;
+    ex:singer "Mita dan Dara" ;
+    ex:band "The Virgin" ;
+    schema:inAlbum "Yes I Am" ;
+    schema:datePublished 2009 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu populer yang sering digunakan dalam konten nostalgia musik 2000-an." ;
+    schema:description "Lagu The Virgin dengan tema hubungan yang tidak mudah dijalani." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cinta%20Terlarang%20The%20Virgin" .
+
+ex:song_kamu_yang_pertama a ex:Song, schema:MusicRecording ;
+    schema:name "Kamu yang Pertama" ;
+    schema:byArtist "Geisha" ;
+    schema:composer "Momo" ;
+    ex:singer "Momo" ;
+    ex:band "Geisha" ;
+    schema:inAlbum "Anugerah Terindah" ;
+    schema:datePublished 2009 ;
+    schema:genre "Pop" ;
+    ex:origin "Pekanbaru" ;
+    ex:whyViralNow "Lagu nostalgia yang dikenal dalam playlist pop Indonesia akhir 2000-an." ;
+    schema:description "Lagu Geisha dengan tema cinta pertama dan kenangan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kamu%20yang%20Pertama%20Geisha" .
+
+ex:song_selalu_mengalah a ex:Song, schema:MusicRecording ;
+    schema:name "Selalu Mengalah" ;
+    schema:byArtist "Seventeen" ;
+    schema:composer "Yudhi Rus Harjanto" ;
+    ex:singer "Ifan" ;
+    ex:band "Seventeen" ;
+    schema:inAlbum "Lelaki Hebat" ;
+    schema:datePublished 2008 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu galau yang sering muncul dalam konten nostalgia dan cover akustik." ;
+    schema:description "Lagu Seventeen tentang pengorbanan dan ketulusan dalam hubungan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Selalu%20Mengalah%20Seventeen" .
+
+ex:song_jaga_selalu_hatimu a ex:Song, schema:MusicRecording ;
+    schema:name "Jaga Selalu Hatimu" ;
+    schema:byArtist "Seventeen" ;
+    schema:composer "Yudhi Rus Harjanto" ;
+    ex:singer "Ifan" ;
+    ex:band "Seventeen" ;
+    schema:inAlbum "Dunia yang Indah" ;
+    schema:datePublished 2010 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu romantis yang sering digunakan untuk video pasangan dan pernikahan." ;
+    schema:description "Lagu Seventeen yang mengangkat tema menjaga cinta dan kesetiaan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jaga%20Selalu%20Hatimu%20Seventeen" .
+
+ex:song_pelangi_di_matamu a ex:Song, schema:MusicRecording ;
+    schema:name "Pelangi di Matamu" ;
+    schema:byArtist "Jamrud" ;
+    schema:composer "Azis Mangasi Siagian" ;
+    ex:singer "Krisyanto" ;
+    ex:band "Jamrud" ;
+    schema:inAlbum "Ningrat" ;
+    schema:datePublished 1999 ;
+    schema:genre "Rock" ;
+    ex:origin "Cimahi" ;
+    ex:whyViralNow "Lagu rock romantis yang sering dinyanyikan bersama saat konser dan karaoke." ;
+    schema:description "Lagu Jamrud yang memadukan musik rock dengan tema cinta." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Pelangi%20di%20Matamu%20Jamrud" .
+
+ex:song_sulit a ex:Song, schema:MusicRecording ;
+    schema:name "Sulit" ;
+    schema:byArtist "劉? " ;
+    schema:composer "Dewa Budjana" ;
+    ex:singer "Dewa Budjana" ;
+    ex:band "Dewa Budjana" ;
+    schema:inAlbum "Nusa Damai" ;
+    schema:datePublished 2000 ;
+    schema:genre "Instrumental" ;
+    ex:origin "Bali" ;
+    ex:whyViralNow "Musik instrumental yang sering digunakan sebagai latar video santai." ;
+    schema:description "Karya instrumental gitar dengan nuansa musik yang tenang." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Dewa%20Budjana%20instrumental" .
+
+ex:song_satu_nama_tetap_dihati a ex:Song, schema:MusicRecording ;
+    schema:name "Satu Nama Tetap di Hati" ;
+    schema:byArtist "Ebiet G. Ade" ;
+    schema:composer "Ebiet G. Ade" ;
+    ex:singer "Ebiet G. Ade" ;
+    ex:band "Ebiet G. Ade" ;
+    schema:inAlbum "Best of the Best" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop Folk" ;
+    ex:origin "Banjarnegara" ;
+    ex:whyViralNow "Lagu nostalgia yang dikenal luas dalam playlist musik folk Indonesia." ;
+    schema:description "Lagu Ebiet G. Ade dengan tema kenangan dan cinta yang bertahan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Ebiet%20G%20Ade%20Satu%20Nama%20Tetap%20di%20Hati" .
+
+ex:song_berita_kepada_kawan a ex:Song, schema:MusicRecording ;
+    schema:name "Berita kepada Kawan" ;
+    schema:byArtist "Ebiet G. Ade" ;
+    schema:composer "Ebiet G. Ade" ;
+    ex:singer "Ebiet G. Ade" ;
+    ex:band "Ebiet G. Ade" ;
+    schema:inAlbum "Camellia III" ;
+    schema:datePublished 1982 ;
+    schema:genre "Pop Folk" ;
+    ex:origin "Banjarnegara" ;
+    ex:whyViralNow "Lagu reflektif yang sering digunakan dalam konten sosial dan lingkungan." ;
+    schema:description "Lagu Ebiet G. Ade yang dikenal dengan pesan kemanusiaan dan kepedulian." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Berita%20kepada%20Kawan%20Ebiet%20G%20Ade" .
+
+ex:song_bento a ex:Song, schema:MusicRecording ;
+    schema:name "Bento" ;
+    schema:byArtist "Iwan Fals" ;
+    schema:composer "Iwan Fals" ;
+    ex:singer "Iwan Fals" ;
+    ex:band "Iwan Fals" ;
+    schema:inAlbum "Swami I" ;
+    schema:datePublished 1989 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu kritik sosial yang tetap relevan dan sering dibawakan dalam pertunjukan musik." ;
+    schema:description "Lagu Iwan Fals yang dikenal dengan kritik sosial dan gaya musik rock." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bento%20Iwan%20Fals" .
+
+ex:song_bongkar a ex:Song, schema:MusicRecording ;
+    schema:name "Bongkar" ;
+    schema:byArtist "Iwan Fals" ;
+    schema:composer "Iwan Fals" ;
+    ex:singer "Iwan Fals" ;
+    ex:band "Swami" ;
+    schema:inAlbum "Swami I" ;
+    schema:datePublished 1989 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu dengan pesan sosial yang terus dinyanyikan dalam acara musik dan demonstrasi damai." ;
+    schema:description "Karya Iwan Fals bersama Swami yang menjadi salah satu lagu kritik sosial terkenal." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bongkar%20Iwan%20Fals" .
+
+ex:song_kepada_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Kepada Hati" ;
+    schema:byArtist "Ruth Sahanaya" ;
+    schema:composer "Ruth Sahanaya" ;
+    ex:singer "Ruth Sahanaya" ;
+    ex:band "Ruth Sahanaya" ;
+    schema:inAlbum "Kembali" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu pop klasik yang dikenal dalam playlist nostalgia musik Indonesia." ;
+    schema:description "Lagu Ruth Sahanaya dengan vokal kuat dan nuansa pop romantis." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Ruth%20Sahanaya%20Kepada%20Hati" .
+
+ex:song_mencintaimu a ex:Song, schema:MusicRecording ;
+    schema:name "Mencintaimu" ;
+    schema:byArtist "Krisdayanti" ;
+    schema:composer "Anang Hermansyah" ;
+    ex:singer "Krisdayanti" ;
+    ex:band "Krisdayanti" ;
+    schema:inAlbum "Mencintaimu" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Batu" ;
+    ex:whyViralNow "Lagu romantis yang sering dibawakan ulang dan digunakan dalam video pernikahan." ;
+    schema:description "Balada Krisdayanti yang dikenal dengan vokal dan aransemen romantis." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Mencintaimu%20Krisdayanti" .
+
+ex:song_pilihlah_aku a ex:Song, schema:MusicRecording ;
+    schema:name "Pilihlah Aku" ;
+    schema:byArtist "Krisdayanti" ;
+    schema:composer "Anang Hermansyah" ;
+    ex:singer "Krisdayanti" ;
+    ex:band "Krisdayanti" ;
+    schema:inAlbum "Cahaya" ;
+    schema:datePublished 1998 ;
+    schema:genre "Pop" ;
+    ex:origin "Batu" ;
+    ex:whyViralNow "Lagu pop nostalgia yang masih dikenal dari era musik Indonesia 1990-an." ;
+    schema:description "Lagu Krisdayanti dengan tema cinta dan pilihan dalam hubungan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Pilihlah%20Aku%20Krisdayanti" .
+
+ex:song_cinta_sejati a ex:Song, schema:MusicRecording ;
+    schema:name "Cinta Sejati" ;
+    schema:byArtist "Bunga Citra Lestari" ;
+    schema:composer "Melly Goeslaw" ;
+    ex:singer "Bunga Citra Lestari" ;
+    ex:band "Bunga Citra Lestari" ;
+    schema:inAlbum "Cinta Pertama" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu romantis yang sering digunakan untuk konten cinta dan kenangan." ;
+    schema:description "Lagu BCL yang dikenal dengan tema cinta yang tulus dan mendalam." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cinta%20Sejati%20Bunga%20Citra%20Lestari" .
+
+ex:song_sunny a ex:Song, schema:MusicRecording ;
+    schema:name "Sunny" ;
+    schema:byArtist "Bunga Citra Lestari" ;
+    schema:composer "Ari Seno" ;
+    ex:singer "Bunga Citra Lestari" ;
+    ex:band "Bunga Citra Lestari" ;
+    schema:inAlbum "Cinta Pertama" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu ceria yang dikenal dari soundtrack film dan playlist pop 2000-an." ;
+    schema:description "Lagu BCL yang menjadi bagian dari soundtrack film Cinta Pertama." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sunny%20Bunga%20Citra%20Lestari" .
+
+ex:song_sahabat_sejati a ex:Song, schema:MusicRecording ;
+    schema:name "Sahabat Sejati" ;
+    schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
+    schema:inAlbum "Kisah Klasik Untuk Masa Depan" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu persahabatan yang sering digunakan dalam video reuni dan kenangan sekolah." ;
+    schema:description "Lagu Sheila on 7 yang menggambarkan persahabatan dan kenangan masa muda." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sahabat%20Sejati%20Sheila%20on%207" .
+
+ex:song_lagu_cinta a ex:Song, schema:MusicRecording ;
+    schema:name "Lagu Cinta" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Bintang Lima" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu romantis Dewa 19 yang sering diputar kembali dalam playlist nostalgia." ;
+    schema:description "Lagu Dewa 19 dari album Bintang Lima dengan tema cinta dan kerinduan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Lagu%20Cinta%20Dewa%2019" .
+
+ex:song_satu_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Satu Hati" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Ari Lasso" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Format Masa Depan" ;
+    schema:datePublished 1994 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu klasik Dewa 19 yang tetap dikenal oleh penggemar musik Indonesia." ;
+    schema:description "Lagu Dewa 19 era Ari Lasso dengan tema cinta dan kesetiaan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Satu%20Hati%20Dewa%2019" .
+
+ex:song_masih_ada a ex:Song, schema:MusicRecording ;
+    schema:name "Masih Ada" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Ari Lasso" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Format Masa Depan" ;
+    schema:datePublished 1994 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu nostalgia yang sering muncul dalam playlist rock Indonesia 1990-an." ;
+    schema:description "Lagu Dewa 19 dengan melodi pop rock dan vokal Ari Lasso." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Masih%20Ada%20Dewa%2019" .
+
+ex:song_aku_bukan_pilihan a ex:Song, schema:MusicRecording ;
+    schema:name "Aku Bukan Pilihan" ;
+    schema:byArtist "Iwan Fals" ;
+    schema:composer "Iwan Fals" ;
+    ex:singer "Iwan Fals" ;
+    ex:band "Iwan Fals" ;
+    schema:inAlbum "Aku Bukan Pilihan" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu yang sering dikenang dalam playlist musik Indonesia dan cover akustik." ;
+    schema:description "Lagu Iwan Fals dengan tema pilihan hidup dan perasaan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Aku%20Bukan%20Pilihan%20Iwan%20Fals" .
+
+ex:song_kasih_putih a ex:Song, schema:MusicRecording ;
+    schema:name "Kasih Putih" ;
+    schema:byArtist "Glenn Fredly" ;
+    schema:composer "Glenn Fredly" ;
+    ex:singer "Glenn Fredly" ;
+    ex:band "Glenn Fredly" ;
+    schema:inAlbum "Kembali" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop Soul" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu romantis yang terus dikenal melalui cover dan playlist musik Indonesia." ;
+    schema:description "Lagu Glenn Fredly dengan nuansa soul dan tema cinta yang tulus." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kasih%20Putih%20Glenn%20Fredly" .
+
+ex:song_januari a ex:Song, schema:MusicRecording ;
+    schema:name "Januari" ;
+    schema:byArtist "Glenn Fredly" ;
+    schema:composer "Glenn Fredly" ;
+    ex:singer "Glenn Fredly" ;
+    ex:band "Glenn Fredly" ;
+    schema:inAlbum "Selamat Pagi, Dunia!" ;
+    schema:datePublished 2003 ;
+    schema:genre "Pop Soul" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu perpisahan yang sering digunakan dalam video kenangan dan konten emosional." ;
+    schema:description "Lagu Glenn Fredly yang dikenal dengan tema perpisahan dan kenangan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Januari%20Glenn%20Fredly" .
+
+ex:song_terpesona a ex:Song, schema:MusicRecording ;
+    schema:name "Terpesona" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Melayang" ;
+    schema:datePublished 2005 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu pop romantis yang masih dikenal dalam playlist musik Indonesia 2000-an." ;
+    schema:description "Lagu Ungu dengan tema kekaguman dan ketertarikan terhadap seseorang." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Terpesona%20Ungu" .
+
+ex:song_cinta_itu a ex:Song, schema:MusicRecording ;
+    schema:name "Cinta Itu" ;
+    schema:byArtist "Vina Panduwinata" ;
+    schema:composer "Chrisye" ;
+    ex:singer "Vina Panduwinata" ;
+    ex:band "Vina Panduwinata" ;
+    schema:inAlbum "Vina" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop" ;
+    ex:origin "Bogor" ;
+    ex:whyViralNow "Lagu pop klasik yang dikenal dalam playlist nostalgia musik Indonesia." ;
+    schema:description "Lagu Vina Panduwinata dengan karakter pop romantis yang khas." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Vina%20Panduwinata%20Cinta%20Itu" .
+
+ex:song_cinta_dan_benci a ex:Song, schema:MusicRecording ;
+    schema:name "Cinta dan Benci" ;
+    schema:byArtist "Geisha" ;
+    schema:composer "Momo" ;
+    ex:singer "Momo" ;
+    ex:band "Geisha" ;
+    schema:inAlbum "Meraih Bintang" ;
+    schema:datePublished 2010 ;
+    schema:genre "Pop" ;
+    ex:origin "Pekanbaru" ;
+    ex:whyViralNow "Lagu galau yang sering digunakan dalam video pendek bertema hubungan." ;
+    schema:description "Lagu Geisha dengan tema konflik perasaan dalam hubungan cinta." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cinta%20dan%20Benci%20Geisha" .
+
+ex:song_tak_lagi_sama a ex:Song, schema:MusicRecording ;
+    schema:name "Tak Lagi Sama" ;
+    schema:byArtist "Padi" ;
+    schema:composer "Piyu" ;
+    ex:singer "Fadly" ;
+    ex:band "Padi" ;
+    schema:inAlbum "Tak Hanya Diam" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu nostalgia yang tetap dikenal dalam playlist rock Indonesia." ;
+    schema:description "Lagu Padi yang menggambarkan perubahan dalam hubungan dan kehidupan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tak%20Lagi%20Sama%20Padi" .
+
+ex:song_terlalu_cinta a ex:Song, schema:MusicRecording ;
+    schema:name "Terlalu Cinta" ;
+    schema:byArtist "Rossa" ;
+    schema:composer "Yovie Widianto" ;
+    ex:singer "Rossa" ;
+    ex:band "Rossa" ;
+    schema:inAlbum "Yang Terpilih" ;
+    schema:datePublished 2006 ;
+    schema:genre "Pop Romantis" ;
+    ex:origin "Sumedang" ;
+    ex:whyViralNow "Balada cinta yang sering dipakai dalam konten galau dan cover vokal." ;
+    schema:description "Lagu Rossa dengan tema cinta yang mendalam dan sulit dilepaskan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Terlalu%20Cinta%20Rossa" .
+
+ex:song_mungkin_aku_bisa a ex:Song, schema:MusicRecording ;
+    schema:name "Mungkin Aku Bisa" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Untukmu Selamanya" ;
+    schema:datePublished 2007 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu pop nostalgia yang sering muncul dalam playlist musik Indonesia 2000-an." ;
+    schema:description "Lagu Ungu dengan melodi pop dan tema harapan dalam hubungan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Ungu%20Mungkin%20Aku%20Bisa" .
+
+ex:song_aku_milikmu a ex:Song, schema:MusicRecording ;
+    schema:name "Aku Milikmu" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Ari Lasso" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Format Masa Depan" ;
+    schema:datePublished 1994 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu romantis klasik yang masih dikenal melalui cover dan playlist nostalgia." ;
+    schema:description "Lagu Dewa 19 era Ari Lasso dengan tema cinta dan kesetiaan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Aku%20Milikmu%20Dewa%2019" .
+
+ex:song_kau_adalah a ex:Song, schema:MusicRecording ;
+    schema:name "Kau Adalah" ;
+    schema:byArtist "Isyana Sarasvati" ;
+    schema:composer "Isyana Sarasvati" ;
+    ex:singer "Isyana Sarasvati" ;
+    ex:band "Isyana Sarasvati" ;
+    schema:inAlbum "Explore!" ;
+    schema:datePublished 2015 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu romantis yang dikenal luas melalui cover dan konten pasangan." ;
+    schema:description "Lagu Isyana Sarasvati dengan aransemen pop dan tema cinta." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kau%20Adalah%20Isyana%20Sarasvati" .
+
+ex:song_terlalu_manis_akustik a ex:Song, schema:MusicRecording ;
+    schema:name "Terlalu Manis (Akustik)" ;
+    schema:byArtist "Slank" ;
+    schema:composer "Bimbim & Kaka" ;
+    ex:singer "Kaka Slank" ;
+    ex:band "Slank" ;
+    schema:inAlbum "Kampungan" ;
+    schema:datePublished 1991 ;
+    schema:genre "Rock Akustik" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu Slank yang sering dibawakan dalam format akustik dan acara musik." ;
+    schema:description "Versi akustik dari lagu Slank yang menjadi ikon musik Indonesia." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Terlalu%20Manis%20Slank" .
+
+ex:song_mimpi_yang_sempurna a ex:Song, schema:MusicRecording ;
+    schema:name "Mimpi yang Sempurna" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Taman Langit" ;
+    schema:datePublished 2003 ;
+    schema:genre "Pop Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu nostalgia yang sering diputar kembali dalam konten musik Indonesia 2000-an." ;
+    schema:description "Lagu Peterpan yang dikenal dengan melodi gitar dan vokal khas Ariel." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Mimpi%20yang%20Sempurna%20Peterpan" .
+
+ex:song_kisah_kasih a ex:Song, schema:MusicRecording ;
+    schema:name "Kisah Kasih" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Cintailah Cinta" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu pop romantis yang sering muncul dalam playlist nostalgia Dewa 19." ;
+    schema:description "Lagu Dewa 19 dengan tema kisah cinta dan kenangan." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kisah%20Kasih%20Dewa%2019" .
+
+ex:song_jangan_pernah_berubah a ex:Song, schema:MusicRecording ;
+    schema:name "Jangan Pernah Berubah" ;
+    schema:byArtist "Stinky" ;
+    schema:composer "Andre" ;
+    ex:singer "Andre" ;
+    ex:band "Stinky" ;
+    schema:inAlbum "Stinky" ;
+    schema:datePublished 1997 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu nostalgia yang masih dikenal dalam playlist pop Indonesia 1990-an." ;
+    schema:description "Lagu Stinky yang dikenal dengan tema cinta dan harapan agar seseorang tetap sama." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jangan%20Pernah%20Berubah%20Stinky" .
+
+
+    
+
+
+    ex:song_seberkas_sinar a ex:Song, schema:MusicRecording ;
+    schema:name "Seberkas Sinar" ;
+    schema:byArtist "Nike Ardilla" ;
+    schema:composer "Deddy Dores" ;
+    ex:singer "Nike Ardilla" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Seberkas Sinar" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Nike Ardilla dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Seberkas%20Sinar%20Nike%20Ardilla" .
+
+ex:song_takut a ex:Song, schema:MusicRecording ;
+    schema:name "Takut" ;
+    schema:byArtist "Anggun" ;
+    schema:composer "Anggun C. Sasmi" ;
+    ex:singer "Anggun C. Sasmi" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Takut" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Anggun dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Takut%20Anggun" .
+
+ex:song_mimpi a ex:Song, schema:MusicRecording ;
+    schema:name "Mimpi" ;
+    schema:byArtist "Anggun" ;
+    schema:composer "Anggun C. Sasmi" ;
+    ex:singer "Anggun C. Sasmi" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Mimpi" ;
+    schema:datePublished 1991 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1991 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Anggun dari periode 1991, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Mimpi%20Anggun" .
+
+ex:song_bias_sinar a ex:Song, schema:MusicRecording ;
+    schema:name "Bias Sinar" ;
+    schema:byArtist "Nicky Astria" ;
+    schema:composer "Deddy Dores" ;
+    ex:singer "Nicky Astria" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Bias Sinar" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Nicky Astria dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bias%20Sinar%20Nicky%20Astria" .
+
+ex:song_surat_undangan a ex:Song, schema:MusicRecording ;
+    schema:name "Surat Undangan" ;
+    schema:byArtist "Poppy Mercury" ;
+    schema:composer "Deddy Dores" ;
+    ex:singer "Poppy Mercury" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Surat Undangan" ;
+    schema:datePublished 1992 ;
+    schema:genre "Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1992 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Poppy Mercury dari periode 1992, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Surat%20Undangan%20Poppy%20Mercury" .
+
+ex:song_biarlah_ku_mengalah a ex:Song, schema:MusicRecording ;
+    schema:name "Biarlah Ku Mengalah" ;
+    schema:byArtist "Poppy Mercury" ;
+    schema:composer "Deddy Dores" ;
+    ex:singer "Poppy Mercury" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Biarlah Ku Mengalah" ;
+    schema:datePublished 1991 ;
+    schema:genre "Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1991 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Poppy Mercury dari periode 1991, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Biarlah%20Ku%20Mengalah%20Poppy%20Mercury" .
+
+ex:song_bento a ex:Song, schema:MusicRecording ;
+    schema:name "Bento" ;
+    schema:byArtist "Iwan Fals" ;
+    schema:composer "Iwan Fals" ;
+    ex:singer "Iwan Fals" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Swami I" ;
+    schema:datePublished 1990 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Iwan Fals dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bento%20Iwan%20Fals" .
+
+ex:song_bongkar a ex:Song, schema:MusicRecording ;
+    schema:name "Bongkar" ;
+    schema:byArtist "Iwan Fals" ;
+    schema:composer "Iwan Fals" ;
+    ex:singer "Iwan Fals" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Swami I" ;
+    schema:datePublished 1990 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Iwan Fals dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bongkar%20Iwan%20Fals" .
+
+ex:song_yogyakarta a ex:Song, schema:MusicRecording ;
+    schema:name "Yogyakarta" ;
+    schema:byArtist "KLa Project" ;
+    schema:composer "Katon Bagaskara" ;
+    ex:singer "Katon Bagaskara" ;
+    ex:band "KLa Project" ;
+    schema:inAlbum "Kedua" ;
+    schema:datePublished 1991 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1991 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya KLa Project dari periode 1991, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Yogyakarta%20KLa%20Project" .
+
+ex:song_tak_bisa_ke_lain_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Tak Bisa Ke Lain Hati" ;
+    schema:byArtist "KLa Project" ;
+    schema:composer "Katon Bagaskara" ;
+    ex:singer "Katon Bagaskara" ;
+    ex:band "KLa Project" ;
+    schema:inAlbum "Kedua" ;
+    schema:datePublished 1992 ;
+    schema:genre "Romantis" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1992 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya KLa Project dari periode 1992, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tak%20Bisa%20Ke%20Lain%20Hati%20KLa%20Project" .
+
+ex:song_kau_yang_terindah a ex:Song, schema:MusicRecording ;
+    schema:name "Kau Yang Terindah" ;
+    schema:byArtist "Java Jive" ;
+    schema:composer "Fatur & Danny" ;
+    ex:singer "Fatur & Danny" ;
+    ex:band "Java Jive" ;
+    schema:inAlbum "Java Jive" ;
+    schema:datePublished 1994 ;
+    schema:genre "Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Java Jive dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kau%20Yang%20Terindah%20Java%20Jive" .
+
+ex:song_gerangan_cinta a ex:Song, schema:MusicRecording ;
+    schema:name "Gerangan Cinta" ;
+    schema:byArtist "Java Jive" ;
+    schema:composer "Fatur & Danny" ;
+    ex:singer "Fatur & Danny" ;
+    ex:band "Java Jive" ;
+    schema:inAlbum "Java Jive" ;
+    schema:datePublished 1994 ;
+    schema:genre "Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Java Jive dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Gerangan%20Cinta%20Java%20Jive" .
+
+ex:song_aku_ingin_kembali a ex:Song, schema:MusicRecording ;
+    schema:name "Aku Ingin Kembali" ;
+    schema:byArtist "Iwa K" ;
+    schema:composer "Iwa K" ;
+    ex:singer "Iwa K" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Kramotak" ;
+    schema:datePublished 1993 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1993 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Iwa K dari periode 1993, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Aku%20Ingin%20Kembali%20Iwa%20K" .
+
+ex:song_ku_tak_bisa a ex:Song, schema:MusicRecording ;
+    schema:name "Ku Tak Bisa" ;
+    schema:byArtist "Slank" ;
+    schema:composer "Bimbim / personel Slank" ;
+    ex:singer "Kaka" ;
+    ex:band "Slank" ;
+    schema:inAlbum "Generasi Biru" ;
+    schema:datePublished 1994 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Slank dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Ku%20Tak%20Bisa%20Slank" .
+
+ex:song_terlalu_pahit a ex:Song, schema:MusicRecording ;
+    schema:name "Terlalu Pahit" ;
+    schema:byArtist "Slank" ;
+    schema:composer "Bimbim / personel Slank" ;
+    ex:singer "Kaka" ;
+    ex:band "Slank" ;
+    schema:inAlbum "Generasi Biru" ;
+    schema:datePublished 1994 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Slank dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Terlalu%20Pahit%20Slank" .
+
+ex:song_restoe_boemi a ex:Song, schema:MusicRecording ;
+    schema:name "Restoe Boemi" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Ari Lasso / Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Dewa 19" ;
+    schema:datePublished 1992 ;
+    schema:genre "Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1992 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Dewa 19 dari periode 1992, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Restoe%20Boemi%20Dewa%2019" .
+
+ex:song_takan_ada_cinta_yang_lain a ex:Song, schema:MusicRecording ;
+    schema:name "Takan Ada Cinta Yang Lain" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Ari Lasso / Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Format Masa Depan" ;
+    schema:datePublished 1994 ;
+    schema:genre "Romantis" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Dewa 19 dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Takan%20Ada%20Cinta%20Yang%20Lain%20Dewa%2019" .
+
+ex:song_cidro a ex:Song, schema:MusicRecording ;
+    schema:name "Cidro" ;
+    schema:byArtist "Didi Kempot" ;
+    schema:composer "Didi Kempot" ;
+    ex:singer "Didi Kempot" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "We Cen Yu" ;
+    schema:datePublished 1991 ;
+    schema:genre "Pop" ;
+    ex:origin "Surakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1991 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Didi Kempot dari periode 1991, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cidro%20Didi%20Kempot" .
+
+ex:song_panggung_sandiwara a ex:Song, schema:MusicRecording ;
+    schema:name "Panggung Sandiwara" ;
+    schema:byArtist "Nicky Astria" ;
+    schema:composer "Deddy Dores" ;
+    ex:singer "Nicky Astria" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Jangan Ada Luka" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Nicky Astria dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Panggung%20Sandiwara%20Nicky%20Astria" .
+
+ex:song_tua_tua_keladi a ex:Song, schema:MusicRecording ;
+    schema:name "Tua-Tua Keladi" ;
+    schema:byArtist "Anggun" ;
+    schema:composer "Anggun C. Sasmi" ;
+    ex:singer "Anggun C. Sasmi" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Tua Tua Keladi" ;
+    schema:datePublished 1990 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Anggun dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tua-Tua%20Keladi%20Anggun" .
+
+ex:song_mama_aku_ingin_pulang a ex:Song, schema:MusicRecording ;
+    schema:name "Mama Aku Ingin Pulang" ;
+    schema:byArtist "Nike Ardilla" ;
+    schema:composer "Deddy Dores" ;
+    ex:singer "Nike Ardilla" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Sandiwara Cinta" ;
+    schema:datePublished 1995 ;
+    schema:genre "Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Nike Ardilla dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Mama%20Aku%20Ingin%20Pulang%20Nike%20Ardilla" .
+
+ex:song_berita_kepada_kawan a ex:Song, schema:MusicRecording ;
+    schema:name "Berita Kepada Kawan" ;
+    schema:byArtist "Ebiet G. Ade" ;
+    schema:composer "Ebiet G. Ade" ;
+    ex:singer "Ebiet G. Ade" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Aku Ingin Pulang" ;
+    schema:datePublished 1996 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1996 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ebiet G. Ade dari periode 1996, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Berita%20Kepada%20Kawan%20Ebiet%20G.%20Ade" .
+
+ex:song_inikah_cinta a ex:Song, schema:MusicRecording ;
+    schema:name "Inikah Cinta" ;
+    schema:byArtist "M.E." ;
+    schema:composer "Rieka Roslan" ;
+    ex:singer "Rieka Roslan" ;
+    ex:band "M.E." ;
+    schema:inAlbum "Terus Terang" ;
+    schema:datePublished 1998 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1998 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya M.E. dari periode 1998, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Inikah%20Cinta%20M.E." .
+
+ex:song_dongeng a ex:Song, schema:MusicRecording ;
+    schema:name "Dongeng" ;
+    schema:byArtist "Wayang" ;
+    schema:composer "Oddie Agam / personel Wayang" ;
+    ex:singer "Denny, Yudi, Ogie, dan Onky" ;
+    ex:band "Wayang" ;
+    schema:inAlbum "Damai" ;
+    schema:datePublished 1999 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Wayang dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Dongeng%20Wayang" .
+
+ex:song_damai a ex:Song, schema:MusicRecording ;
+    schema:name "Damai" ;
+    schema:byArtist "Wayang" ;
+    schema:composer "Oddie Agam / personel Wayang" ;
+    ex:singer "Denny, Yudi, Ogie, dan Onky" ;
+    ex:band "Wayang" ;
+    schema:inAlbum "Damai" ;
+    schema:datePublished 1999 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Wayang dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Damai%20Wayang" .
+
+ex:song_balikin a ex:Song, schema:MusicRecording ;
+    schema:name "Balikin" ;
+    schema:byArtist "Slank" ;
+    schema:composer "Bimbim / personel Slank" ;
+    ex:singer "Kaka" ;
+    ex:band "Slank" ;
+    schema:inAlbum "Lagi Sedih" ;
+    schema:datePublished 1996 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1996 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Slank dari periode 1996, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Balikin%20Slank" .
+
+ex:song_terserah a ex:Song, schema:MusicRecording ;
+    schema:name "Terserah" ;
+    schema:byArtist "Slank" ;
+    schema:composer "Bimbim / personel Slank" ;
+    ex:singer "Kaka" ;
+    ex:band "Slank" ;
+    schema:inAlbum "Tujuh" ;
+    schema:datePublished 1997 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1997 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Slank dari periode 1997, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Terserah%20Slank" .
+
+ex:song_berakit_rakit a ex:Song, schema:MusicRecording ;
+    schema:name "Berakit-Rakit" ;
+    schema:byArtist "Jamrud" ;
+    schema:composer "Azis MS" ;
+    ex:singer "Krisyanto" ;
+    ex:band "Jamrud" ;
+    schema:inAlbum "Nekad" ;
+    schema:datePublished 1999 ;
+    schema:genre "Rock" ;
+    ex:origin "Cimahi" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Jamrud dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Berakit-Rakit%20Jamrud" .
+
+ex:song_rasa_cinta_padamu a ex:Song, schema:MusicRecording ;
+    schema:name "Rasa Cinta Padamu" ;
+    schema:byArtist "Jamrud" ;
+    schema:composer "Azis MS" ;
+    ex:singer "Krisyanto" ;
+    ex:band "Jamrud" ;
+    schema:inAlbum "Nekad" ;
+    schema:datePublished 1995 ;
+    schema:genre "Rock" ;
+    ex:origin "Cimahi" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Jamrud dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Rasa%20Cinta%20Padamu%20Jamrud" .
+
+ex:song_putri a ex:Song, schema:MusicRecording ;
+    schema:name "Putri" ;
+    schema:byArtist "Jamrud" ;
+    schema:composer "Azis MS" ;
+    ex:singer "Krisyanto" ;
+    ex:band "Jamrud" ;
+    schema:inAlbum "Ningrat" ;
+    schema:datePublished 1997 ;
+    schema:genre "Rock" ;
+    ex:origin "Cimahi" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1997 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Jamrud dari periode 1997, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Putri%20Jamrud" .
+
+ex:song_cukup_siti_nurbaya a ex:Song, schema:MusicRecording ;
+    schema:name "Cukup Siti Nurbaya" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Ari Lasso / Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Terbaik Terbaik" ;
+    schema:datePublished 1995 ;
+    schema:genre "Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Dewa 19 dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cukup%20Siti%20Nurbaya%20Dewa%2019" .
+
+ex:song_satu_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Satu Hati" ;
+    schema:byArtist "Dewa 19" ;
+    schema:composer "Ahmad Dhani" ;
+    ex:singer "Ari Lasso / Once Mekel" ;
+    ex:band "Dewa 19" ;
+    schema:inAlbum "Terbaik Terbaik" ;
+    schema:datePublished 1995 ;
+    schema:genre "Romantis" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Dewa 19 dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Satu%20Hati%20Dewa%2019" .
+
+ex:song_bahasa_kalbu a ex:Song, schema:MusicRecording ;
+    schema:name "Bahasa Kalbu" ;
+    schema:byArtist "Titi DJ" ;
+    schema:composer "Kredit per lagu perlu diverifikasi" ;
+    ex:singer "Titi DJ" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Bahasa Kalbu" ;
+    schema:datePublished 1999 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Titi DJ dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bahasa%20Kalbu%20Titi%20DJ" .
+
+ex:song_sewu_kutho a ex:Song, schema:MusicRecording ;
+    schema:name "Sewu Kutho" ;
+    schema:byArtist "Didi Kempot" ;
+    schema:composer "Didi Kempot" ;
+    ex:singer "Didi Kempot" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Top Hit 2000" ;
+    schema:datePublished 1995 ;
+    schema:genre "Pop" ;
+    ex:origin "Surakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Didi Kempot dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sewu%20Kutho%20Didi%20Kempot" .
+
+ex:song_stasiun_balapan a ex:Song, schema:MusicRecording ;
+    schema:name "Stasiun Balapan" ;
+    schema:byArtist "Didi Kempot" ;
+    schema:composer "Didi Kempot" ;
+    ex:singer "Didi Kempot" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Top Hit 2000" ;
+    schema:datePublished 1999 ;
+    schema:genre "Pop" ;
+    ex:origin "Surakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Didi Kempot dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Stasiun%20Balapan%20Didi%20Kempot" .
+
+ex:song_memandangmu a ex:Song, schema:MusicRecording ;
+    schema:name "Memandangmu" ;
+    schema:byArtist "Ikke Nurjanah" ;
+    schema:composer "Kredit per lagu perlu diverifikasi" ;
+    ex:singer "Ikke Nurjanah" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Memandangmu" ;
+    schema:datePublished 1999 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ikke Nurjanah dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Memandangmu%20Ikke%20Nurjanah" .
+
+ex:song_terlena a ex:Song, schema:MusicRecording ;
+    schema:name "Terlena" ;
+    schema:byArtist "Ikke Nurjanah" ;
+    schema:composer "Kredit per lagu perlu diverifikasi" ;
+    ex:singer "Ikke Nurjanah" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Terlena" ;
+    schema:datePublished 1998 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1998 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ikke Nurjanah dari periode 1998, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Terlena%20Ikke%20Nurjanah" .
+
+ex:song_keajaiban a ex:Song, schema:MusicRecording ;
+    schema:name "Keajaiban" ;
+    schema:byArtist "Reza Artamevia" ;
+    schema:composer "Reza Artamevia" ;
+    ex:singer "Reza Artamevia" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Keajaiban" ;
+    schema:datePublished 1997 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1997 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Reza Artamevia dari periode 1997, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1453090927415-5f45085b65c0?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Keajaiban%20Reza%20Artamevia" .
+
+ex:song_aku_wanita a ex:Song, schema:MusicRecording ;
+    schema:name "Aku Wanita" ;
+    schema:byArtist "Reza Artamevia" ;
+    schema:composer "Reza Artamevia" ;
+    ex:singer "Reza Artamevia" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Keajaiban" ;
+    schema:datePublished 1997 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1997 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Reza Artamevia dari periode 1997, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1453090927415-5f45085b65c0?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Aku%20Wanita%20Reza%20Artamevia" .
+
+ex:song_selamat_malam a ex:Song, schema:MusicRecording ;
+    schema:name "Selamat Malam" ;
+    schema:byArtist "Evie Tamala" ;
+    schema:composer "Evie Tamala" ;
+    ex:singer "Evie Tamala" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Selamat Malam" ;
+    schema:datePublished 1995 ;
+    schema:genre "Pop" ;
+    ex:origin "Tasikmalaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Evie Tamala dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Selamat%20Malam%20Evie%20Tamala" .
+
+ex:song_funchopat a ex:Song, schema:MusicRecording ;
+    schema:name "Funchopat" ;
+    schema:byArtist "Funky Kopral" ;
+    schema:composer "Bondan Prakoso" ;
+    ex:singer "Anggara & Bondan" ;
+    ex:band "Funky Kopral" ;
+    schema:inAlbum "Funchopat" ;
+    schema:datePublished 2000 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Funky Kopral dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Funchopat%20Funky%20Kopral" .
+
+ex:song_i_miss_you_but_i_hate_you a ex:Song, schema:MusicRecording ;
+    schema:name "I Miss You But I Hate You" ;
+    schema:byArtist "Slank" ;
+    schema:composer "Bimbim / personel Slank" ;
+    ex:singer "Kaka" ;
+    ex:band "Slank" ;
+    schema:inAlbum "Virus" ;
+    schema:datePublished 2001 ;
+    schema:genre "Rock" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2001 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Slank dari periode 2001, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/I%20Miss%20You%20But%20I%20Hate%20You%20Slank" .
+
+ex:song_bila_kau_tak_disampingku a ex:Song, schema:MusicRecording ;
+    schema:name "Bila Kau Tak Disampingku" ;
+    schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
+    schema:inAlbum "07 Des" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Sheila on 7 dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bila%20Kau%20Tak%20Disampingku%20Sheila%20on%207" .
+
+ex:song_tertatih a ex:Song, schema:MusicRecording ;
+    schema:name "Tertatih" ;
+    schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
+    schema:inAlbum "07 Des" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Sheila on 7 dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tertatih%20Sheila%20on%207" .
+
+ex:song_pejantan_tangguh a ex:Song, schema:MusicRecording ;
+    schema:name "Pejantan Tangguh" ;
+    schema:byArtist "Sheila on 7" ;
+    schema:composer "Eross Candra" ;
+    ex:singer "Duta" ;
+    ex:band "Sheila on 7" ;
+    schema:inAlbum "Pejantan Tangguh" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Sheila on 7 dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Pejantan%20Tangguh%20Sheila%20on%207" .
+
+ex:song_topeng a ex:Song, schema:MusicRecording ;
+    schema:name "Topeng" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Taman Langit" ;
+    schema:datePublished 2003 ;
+    schema:genre "Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2003 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Peterpan dari periode 2003, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Topeng%20Peterpan" .
+
+ex:song_bintang_di_surga a ex:Song, schema:MusicRecording ;
+    schema:name "Bintang di Surga" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Bintang di Surga" ;
+    schema:datePublished 2004 ;
+    schema:genre "Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Peterpan dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bintang%20di%20Surga%20Peterpan" .
+
+ex:song_di_belakangku a ex:Song, schema:MusicRecording ;
+    schema:name "Di Belakangku" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Bintang di Surga" ;
+    schema:datePublished 2004 ;
+    schema:genre "Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Peterpan dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Di%20Belakangku%20Peterpan" .
+
+ex:song_untukmu a ex:Song, schema:MusicRecording ;
+    schema:name "Untukmu" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Laguku" ;
+    schema:datePublished 2002 ;
+    schema:genre "Melayu" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ungu dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Untukmu%20Ungu" .
+
+ex:song_terendap_laraku a ex:Song, schema:MusicRecording ;
+    schema:name "Terendap Laraku" ;
+    schema:byArtist "NaFF" ;
+    schema:composer "Ade / personel NaFF" ;
+    ex:singer "Ade" ;
+    ex:band "NaFF" ;
+    schema:inAlbum "Terendap Laraku" ;
+    schema:datePublished 2003 ;
+    schema:genre "Melayu" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2003 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya NaFF dari periode 2003, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Terendap%20Laraku%20NaFF" .
+
+ex:song_bila_aku_pulang a ex:Song, schema:MusicRecording ;
+    schema:name "Bila Aku Pulang" ;
+    schema:byArtist "NaFF" ;
+    schema:composer "Ade / personel NaFF" ;
+    ex:singer "Ade" ;
+    ex:band "NaFF" ;
+    schema:inAlbum "Isyarat" ;
+    schema:datePublished 2004 ;
+    schema:genre "Melayu" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya NaFF dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Bila%20Aku%20Pulang%20NaFF" .
+
+ex:song_setia a ex:Song, schema:MusicRecording ;
+    schema:name "Setia" ;
+    schema:byArtist "Jikustik" ;
+    schema:composer "Pongki Barata" ;
+    ex:singer "Pongki Barata" ;
+    ex:band "Jikustik" ;
+    schema:inAlbum "Seribu Tahun" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Jikustik dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Setia%20Jikustik" .
+
+ex:song_puisi a ex:Song, schema:MusicRecording ;
+    schema:name "Puisi" ;
+    schema:byArtist "Jikustik" ;
+    schema:composer "Pongki Barata" ;
+    ex:singer "Pongki Barata" ;
+    ex:band "Jikustik" ;
+    schema:inAlbum "Seribu Tahun" ;
+    schema:datePublished 2001 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2001 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Jikustik dari periode 2001, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Puisi%20Jikustik" .
+
+ex:song_tak_ada_yang_abadi a ex:Song, schema:MusicRecording ;
+    schema:name "Tak Ada Yang Abadi" ;
+    schema:byArtist "Jikustik" ;
+    schema:composer "Pongki Barata" ;
+    ex:singer "Pongki Barata" ;
+    ex:band "Jikustik" ;
+    schema:inAlbum "Kembali Indah" ;
+    schema:datePublished 2003 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2003 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Jikustik dari periode 2003, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tak%20Ada%20Yang%20Abadi%20Jikustik" .
+
+ex:song_seribu_tahun_lamanya a ex:Song, schema:MusicRecording ;
+    schema:name "Seribu Tahun Lamanya" ;
+    schema:byArtist "Jikustik" ;
+    schema:composer "Pongki Barata" ;
+    ex:singer "Pongki Barata" ;
+    ex:band "Jikustik" ;
+    schema:inAlbum "Seribu Tahun" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop" ;
+    ex:origin "Yogyakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Jikustik dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Seribu%20Tahun%20Lamanya%20Jikustik" .
+
+ex:song_mengejar_matahari a ex:Song, schema:MusicRecording ;
+    schema:name "Mengejar Matahari" ;
+    schema:byArtist "Ari Lasso" ;
+    schema:composer "Kredit per lagu perlu diverifikasi" ;
+    ex:singer "Ari Lasso" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Kulihat, Kudengar, Kurasa" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ari Lasso dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Mengejar%20Matahari%20Ari%20Lasso" .
+
+ex:song_cinta_sejati a ex:Song, schema:MusicRecording ;
+    schema:name "Cinta Sejati" ;
+    schema:byArtist "Ari Lasso" ;
+    schema:composer "Kredit per lagu perlu diverifikasi" ;
+    ex:singer "Ari Lasso" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Kulihat, Kudengar, Kurasa" ;
+    schema:datePublished 2004 ;
+    schema:genre "Romantis" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ari Lasso dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cinta%20Sejati%20Ari%20Lasso" .
+
+ex:song_perbedaan a ex:Song, schema:MusicRecording ;
+    schema:name "Perbedaan" ;
+    schema:byArtist "Ari Lasso" ;
+    schema:composer "Kredit per lagu perlu diverifikasi" ;
+    ex:singer "Ari Lasso" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Keseimbangan" ;
+    schema:datePublished 2003 ;
+    schema:genre "Pop" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2003 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ari Lasso dari periode 2003, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Perbedaan%20Ari%20Lasso" .
+
+ex:song_lihatlah_lebih_dekat a ex:Song, schema:MusicRecording ;
+    schema:name "Lihatlah Lebih Dekat" ;
+    schema:byArtist "Sherina" ;
+    schema:composer "Sherina Munaf / Elfa Secioria" ;
+    ex:singer "Sherina Munaf" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Petualangan Sherina" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Sherina dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Lihatlah%20Lebih%20Dekat%20Sherina" .
+
+ex:song_petualangan_sherina a ex:Song, schema:MusicRecording ;
+    schema:name "Petualangan Sherina" ;
+    schema:byArtist "Sherina" ;
+    schema:composer "Sherina Munaf / Elfa Secioria" ;
+    ex:singer "Sherina Munaf" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Petualangan Sherina" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Sherina dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Petualangan%20Sherina%20Sherina" .
+
+ex:song_jagoan a ex:Song, schema:MusicRecording ;
+    schema:name "Jagoan" ;
+    schema:byArtist "Sherina" ;
+    schema:composer "Sherina Munaf / Elfa Secioria" ;
+    ex:singer "Sherina Munaf" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Petualangan Sherina" ;
+    schema:datePublished 2000 ;
+    schema:genre "Pop" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Sherina dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jagoan%20Sherina" .
+
+ex:song_denting a ex:Song, schema:MusicRecording ;
+    schema:name "Denting" ;
+    schema:byArtist "Melly Goeslaw" ;
+    schema:composer "Melly Goeslaw" ;
+    ex:singer "Melly Goeslaw" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Ada Apa Dengan Cinta?" ;
+    schema:datePublished 2002 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Melly Goeslaw dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Denting%20Melly%20Goeslaw" .
+
+ex:song_jika a ex:Song, schema:MusicRecording ;
+    schema:name "Jika" ;
+    schema:byArtist "Melly Goeslaw & Ari Lasso" ;
+    schema:composer "Melly Goeslaw & Ari Lasso" ;
+    ex:singer "Melly Goeslaw & Ari Lasso" ;
+    ex:band "Kolaborasi" ;
+    schema:inAlbum "Jika" ;
+    schema:datePublished 2000 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Melly Goeslaw & Ari Lasso dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1453090927415-5f45085b65c0?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jika%20Melly%20Goeslaw%20%26%20Ari%20Lasso" .
+
+ex:song_karena_kucinta_kau a ex:Song, schema:MusicRecording ;
+    schema:name "Karena Kucinta Kau" ;
+    schema:byArtist "Bunga Citra Lestari" ;
+    schema:composer "Kredit per lagu perlu diverifikasi" ;
+    ex:singer "Bunga Citra Lestari" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Cinta Pertama" ;
+    schema:datePublished 2004 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Bunga Citra Lestari dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Karena%20Kucinta%20Kau%20Bunga%20Citra%20Lestari" .
+
+ex:song_sang_dewi a ex:Song, schema:MusicRecording ;
+    schema:name "Sang Dewi" ;
+    schema:byArtist "Titi DJ" ;
+    schema:composer "Kredit per lagu perlu diverifikasi" ;
+    ex:singer "Titi DJ" ;
+    ex:band "Solo Artist" ;
+    schema:inAlbum "Sang Dewi" ;
+    schema:datePublished 2001 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2001 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Titi DJ dari periode 2001, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Sang%20Dewi%20Titi%20DJ" .
+
+ex:song_tak_bisakah a ex:Song, schema:MusicRecording ;
+    schema:name "Tak Bisakah" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Bintang di Surga" ;
+    schema:datePublished 2005 ;
+    schema:genre "Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2005 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Peterpan dari periode 2005, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tak%20Bisakah%20Peterpan" .
+
+ex:song_cobalah_mengerti a ex:Song, schema:MusicRecording ;
+    schema:name "Cobalah Mengerti" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Bintang di Surga" ;
+    schema:datePublished 2005 ;
+    schema:genre "Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2005 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Peterpan dari periode 2005, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cobalah%20Mengerti%20Peterpan" .
+
+ex:song_menjadi_bijak a ex:Song, schema:MusicRecording ;
+    schema:name "Menjadi Bijak" ;
+    schema:byArtist "Padi" ;
+    schema:composer "Piyu" ;
+    ex:singer "Fadly" ;
+    ex:band "Padi" ;
+    schema:inAlbum "Tak Hanya Diam" ;
+    schema:datePublished 2005 ;
+    schema:genre "Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2005 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Padi dari periode 2005, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Menjadi%20Bijak%20Padi" .
+
+ex:song_aku_bukan_pilihan_hatimu a ex:Song, schema:MusicRecording ;
+    schema:name "Aku Bukan Pilihan Hatimu" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Melayang" ;
+    schema:datePublished 2005 ;
+    schema:genre "Melayu" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2005 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ungu dari periode 2005, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Aku%20Bukan%20Pilihan%20Hatimu%20Ungu" .
+
+ex:song_tercipta_untukku a ex:Song, schema:MusicRecording ;
+    schema:name "Tercipta Untukku" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Melayang" ;
+    schema:datePublished 2006 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2006 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ungu dari periode 2006, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Tercipta%20Untukku%20Ungu" .
+
+ex:song_andai_ku_tahu a ex:Song, schema:MusicRecording ;
+    schema:name "Andai Ku Tahu" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Untukmu Selamanya" ;
+    schema:datePublished 2006 ;
+    schema:genre "Melayu" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2006 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ungu dari periode 2006, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Andai%20Ku%20Tahu%20Ungu" .
+
+ex:song_kau_masih_kekasihku a ex:Song, schema:MusicRecording ;
+    schema:name "Kau Masih Kekasihku" ;
+    schema:byArtist "NaFF" ;
+    schema:composer "Ade / personel NaFF" ;
+    ex:singer "Ade" ;
+    ex:band "NaFF" ;
+    schema:inAlbum "Isyarat" ;
+    schema:datePublished 2006 ;
+    schema:genre "Melayu" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2006 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya NaFF dari periode 2006, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kau%20Masih%20Kekasihku%20NaFF" .
+
+ex:song_akhirnya_ku_menemukanmu a ex:Song, schema:MusicRecording ;
+    schema:name "Akhirnya Ku Menemukanmu" ;
+    schema:byArtist "NaFF" ;
+    schema:composer "Ade / personel NaFF" ;
+    ex:singer "Ade" ;
+    ex:band "NaFF" ;
+    schema:inAlbum "Isyarat" ;
+    schema:datePublished 2006 ;
+    schema:genre "Melayu" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2006 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya NaFF dari periode 2006, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Akhirnya%20Ku%20Menemukanmu%20NaFF" .
+
+ex:song_harmony a ex:Song, schema:MusicRecording ;
+    schema:name "Harmony" ;
+    schema:byArtist "Padi" ;
+    schema:composer "Piyu" ;
+    ex:singer "Fadly" ;
+    ex:band "Padi" ;
+    schema:inAlbum "Tak Hanya Diam" ;
+    schema:datePublished 2007 ;
+    schema:genre "Rock" ;
+    ex:origin "Surabaya" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Padi dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511735111819-9a3f7709049c?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Harmony%20Padi" .
+
+ex:song_cinta_dalam_hati a ex:Song, schema:MusicRecording ;
+    schema:name "Cinta Dalam Hati" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Untukmu Selamanya" ;
+    schema:datePublished 2007 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ungu dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cinta%20Dalam%20Hati%20Ungu" .
+
+ex:song_luka_disini a ex:Song, schema:MusicRecording ;
+    schema:name "Luka Disini" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Untukmu Selamanya" ;
+    schema:datePublished 2007 ;
+    schema:genre "Melayu" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ungu dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Luka%20Disini%20Ungu" .
+
+ex:song_laguku a ex:Song, schema:MusicRecording ;
+    schema:name "Laguku" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Untukmu Selamanya" ;
+    schema:datePublished 2007 ;
+    schema:genre "Melayu" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ungu dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Laguku%20Ungu" .
+
+ex:song_kenanglah_aku a ex:Song, schema:MusicRecording ;
+    schema:name "Kenanglah Aku" ;
+    schema:byArtist "NaFF" ;
+    schema:composer "Ade / personel NaFF" ;
+    ex:singer "Ade" ;
+    ex:band "NaFF" ;
+    schema:inAlbum "Kenanglah Aku" ;
+    schema:datePublished 2007 ;
+    schema:genre "Melayu" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya NaFF dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Kenanglah%20Aku%20NaFF" .
+
+ex:song_walau_habis_terang a ex:Song, schema:MusicRecording ;
+    schema:name "Walau Habis Terang" ;
+    schema:byArtist "Peterpan" ;
+    schema:composer "Ariel" ;
+    ex:singer "Ariel" ;
+    ex:band "Peterpan" ;
+    schema:inAlbum "Sebuah Nama, Sebuah Cerita" ;
+    schema:datePublished 2008 ;
+    schema:genre "Rock" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2008 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Peterpan dari periode 2008, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Walau%20Habis%20Terang%20Peterpan" .
+
+ex:song_dia_milikku a ex:Song, schema:MusicRecording ;
+    schema:name "Dia Milikku" ;
+    schema:byArtist "Yovie & Nuno" ;
+    schema:composer "Yovie Widianto" ;
+    ex:singer "Dikta / Dudi" ;
+    ex:band "Yovie & Nuno" ;
+    schema:inAlbum "The Special One" ;
+    schema:datePublished 2008 ;
+    schema:genre "Romantis" ;
+    ex:origin "Bandung" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2008 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Yovie & Nuno dari periode 2008, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Dia%20Milikku%20Yovie%20%26%20Nuno" .
+
+ex:song_pandangan_pertama a ex:Song, schema:MusicRecording ;
+    schema:name "Pandangan Pertama" ;
+    schema:byArtist "RAN" ;
+    schema:composer "RAN" ;
+    ex:singer "Rayi, Asta & Nino" ;
+    ex:band "RAN" ;
+    schema:inAlbum "RAN" ;
+    schema:datePublished 2008 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2008 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya RAN dari periode 2008, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Pandangan%20Pertama%20RAN" .
+
+ex:song_hanya_untukmu a ex:Song, schema:MusicRecording ;
+    schema:name "Hanya Untukmu" ;
+    schema:byArtist "RAN" ;
+    schema:composer "RAN" ;
+    ex:singer "Rayi, Asta & Nino" ;
+    ex:band "RAN" ;
+    schema:inAlbum "RAN" ;
+    schema:datePublished 2008 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2008 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya RAN dari periode 2008, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Hanya%20Untukmu%20RAN" .
+
+ex:song_hampa_hatiku a ex:Song, schema:MusicRecording ;
+    schema:name "Hampa Hatiku" ;
+    schema:byArtist "Ungu" ;
+    schema:composer "Enda" ;
+    ex:singer "Pasha" ;
+    ex:band "Ungu" ;
+    schema:inAlbum "Penguasa Hati" ;
+    schema:datePublished 2009 ;
+    schema:genre "Melayu" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Ungu dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Hampa%20Hatiku%20Ungu" .
+
+ex:song_jika_cinta_dia a ex:Song, schema:MusicRecording ;
+    schema:name "Jika Cinta Dia" ;
+    schema:byArtist "Geisha" ;
+    schema:composer "Roby Satria / personel Geisha" ;
+    ex:singer "Momo" ;
+    ex:band "Geisha" ;
+    schema:inAlbum "Anugerah Terindah" ;
+    schema:datePublished 2009 ;
+    schema:genre "Romantis" ;
+    ex:origin "Pekanbaru" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Geisha dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jika%20Cinta%20Dia%20Geisha" .
+
+ex:song_dengarkan_curhatku a ex:Song, schema:MusicRecording ;
+    schema:name "Dengarkan Curhatku" ;
+    schema:byArtist "Vierra" ;
+    schema:composer "Kevin Aprilio / personel Vierra" ;
+    ex:singer "Widi" ;
+    ex:band "Vierra" ;
+    schema:inAlbum "My First Love" ;
+    schema:datePublished 2009 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Vierra dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Dengarkan%20Curhatku%20Vierra" .
+
+ex:song_perih a ex:Song, schema:MusicRecording ;
+    schema:name "Perih" ;
+    schema:byArtist "Vierra" ;
+    schema:composer "Kevin Aprilio / personel Vierra" ;
+    ex:singer "Widi" ;
+    ex:band "Vierra" ;
+    schema:inAlbum "My First Love" ;
+    schema:datePublished 2009 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Vierra dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Perih%20Vierra" .
+
+ex:song_jadi_yang_kuinginkan a ex:Song, schema:MusicRecording ;
+    schema:name "Jadi Yang Kuinginkan" ;
+    schema:byArtist "Vierra" ;
+    schema:composer "Kevin Aprilio / personel Vierra" ;
+    ex:singer "Widi" ;
+    ex:band "Vierra" ;
+    schema:inAlbum "My First Love" ;
+    schema:datePublished 2009 ;
+    schema:genre "Romantis" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Vierra dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Jadi%20Yang%20Kuinginkan%20Vierra" .
+
+ex:song_cinta_dan_benci a ex:Song, schema:MusicRecording ;
+    schema:name "Cinta dan Benci" ;
+    schema:byArtist "Geisha" ;
+    schema:composer "Roby Satria / personel Geisha" ;
+    ex:singer "Momo" ;
+    ex:band "Geisha" ;
+    schema:inAlbum "Meraih Bintang" ;
+    schema:datePublished 2010 ;
+    schema:genre "Romantis" ;
+    ex:origin "Pekanbaru" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2010 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Geisha dari periode 2010, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Cinta%20dan%20Benci%20Geisha" .
+
+ex:song_selalu_salah a ex:Song, schema:MusicRecording ;
+    schema:name "Selalu Salah" ;
+    schema:byArtist "Geisha" ;
+    schema:composer "Roby Satria / personel Geisha" ;
+    ex:singer "Momo" ;
+    ex:band "Geisha" ;
+    schema:inAlbum "Meraih Bintang" ;
+    schema:datePublished 2010 ;
+    schema:genre "Pop" ;
+    ex:origin "Pekanbaru" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2010 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Geisha dari periode 2010, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Selalu%20Salah%20Geisha" .
+
+ex:song_ya_sudahlah a ex:Song, schema:MusicRecording ;
+    schema:name "Ya Sudahlah" ;
+    schema:byArtist "Bondan Prakoso & Fade2Black" ;
+    schema:composer "Bondan Prakoso & Fade2Black" ;
+    ex:singer "Bondan Prakoso & Fade2Black" ;
+    ex:band "Bondan Prakoso & Fade2Black" ;
+    schema:inAlbum "For All" ;
+    schema:datePublished 2010 ;
+    schema:genre "Pop" ;
+    ex:origin "Jakarta" ;
+    ex:whyViralNow "Lagu hit Indonesia era 2010 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
+    schema:description "Karya Bondan Prakoso & Fade2Black dari periode 2010, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
+    ex:coverUrl "https://images.unsplash.com/photo-1520523839898-507125cd53c1?q=80&w=600&auto=format&fit=crop" ;
+    ex:spotifyUrl "https://open.spotify.com/search/Ya%20Sudahlah%20Bondan%20Prakoso%20%26%20Fade2Black" .
+
+
+  
+
