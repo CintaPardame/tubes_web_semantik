@@ -1079,9 +1079,7 @@ export const FALLBACK_SONGS: Song[] = [
   },
 
 
-  // =====================================================
-  // 50 LAGU TAMBAHAN VIRAL / HITS INDONESIA (1990–2010)
-  // =====================================================
+  
   {
     id: 'song_bintang_kehidupan',
     uri: 'http://indoviral.org/music#song_bintang_kehidupan',
