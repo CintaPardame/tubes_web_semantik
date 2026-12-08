@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { Song } from '@/lib/types';
 import { FALLBACK_SONGS } from '@/lib/fallback-data';
 import { calculateFuzzyScore } from '@/lib/fuzzy';
@@ -16,14 +16,35 @@ const GENRES = [
 ];
 
 const QUICK_SEARCHES = ['Dewa 19', 'Sheila on 7', 'Peterpan', 'Padi', 'shela'];
+const ITEMS_PER_PAGE = 12;
+
+function getPageNumbers(current: number, total: number): (number | 'ellipsis')[] {
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, i) => i + 1);
+  }
+  const pages: (number | 'ellipsis')[] = [1];
+  if (current > 3) pages.push('ellipsis');
+
+  const start = Math.max(2, current - 1);
+  const end = Math.min(total - 1, current + 1);
+  for (let i = start; i <= end; i++) {
+    pages.push(i);
+  }
+
+  if (current < total - 2) pages.push('ellipsis');
+  pages.push(total);
+  return pages;
+}
 
 export default function HomePage() {
   const [query, setQuery] = useState('');
   const [selectedGenre, setSelectedGenre] = useState('all');
   const [songs, setSongs] = useState<Song[]>(FALLBACK_SONGS);
+  const [currentPage, setCurrentPage] = useState(1);
   const [activeSongDetail, setActiveSongDetail] = useState<Song | null>(null);
   const [detailTab, setDetailTab] = useState<'overview' | 'rdf'>('overview');
   const [loading, setLoading] = useState(false);
+  const catalogRef = useRef<HTMLDivElement | null>(null);
 
   // Semantic Web metadata from /api/sparql
   const [dataSource, setDataSource] = useState<'fuseki' | 'local_rdf'>('local_rdf');
@@ -62,6 +83,7 @@ export default function HomePage() {
         if (res.ok) {
           const json = await res.json();
           setSongs(json.data || []);
+          setCurrentPage(1);
           if (json.source) setDataSource(json.source);
           if (json.endpoint) setEndpoint(json.endpoint);
           if (json.sparqlQuery) setSparqlQuery(json.sparqlQuery);
@@ -96,6 +118,7 @@ export default function HomePage() {
         }
 
         setSongs(filtered);
+        setCurrentPage(1);
       } finally {
         setLoading(false);
       }
@@ -104,6 +127,25 @@ export default function HomePage() {
     const timer = setTimeout(fetchResults, 200);
     return () => clearTimeout(timer);
   }, [query, selectedGenre]);
+
+  const totalPages = Math.max(1, Math.ceil(songs.length / ITEMS_PER_PAGE));
+  const safePage = Math.min(currentPage, totalPages);
+
+  const paginatedSongs = useMemo(() => {
+    const start = (safePage - 1) * ITEMS_PER_PAGE;
+    return songs.slice(start, start + ITEMS_PER_PAGE);
+  }, [songs, safePage]);
+
+  const pageNumbers = useMemo(
+    () => getPageNumbers(safePage, totalPages),
+    [safePage, totalPages]
+  );
+
+  const handlePageChange = (page: number) => {
+    const next = Math.max(1, Math.min(page, totalPages));
+    setCurrentPage(next);
+    catalogRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
 
   // Rekomendasi lagu dari PENYANYI / BAND YANG SAMA
   const sameArtistRecommendations = useMemo(() => {
@@ -331,9 +373,21 @@ export default function HomePage() {
         </section>
 
         {/* RESULTS TOOLBAR */}
-        <div className="flex items-center justify-between mb-5 pb-3 border-b border-white/[0.06]">
-          <div className="flex items-center gap-2 text-xs sm:text-sm text-zinc-400">
+        <div
+          ref={catalogRef}
+          className="scroll-mt-20 flex items-center justify-between mb-5 pb-3 border-b border-white/[0.06]"
+        >
+          <div className="flex items-center gap-1.5 text-xs sm:text-sm text-zinc-400">
             <span>Menampilkan</span>
+            <span className="font-semibold text-white tabular-nums">
+              {songs.length === 0
+                ? '0'
+                : `${(safePage - 1) * ITEMS_PER_PAGE + 1}–${Math.min(
+                    safePage * ITEMS_PER_PAGE,
+                    songs.length
+                  )}`}
+            </span>
+            <span>dari</span>
             <span className="font-semibold text-white tabular-nums">{songs.length}</span>
             <span>
               lagu
@@ -396,9 +450,10 @@ export default function HomePage() {
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-            {songs.map((song) => {
-              const artistImg = getArtistPhoto(song.artist);
+          <>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+              {paginatedSongs.map((song) => {
+              const artistImg = song.coverUrl || getArtistPhoto(song.artist);
 
               return (
                 <article
@@ -454,10 +509,66 @@ export default function HomePage() {
                       &rarr;
                     </span>
                   </div>
-                </article>
-              );
-            })}
-          </div>
+                  </article>
+                );
+              })}
+            </div>
+
+            {/* PAGINATION CONTROLS */}
+            {totalPages > 1 && (
+              <nav
+                aria-label="Navigasi halaman katalog lagu"
+                className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-white/[0.06]"
+              >
+                <p className="text-xs text-zinc-500 tabular-nums">
+                  Halaman <span className="text-zinc-200 font-semibold">{safePage}</span> dari{' '}
+                  <span className="text-zinc-200 font-semibold">{totalPages}</span>
+                </p>
+
+                <div className="flex items-center flex-wrap justify-center gap-1.5">
+                  <button
+                    onClick={() => handlePageChange(safePage - 1)}
+                    disabled={safePage === 1}
+                    className="px-3 py-1.5 rounded-lg text-xs font-medium bg-zinc-900 text-zinc-300 border border-white/[0.08] hover:bg-zinc-800 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition cursor-pointer"
+                  >
+                    &larr; Sebelumnya
+                  </button>
+
+                  {pageNumbers.map((item, idx) =>
+                    item === 'ellipsis' ? (
+                      <span
+                        key={`ellipsis-${idx}`}
+                        className="px-2 py-1.5 text-xs text-zinc-500 select-none"
+                      >
+                        &hellip;
+                      </span>
+                    ) : (
+                      <button
+                        key={item}
+                        onClick={() => handlePageChange(item)}
+                        aria-current={item === safePage ? 'page' : undefined}
+                        className={`min-w-[34px] h-[32px] px-2.5 rounded-lg text-xs font-semibold transition cursor-pointer tabular-nums border ${
+                          item === safePage
+                            ? 'bg-amber-400 text-zinc-950 border-amber-300 shadow-lg shadow-amber-500/20'
+                            : 'bg-zinc-900/80 text-zinc-300 border-white/[0.08] hover:bg-zinc-800 hover:text-white'
+                        }`}
+                      >
+                        {item}
+                      </button>
+                    )
+                  )}
+
+                  <button
+                    onClick={() => handlePageChange(safePage + 1)}
+                    disabled={safePage === totalPages}
+                    className="px-3 py-1.5 rounded-lg text-xs font-medium bg-zinc-900 text-zinc-300 border border-white/[0.08] hover:bg-zinc-800 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition cursor-pointer"
+                  >
+                    Berikutnya &rarr;
+                  </button>
+                </div>
+              </nav>
+            )}
+          </>
         )}
       </main>
 
@@ -484,7 +595,7 @@ export default function HomePage() {
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 items-start pr-8">
                 <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden bg-zinc-950 shrink-0 border border-white/10 shadow-lg">
                   <img
-                    src={getArtistPhoto(activeSongDetail.artist)}
+                    src={activeSongDetail.coverUrl || getArtistPhoto(activeSongDetail.artist)}
                     alt={activeSongDetail.artist}
                     className="w-full h-full object-cover"
                   />
@@ -599,7 +710,7 @@ export default function HomePage() {
                             className="group p-2.5 bg-zinc-950/70 hover:bg-zinc-800/80 rounded-xl border border-white/[0.06] hover:border-amber-400/30 transition cursor-pointer flex items-center gap-3"
                           >
                             <img
-                              src={getArtistPhoto(rec.artist)}
+                              src={rec.coverUrl || getArtistPhoto(rec.artist)}
                               alt={rec.artist}
                               className="w-10 h-10 rounded-lg object-cover shrink-0"
                             />
@@ -638,7 +749,7 @@ export default function HomePage() {
                             className="group p-2.5 bg-zinc-950/70 hover:bg-zinc-800/80 rounded-xl border border-white/[0.06] hover:border-amber-400/30 transition cursor-pointer flex items-center gap-3"
                           >
                             <img
-                              src={getArtistPhoto(rec.artist)}
+                              src={rec.coverUrl || getArtistPhoto(rec.artist)}
                               alt={rec.artist}
                               className="w-10 h-10 rounded-lg object-cover shrink-0"
                             />

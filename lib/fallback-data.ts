@@ -17,7 +17,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu kebangsaan tongkrongan Indonesia yang selalu dinyanyikan bersama di konser dan kafe hingga saat ini.',
     description: 'Rilis tahun 1991 dari album Kampungan, menjadi salah satu lagu rock akustik paling abadi dalam sejarah musik Indonesia.',
-    coverUrl: getArtistPhoto('Slank'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a2/1a/bd/a21abd34-7dbc-1fd4-6122-f617945dd32b/190295109325.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Terlalu%20Manis%20Slank'
   },
 
@@ -36,7 +36,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Sering dicover musisi lintas generasi dan menjadi lagu wajib karaoke bernuansa nostalgia cinta jarak jauh.',
     description: 'Debut mahakarya Ahmad Dhani bersama Ari Lasso tahun 1992 yang melambungkan nama Dewa 19 di kancah musik nasional.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/39/59/b0/3959b0f9-d9f1-a458-44db-6d1dd2f60a05/190296432903.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kangen%20Dewa%2019'
   },
   {
@@ -53,7 +53,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Beat enerjik dan melodi ceria yang kerap dijadikan sound video pernikahan dan konten romantis di media sosial.',
     description: 'Salah satu hits terpopuler era vokalis Ari Lasso di album legendaris Pandawa Lima.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/ec/30/3bec30fc-5686-1c00-6829-31970f967fd0/Dewa19.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kamulah%20Satu%20Satunya%20Dewa%2019'
   },
   {
@@ -70,7 +70,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu patah hati nasional nomor satu yang viral abadi di TikTok dan festival musik.',
     description: 'Diciptakan Ahmad Dhani mengisahkan cinta tak terbalas, dibawakan Once Mekel dengan vokal penuh penghayatan.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/47/e3/10/47e310f4-f7e5-3d7e-b23f-d058810765e4/dewa_cintailah_cinta.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Pupus%20Dewa%2019'
   },
   {
@@ -87,7 +87,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: "Potongan lirik 'Aku bisa membuatmu jatuh cinta kepadaku' trending di jutaan video Reels dan TikTok.",
     description: 'Trek legendaris dari album Bintang Lima (2000) yang terjual jutaan keping kopi.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Features/v4/64/35/40/643540a2-a05e-3e86-d9ee-da970c76cf8e/V4HttpAssetRepositoryClient-ticket.fxqmvnbz.jpg-3996104797570655989.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Risalah%20Hati%20Dewa%2019'
   },
   {
@@ -104,7 +104,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Intro bassline dan drum yang ikonik, selalu membakar semangat ribuan penonton festival musik modern.',
     description: 'Lagu anthemic pembuka konser Dewa 19 yang tak pernah lekang oleh waktu.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/5e/08/8b5e08ec-7335-21f8-5dd0-ae8293bf9e00/DEWA_21.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Separuh%20Nafas%20Dewa%2019'
   },
 
@@ -123,7 +123,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu penyesalan cinta paling ikonik 90-an yang selalu dinyanyikan serempak di setiap festival musik.',
     description: 'Single fenomenal ciptaan Eross Candra yang meledakkan penjualan album debut Sheila on 7 hingga lebih dari 1 juta keping.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/90/01/6d/mzi.ywjxtlbq.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Dan%20Sheila%20on%207'
   },
   {
@@ -140,7 +140,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Soundtrack era sinetron Lupus Millenia yang selalu memicu gelombang nostalgia persahabatan anak muda.',
     description: 'Single awal Sheila on 7 dengan progresi kord ceria dan lirik persahabatan remaja.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/90/01/6d/mzi.ywjxtlbq.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kita%20Sheila%20on%207'
   },
   {
@@ -157,7 +157,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Menciptakan fenomena budaya istilah Sephia (kekasih gelap) dan urban legend misterius yang ramai dibahas.',
     description: 'Lagu mega-hits tahun 2000 yang meraih banyak penghargaan musik Indonesia dan Asia Tenggara.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/ce/e0/61/mzi.jgqtztab.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Sephia%20Sheila%20on%207'
   },
   {
@@ -174,7 +174,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Sering dijadikan backsound video romantis dan cover akustik di YouTube dan TikTok.',
     description: 'Karya cerdas Eross Candra dengan ritme catchy dan lirik pencarian kepastian cinta.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/11/3a/2c/113a2cd5-3613-736c-8219-8a0a620dfa41/mzi.ruzegwjg.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Seberapa%20Pantas%20Sheila%20on%207'
   },
   {
@@ -191,7 +191,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Soundtrack film 30 Hari Mencari Cinta yang sering diputar saat event kelulusan dan reuni.',
     description: 'Tembang pembakar semangat kaum muda dengan melodi gitar energik khas Eross Candra.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/84/a0/e884a0b5-4124-9cb3-553a-7d630595a523/mzi.ujarsbrj.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Melompat%20Lebih%20Tinggi%20Sheila%20on%207'
   },
 
@@ -210,7 +210,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu legendaris yang viral kembali dalam versi aransemen akustik dan versi bahasa Jepang oleh Ariel.',
     description: 'Lagu dari album Bintang di Surga yang memecahkan rekor penjualan album fisik lebih dari 3 juta keping.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/12/50/aa12507e-f17e-a3a5-9c32-35cc571fb32b/24UMGIM29495.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Mungkin%20Nanti%20Peterpan'
   },
   {
@@ -227,7 +227,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Ketukan drum intro yang sangat khas langsung dikenali dalam 1 detik oleh semua generasi.',
     description: 'Single utama dari album fenomenal Bintang di Surga yang menguasai tangga lagu radio dan televisi berbulan-bulan.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/12/50/aa12507e-f17e-a3a5-9c32-35cc571fb32b/24UMGIM29495.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Ada%20Apa%20Denganmu%20Peterpan'
   },
   {
@@ -244,7 +244,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Memicu tren viral berjalan di trotoar seperti video klip aslinya di TikTok oleh ribuan warganet dan selebriti.',
     description: 'Ballad emosional dari album Taman Langit ciptaan Ariel yang tetap digemari lintas usia.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/12/50/aa12507e-f17e-a3a5-9c32-35cc571fb32b/24UMGIM29495.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Yang%20Terdalam%20Peterpan'
   },
   {
@@ -261,7 +261,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Koreografi ikonis Dian Sastro di video musiknya di-remake berkali-kali di media sosial.',
     description: 'Kolaborasi luar biasa Ariel dan Eross Candra yang menghasilkan melodi energik dan tak lekang oleh zaman.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/12/50/aa12507e-f17e-a3a5-9c32-35cc571fb32b/24UMGIM29495.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Menghapus%20Jejakmu%20Peterpan'
   },
 
@@ -280,7 +280,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu rock berkelas dengan raungan gitar Piyu dan vokal falsetto Fadly yang legendaris.',
     description: 'Debut single Padi yang langsung menggebrak industri musik tanah air dengan kualitas musikalitas tinggi.',
-    coverUrl: getArtistPhoto('Padi'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/98/9d/a2/mzi.znzndvrs.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Sobat%20Padi'
   },
   {
@@ -297,7 +297,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu patah hati paling elegan yang selalu didengarkan saat mengenang cinta tak terwujud.',
     description: 'Aransemen orkestrasi megah karya Erwin Gutawa dipadukan dengan penghayatan lirik mendalam dari Piyu.',
-    coverUrl: getArtistPhoto('Padi'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/6d/f4/7b/mzi.hpjtvonv.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kasih%20Tak%20Sampai%20Padi'
   },
   {
@@ -314,7 +314,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Soundtrack film Ungu Violet yang sering menjadi soundtrack rasa galau dalam hubungan asmara.',
     description: 'Karya penuh emosi Padi yang menonjolkan kekuatan aransemen vokal Fadly.',
-    coverUrl: getArtistPhoto('Padi'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/53/9e/57/mzi.xnylozyg.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Menanti%20Sebuah%20Jawaban%20Padi'
   },
 
@@ -333,7 +333,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Selalu viral setiap tanggal 11 Januari di lini masa media sosial sebagai perayaan cinta dan kesetiaan.',
     description: 'Terinspirasi dari tanggal pernikahan Armand Maulana dan Dewi Gita, menjadi salah satu lagu cinta rock terlaris.',
-    coverUrl: getArtistPhoto('Gigi'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cb/e4/1a/cbe41a03-1698-6e6a-cc66-7bf41f56f020/mzi.tykvtqjp.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/11%20Januari%20Gigi'
   },
   {
@@ -350,7 +350,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu dengan riff gitar enerjik Dewa Budjana yang membangkitkan nostalgia musik 90-an.',
     description: 'Trek rock dinamis yang memperkokoh posisi Gigi sebagai band papan atas Indonesia.',
-    coverUrl: getArtistPhoto('Gigi'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/f5/bf/41/mzi.rdntuizi.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Terbang%20Gigi'
   },
 
@@ -369,7 +369,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: "Lirik 'Cantik, bukan ku ingin mengganggumu' menjadi template rayuan romantis favorit di media sosial.",
     description: 'Mahakarya pop jazz romantis ciptaan Yovie Widianto yang menjadi anthem pujian bagi kaum wanita.',
-    coverUrl: getArtistPhoto('Kahitna'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/26/5c/df265ce9-8c33-fbc8-73ef-15000a09bfca/24UMGIM29506.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cantik%20Kahitna'
   },
   {
@@ -386,7 +386,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Melodi manis khas 90-an yang selalu memikat penonton konser lintas generasi.',
     description: 'Lagu debut studio Kahitna yang mengawali reputasi legendaris mereka di industri musik pop Indonesia.',
-    coverUrl: getArtistPhoto('Kahitna'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/26/5c/df265ce9-8c33-fbc8-73ef-15000a09bfca/24UMGIM29506.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cerita%20Cinta%20Kahitna'
   },
   {
@@ -403,7 +403,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu patah hati romantis yang sering dicover penyanyi muda dan viral di TikTok.',
     description: 'Harmonisasi vokal tiga pria andalan Kahitna dengan lirik merelakan pujaan hati.',
-    coverUrl: getArtistPhoto('Kahitna'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/26/5c/df265ce9-8c33-fbc8-73ef-15000a09bfca/24UMGIM29506.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Soulmate%20Kahitna'
   },
 
@@ -422,7 +422,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu wajib perayaan HUT RI setiap bulan Agustus dan pertandingan timnas Indonesia.',
     description: 'Lagu nasionalisme modern paling berenergi yang dinyanyikan Kikan dengan power vokal luar biasa.',
-    coverUrl: getArtistPhoto('Cokelat'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/61/53/df/mzi.vnwujfwn.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bendera%20Cokelat'
   },
   {
@@ -439,7 +439,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu amarah patah hati dengan intro distorsi gitar tajam yang sering jadi anthem balas dendam elegan.',
     description: 'Salah satu trek rock alternatif wanita paling ikonik di awal dekade 2000-an.',
-    coverUrl: getArtistPhoto('Cokelat'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/4f/26/8d/mzi.lotttsrt.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Karma%20Cokelat'
   },
 
@@ -458,7 +458,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Cimahi',
     whyViralNow: 'Lagu slow rock pengakuan cinta yang pernah dinyanyikan Presiden SBY dan tetap populer di tongkrongan.',
     description: 'Ballad romantis dari band cadas Jamrud yang membawa album Ningrat terjual lebih dari 2 juta keping.',
-    coverUrl: getArtistPhoto('Jamrud'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/20/b6/86/20b68651-e1d8-aace-adf1-6a708199a588/190295133986.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Pelangi%20di%20Matamu%20Jamrud'
   },
   {
@@ -475,7 +475,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Cimahi',
     whyViralNow: 'Lirik jenaka dan menggelitik tentang kepolosan desa dan gemerlap kota yang selalu mengundang tawa.',
     description: 'Lagu satir sosial berbalut humor pedas ciri khas Jamrud.',
-    coverUrl: getArtistPhoto('Jamrud'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/20/b6/86/20b68651-e1d8-aace-adf1-6a708199a588/190295133986.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Surti%20Tejo%20Jamrud'
   },
 
@@ -494,7 +494,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Diremake oleh band NOAH menjadi versi ballad sedih yang trending nomor 1 di YouTube.',
     description: 'Lagu pop ceria legendaris karya Guruh Soekarnoputra yang sukses menyabet banyak penghargaan BASF dan AMI Awards.',
-    coverUrl: getArtistPhoto('Chrisye'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/72/09/b4720975-f03e-5e56-81c2-8119ad3ad463/25UMGIM81877.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kala%20Cinta%20Menggoda%20Chrisye'
   },
   {
@@ -511,7 +511,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Sering dibawakan di panggung ajang pencarian bakat seperti Indonesian Idol.',
     description: 'Sentuhan emosional Bebi Romeo dan Ahmad Dhani yang dibawakan sempurna oleh vokal emas Chrisye.',
-    coverUrl: getArtistPhoto('Chrisye'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/2e/41/372e419c-d165-4f28-de58-c7f569229a21/24UMGIM29490.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Andai%20Aku%20Bisa%20Chrisye'
   },
   {
@@ -528,7 +528,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu kerendahan hati dalam mencintai yang selalu abadi di playlist nostalgia Indonesia.',
     description: 'Kolaborasi emas antara komposer Pongki Barata dan sang legenda Chrisye.',
-    coverUrl: getArtistPhoto('Chrisye'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/a1/d1/f8a1d1d8-8708-ab71-8270-50b09cb113b7/24UMGIM29511.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Seperti%20Yang%20Kau%20Minta%20Chrisye'
   },
 
@@ -547,7 +547,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Banjarmasin',
     whyViralNow: 'Kacamata hitam Ian Kasela dan cengkok khas lagu ini viral abadi sebagai pop kultur Indonesia.',
     description: 'Hits fenomenal yang mengantar Radja menjadi band paling dicari di seluruh pelosok negeri pada dekade 2000-an.',
-    coverUrl: getArtistPhoto('Radja'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/9a/9c/389a9c7a-e13e-003d-776d-7e6c804a6c47/190296748448.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Jujur%20Radja'
   },
   {
@@ -564,7 +564,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Banjarmasin',
     whyViralNow: 'Reff penuh nada tinggi yang sering dijadikan ajang uji vokal di sesi karaoke bersama teman.',
     description: 'Single kedua album Langkah Baru yang menduduki puncak chart musik radio di Indonesia dan Malaysia.',
-    coverUrl: getArtistPhoto('Radja'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/64/50/c1/6450c198-0f24-824a-5fe7-d00c63b556b9/190296749315.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Yakin%20Radja'
   },
 
@@ -583,7 +583,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu perpisahan sekolah dan wisuda paling legendaris yang tetap mengalirkan air mata haru.',
     description: 'Balada megah dengan orkestra yang melahirkan popularitas luar biasa bagi grup musik Samsons.',
-    coverUrl: getArtistPhoto('Samsons'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5f/6e/0d/5f6e0d5f-632c-549d-93b3-a77a6e9407c2/08UMGIM13043.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kenangan%20Terindah%20Samsons'
   },
   {
@@ -600,7 +600,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Intro piano melankolis yang langsung menciptakan suasana syahdu bagi pendengar setia musik 2000-an.',
     description: 'Trek balada penuh penghayatan tentang titik akhir sebuah hubungan asmara.',
-    coverUrl: getArtistPhoto('Samsons'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5f/6e/0d/5f6e0d5f-632c-549d-93b3-a77a6e9407c2/08UMGIM13043.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Akhir%20Rasa%20Ini%20Samsons'
   },
 
@@ -619,7 +619,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu kebangsaan anak galau era 2008 yang sampai saat ini jadi anthem wajib saat nongkrong malam.',
     description: "Debut gemilang D'Masiv setelah menjuarai festival musik nasional, meraih popularitas instan di tanah air.",
-    coverUrl: getArtistPhoto("D'Masiv"),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/a1/08/69a1085c-06c9-d2b5-ff38-b94573bd9d2a/24UMGIM29494.rgb.jpg/600x600bb.jpg',
     spotifyUrl: "https://open.spotify.com/search/Cinta%20Ini%20Membunuhku%20D'Masiv"
   },
   {
@@ -636,7 +636,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: "Lirik 'Syukuri apa yang ada, hidup adalah anugerah' menjadi kutipan motivasi paling terkenal di Indonesia.",
     description: 'Lagu bertema kemanusiaan dan kepasrahan positif yang menginspirasi jutaan masyarakat.',
-    coverUrl: getArtistPhoto("D'Masiv"),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/50/1f/45501fd0-cfa1-a8db-51b0-3b3114abde6d/24UMGIM29500.rgb.jpg/600x600bb.jpg',
     spotifyUrl: "https://open.spotify.com/search/Jangan%20Menyerah%20D'Masiv"
   },
 
@@ -655,7 +655,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Melodi yang sangat catchy dan lirik cinta segitiga yang meledak di seluruh Asia Tenggara.',
     description: 'Single terobosan yang mengubah Ungu dari band biasa menjadi raksasa musik pop tanah air.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/63/f8/3263f8d6-970b-6647-feb9-b4ec93dbb576/25UM1IM02689.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Demi%20Waktu%20Ungu'
   },
   {
@@ -672,7 +672,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Soundtrack wajib drama romantis dan sering dipakai untuk sound video POV hubungan rahasia.',
     description: 'Lagu penuh emosi gubahan Enda Ungu yang sukses merajai chart musik tanah air.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/45/4a/24454ad1-4562-cd59-9b63-cf68c55611c7/25UM1IM02692.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kekasih%20Gelapku%20Ungu'
   },
 
@@ -691,7 +691,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: "Menciptakan singkatan populer 'TTM' dalam kamus gaul Indonesia dan dicover band luar negeri seperti Ladylike.",
     description: 'Single fenomenal duo Maia dan Mulan Jameela yang mendominasi radio dan televisi selama bertahun-tahun.',
-    coverUrl: getArtistPhoto('Ratu'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/77/9b/e2/mzi.wvolffxm.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Teman%20Tapi%20Mesra%20Ratu'
   },
   {
@@ -708,7 +708,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Istilah satire untuk pria hidung belang yang terus relevan dan sering jadi sound komedi perempuan di media sosial.',
     description: 'Tembang pop rock enerjik yang mempertegas dominasi duo Ratu di puncak industri musik tanah air.',
-    coverUrl: getArtistPhoto('Ratu'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/77/9b/e2/mzi.wvolffxm.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Lelaki%20Buaya%20Darat%20Ratu'
   },
 
@@ -727,7 +727,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu retro ceria yang sering jadi sound berkendara sore hari dan konten otomotif anak muda.',
     description: 'Debut single legendaris Naif dengan sentuhan musik 70-an yang fresh di tengah gelombang rock 90-an.',
-    coverUrl: getArtistPhoto('Naif'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/9b/6d/3e/9b6d3e7d-782e-5fd1-ae48-7c837f897c1a/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Mobil%20Balap%20Naif'
   },
   {
@@ -744,7 +744,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu gombalan tulus yang sangat sering dipakai untuk backsound video pasangan kekasih di TikTok.',
     description: 'Sentuhan retro romantis yang sangat khas dari grup musik Naif di album Planet Cinta.',
-    coverUrl: getArtistPhoto('Naif'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4e/c3/a2/4ec3a221-a1ea-a654-5a03-c8da95433c2a/491359.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Karena%20Kamu%20Cuma%20Satu%20Naif'
   },
 
@@ -763,7 +763,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu penyemangat tongkrongan yang selalu membuat satu stadion melompat dan berdendang gembira.',
     description: 'Anthem ska Indonesia paling populer yang membawa pesan persahabatan dan dukungan moril.',
-    coverUrl: getArtistPhoto('Tipe-X'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/18/20/7e/18207edb-fa12-09cc-a719-072ad448b8af/Tipe-x_discografy.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kamu%20Ngga%20Sendirian%20Tipe%20X'
   },
   {
@@ -780,7 +780,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu rindu dengan irama ceria yang wajib dimainkan di panggung pentas seni (pensi) sekolah hingga sekarang.',
     description: 'Irama ska manis berpadu tiupan brass section yang membuat pendengar bergoyang riang.',
-    coverUrl: getArtistPhoto('Tipe-X'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c6/fb/97/c6fb9780-fde2-bc6b-5eb0-2274e8bc19f4/Tipe_-_X_Journey.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Salam%20Rindu%20Tipe%20X'
   },
 
@@ -799,7 +799,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lirik puitis sarat makna spiritual yang sering dijadikan backsound saat senja dan momen hening refleksi.',
     description: 'Debut magis Letto dengan nuansa akustik lembut yang menyentuh hati jutaan pendengar.',
-    coverUrl: getArtistPhoto('Letto'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/1a/ab/541aab9b-66fc-da63-2143-a8af88116045/24UMGIM29093.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Ruang%20Rindu%20Letto'
   },
   {
@@ -816,7 +816,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu pembuka sinetron religi dan ost yang selalu diputar kembali saat bulan Ramadan dan nostalgia cinta.',
     description: 'Lagu penuh kepasrahan kepada Sang Pencipta dengan vokal khas Noe anak budayawan Cak Nun.',
-    coverUrl: getArtistPhoto('Letto'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/98/d5/4298d545-ed27-588f-58c5-3882747cbf7c/24UMGIM29514.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Sandaran%20Hati%20Letto'
   },
 
@@ -835,7 +835,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Kutipan liriknya menjadi panduan universal hubungan pria-wanita di Indonesia.',
     description: 'Balada romantis dengan permainan piano Krishna Balagita dan vokal empuk Donnie Sibarani.',
-    coverUrl: getArtistPhoto('Ada Band'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/b6/b7/1bb6b733-ac64-21ce-c195-b780c693d5d3/190296749162.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Karena%20Wanita%20Ada%20Band'
   },
   {
@@ -852,7 +852,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu ratapan korban cinta buta yang masih sering diputar saat sedang merenungi hubungan toxic.',
     description: 'Single dengan aransemen orkestrasi mewah yang melambungkan popularitas Ada Band.',
-    coverUrl: getArtistPhoto('Ada Band'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/4b/4c/9e4b4c66-7e29-e7ae-0beb-3f3f371a45ff/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Manusia%20Bodoh%20Ada%20Band'
   },
 
@@ -871,7 +871,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Riff gitar cadas dan pekikan suara serak basah Tantri yang selalu membakar adrenalin arena konser.',
     description: 'Lagu rock keras wanita paling bertenaga yang menjadi identitas kebesaran band Kotak.',
-    coverUrl: getArtistPhoto('Kotak'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/a1/68/65/a1686563-badf-ebdc-19f7-9688315d0467/190296997877.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Beraksi%20Kotak'
   },
   {
@@ -888,7 +888,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu pelepasan cinta secara terhormat yang sangat sering dipakai untuk konten perpisahan tenang di media sosial.',
     description: 'Balada rock karya duet pencipta lagu legendaris Dewiq dan Pay yang dibawakan penuh penjiwaan oleh Tantri.',
-    coverUrl: getArtistPhoto('Kotak'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d9/56/d4/d956d49a-9c63-ad42-cde7-ddc7dd0b2c52/825646570720.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Pelan%20Pelan%20Saja%20Kotak'
   },
 
@@ -907,7 +907,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Cisaat, Sukabumi',
     whyViralNow: 'Nada tinggi falsetto Teguh pada bagian reffrain viral kembali di aplikasi video pendek TikTok.',
     description: 'Tembang pop melayu romantis yang merajai panggung musik Indonesia pada akhir dekade 2000-an.',
-    coverUrl: getArtistPhoto('Vagetoz'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/58/11/ee/mzi.tjmhfswa.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Saat%20Kau%20Pergi%20Vagetoz'
   },
 
@@ -926,7 +926,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Lampung',
     whyViralNow: 'Diputar di festival musik indie & pop modern sebagai bukti kebangkitan apresiasi musik pop melayu nusantara.',
     description: 'Fenomena musik rakyat Indonesia yang meledak dari lapak kaset bajakan hingga ke panggung televisi nasional.',
-    coverUrl: getArtistPhoto('Kangen Band'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/39/9b/9d399b5e-4770-b065-3c52-50a18e18902b/mzi.lqlxjogq.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Tentang%20Aku%20Kau%20dan%20Dia%20Kangen%20Band'
   },
 
@@ -945,7 +945,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Tangerang Selatan',
     whyViralNow: 'Lagu lamaran sederhana dan merakyat yang sering diputar di hajatan pernikahan Indonesia.',
     description: 'Single terobosan Wali yang mencatatkan rekor download Ring Back Tone (RBT) puluhan juta pengguna ponsel.',
-    coverUrl: getArtistPhoto('Wali'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/96/e5/bc96e5df-92b7-f915-47a2-78a7be01a38f/190295126445.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Dik%20Wali'
   },
 
@@ -964,7 +964,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Diciptakan untuk mengenang mendiang sahabat, lagu ini selalu memicu haru air mata saat mengenang kepergian orang tersayang.',
     description: 'Karya paling monumental dari Charly van Houten dan ST12 yang memuncaki seluruh chart musik tanah air.',
-    coverUrl: getArtistPhoto('ST12'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/98/cf/f598cf3b-b375-d983-7b49-f07d12d19b9a/25UMGIM90600.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Saat%20Terakhir%20ST12'
   },
 
@@ -983,7 +983,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Kombinasi melodi grand piano Badai dan vokal luar biasa Sammy Simorangkir yang tak tergantikan.',
     description: 'Debut gemilang Kerispatih yang mendefinisikan musik pop romantis berkelas di dekade 2000-an.',
-    coverUrl: getArtistPhoto('Kerispatih'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/4bf53b865ff9a4bbf60b7c68d4cf8c6c/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kejujuran%20Hati%20Kerispatih'
   },
   {
@@ -1000,7 +1000,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lirik pengorbanan cinta tulus yang terus menjadi lagu wajib karaoke di mana-mana.',
     description: 'Puncak kematangan bermusik Kerispatih dengan balutan string section yang begitu megah.',
-    coverUrl: getArtistPhoto('Kerispatih'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/07d1b759578e6946773ec9cbaafccc1e/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Demi%20Cinta%20Kerispatih'
   },
 
@@ -1019,7 +1019,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Sumedang',
     whyViralNow: 'Soundtrack sinetron legendaris yang mengukuhkan Rossa sebagai diva pop dan ratu soundtrack Indonesia.',
     description: 'Lagu ciptaan Melly Goeslaw dengan penghayatan emosional tinggi khas Rossa.',
-    coverUrl: getArtistPhoto('Rossa'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a3/24/1a/a3241a49-3cd5-64cd-3622-c75591ac7138/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Hati%20Yang%20Terpilih%20Rossa'
   },
 
@@ -1038,7 +1038,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Ambon',
     whyViralNow: 'Setiap bulan Januari, lagu ini diputar jutaan kali di radio, Spotify, dan media sosial.',
     description: 'Mahakarya soul R&B Indonesia tentang perpisahan manis yang tak lekang oleh waktu.',
-    coverUrl: getArtistPhoto('Glenn Fredly'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/24/0e/f3/240ef395-1c66-c8c6-b33c-2f14df18b199/886443833258.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Januari%20Glenn%20Fredly'
   },
   {
@@ -1055,7 +1055,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Ambon',
     whyViralNow: 'Salah satu ballad paling menyayat hati yang selalu dinyanyikan dengan penuh penghayatan di konser musik.',
     description: 'Karya cipta Glenn Fredly yang menunjukkan kejeniusan melodi dan kedalaman rasa vokalnya.',
-    coverUrl: getArtistPhoto('Glenn Fredly'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/94/af/6a/mzi.nzdxityc.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Akhir%20Cerita%20Cinta%20Glenn%20Fredly'
   },
 
@@ -1074,7 +1074,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu ceria penuh humor dengan tarian khas yang sering jadi sound parodi di TikTok.',
     description: 'Single hits paling ikonik dari grup komedi musik legendaris Indonesia Project Pop.',
-    coverUrl: getArtistPhoto('Project Pop'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/a8/4c/faa84c4f-0f09-3730-6460-8c53e9dc159d/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Ingat%20Ingat%20Lupa%20Project%20Pop'
   },
 
@@ -1094,7 +1094,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Nike Ardilla dari album Bintang Kehidupan yang dirilis pada era 1990, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Nike Ardilla'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/07/eb/2707eb85-28f2-1ce6-4b99-f7022824fa3f/Koleksi_Terlengkap.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bintang%20Kehidupan%20Nike%20Ardilla'
   },
   {
@@ -1179,7 +1179,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Batu',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Krisdayanti dari album Mencintaimu yang dirilis pada era 2000, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Krisdayanti'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/6ef78277f655a33e691df4b4749abdcc/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Mencintaimu%20Krisdayanti'
   },
   {
@@ -1315,7 +1315,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Sumedang',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Rossa dari album Tegar yang dirilis pada era 2000, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Rossa'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/0acd38f962ea525f0549054977cdaebd/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Tegar%20Rossa'
   },
   {
@@ -1332,7 +1332,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Sumedang',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Rossa dari album Yang Terpilih yang dirilis pada era 2006, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Rossa'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/8e57b266cae2779cbb3f698cb7a879a8/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Atas%20Nama%20Cinta%20Rossa'
   },
   {
@@ -1349,7 +1349,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Sumedang',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Rossa dari album Love, Life & Music yang dirilis pada era 2009, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Rossa'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/9d4bd19119d8d9e6f8d395a60c3a7169/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Hati%20Yang%20Kau%20Sakiti%20Rossa'
   },
   {
@@ -1417,7 +1417,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Potret dari album Potret II yang dirilis pada era 1997, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Potret'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4a/26/b8/4a26b837-5008-2078-1d63-c1ed87585f88/Potret_Cafe.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bagaikan%20Langit%20Potret'
   },
   {
@@ -1468,7 +1468,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Padi dari album Sesuatu Yang Tertunda yang dirilis pada era 2001, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Padi'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/f9/5d/f9/mzi.cqsqbhcm.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Semua%20Tak%20Sama%20Padi'
   },
   {
@@ -1536,7 +1536,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Dewa 19 dari album Republik Cinta yang dirilis pada era 2006, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/08/40/1f/08401f6f-f56c-21cc-a1a0-7df3e2504fee/dewa_Laskar_cinta.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cinta%20Gila%20Dewa%2019'
   },
   {
@@ -1570,7 +1570,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Dewa 19 dari album Laskar Cinta yang dirilis pada era 2004, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/39/59/b0/3959b0f9-d9f1-a458-44db-6d1dd2f60a05/190296432903.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Laskar%20Cinta%20Dewa%2019'
   },
   {
@@ -1587,7 +1587,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Dewa 19 dari album Format Masa Depan yang dirilis pada era 1994, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/fc/58/c3/fc58c343-0dbc-b9db-7777-658f9df01ee8/Dewa_19_Format_Masa_Depan.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Aku%20Milikmu%20Dewa%2019'
   },
   {
@@ -1672,7 +1672,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Sheila on 7 dari album Pejantan Tangguh yang dirilis pada era 2004, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cb/8e/55/cb8e553a-15cb-411b-6a81-b49794bb3c07/mzi.ayzejinn.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Pemuja%20Rahasia%20Sheila%20on%207'
   },
   {
@@ -1723,7 +1723,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Sheila on 7 dari album Kisah Klasik Untuk Masa Depan yang dirilis pada era 2000, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/0d60295aac30b650e83bc3d9d37306cb/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Sahabat%20Sejati%20Sheila%20on%207'
   },
   {
@@ -1740,7 +1740,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu The Virgin dari album Yes I Am yang dirilis pada era 2009, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('The Virgin'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c2/82/32/c2823272-1dc1-9411-47a8-6b5adc6cb333/Yes_I_Am.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cinta%20Terlarang%20The%20Virgin'
   },
   {
@@ -1859,7 +1859,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Marcell dari album Marcell yang dirilis pada era 2003, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Marcell'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/5a6dcd37d84146696445feb13d7dd627/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Jangan%20Pernah%20Berubah%20Marcell'
   },
   {
@@ -1876,7 +1876,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Melodi dan tema lagunya mudah dikenali, sehingga tetap sering diputar kembali dalam playlist nostalgia, karaoke, dan konten musik.',
     description: 'Lagu Marcell dari album Marcell yang dirilis pada era 2003, menjadi bagian dari katalog hits musik Indonesia periode 1990–2010.',
-    coverUrl: getArtistPhoto('Marcell'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/f701e60644b309b9e8643b4e47858372/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Firasat%20Marcell'
   },
   {
@@ -1946,7 +1946,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Nike Ardilla dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Nike Ardilla'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/07/eb/2707eb85-28f2-1ce6-4b99-f7022824fa3f/Koleksi_Terlengkap.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Seberkas%20Sinar%20Nike%20Ardilla'
   },
   {
@@ -1963,7 +1963,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Anggun dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Anggun'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/0e/38/2b0e38ac-425f-a396-09df-be6b8d2f047e/0.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Takut%20Anggun'
   },
   {
@@ -1980,7 +1980,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1991 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Anggun dari periode 1991, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Anggun'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fc/53/ee/fc53ee3e-98fe-59cf-ca89-2aba7ffb1b0a/Anggun_copy.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Mimpi%20Anggun'
   },
   {
@@ -1997,7 +1997,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Nicky Astria dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Nicky Astria'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/e694845e69e16484a8d17b95c65fa43e/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bias%20Sinar%20Nicky%20Astria'
   },
   {
@@ -2014,7 +2014,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1992 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Poppy Mercury dari periode 1992, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Poppy Mercury'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/22/67/2022679c-b2d0-4c80-b358-813388b100c7/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Surat%20Undangan%20Poppy%20Mercury'
   },
   {
@@ -2031,7 +2031,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1991 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Poppy Mercury dari periode 1991, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Poppy Mercury'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/98d6e9fc22ae81d179739eb2ce25f55e/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Biarlah%20Ku%20Mengalah%20Poppy%20Mercury'
   },
   {
@@ -2048,7 +2048,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Iwan Fals dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Iwan Fals'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/2742303b8f2160b353dda7141b5f9d82/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bento%20Iwan%20Fals'
   },
   {
@@ -2065,7 +2065,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Iwan Fals dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Iwan Fals'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/86f4c16c8fdf676663a4882fc7270a6b/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bongkar%20Iwan%20Fals'
   },
   {
@@ -2082,7 +2082,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu hit Indonesia era 1991 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya KLa Project dari periode 1991, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('KLa Project'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/88/07/3c8807b7-9f8e-42df-7f3c-30629010db49/kla_yogyakarta_best_cut_1400.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Yogyakarta%20KLa%20Project'
   },
   {
@@ -2099,7 +2099,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu hit Indonesia era 1992 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya KLa Project dari periode 1992, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('KLa Project'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/00/10/c900101f-a899-14b0-da1a-ad54b74a89e2/8994945006567_cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Tak%20Bisa%20Ke%20Lain%20Hati%20KLa%20Project'
   },
   {
@@ -2116,7 +2116,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Java Jive dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Java Jive'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/f5/1e/24f51e61-796f-0b62-6ec8-312d7a46771b/25UMGIM61433.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kau%20Yang%20Terindah%20Java%20Jive'
   },
   {
@@ -2133,7 +2133,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Java Jive dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Java Jive'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/d8/85/2a/d8852af0-1545-42cd-3773-565334b3087b/music_asik_di_mobi2l.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Gerangan%20Cinta%20Java%20Jive'
   },
   {
@@ -2150,7 +2150,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1993 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Iwa K dari periode 1993, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Iwa K'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/f2440e2b50563e3a4e85fa8f35c10c94/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Aku%20Ingin%20Kembali%20Iwa%20K'
   },
   {
@@ -2167,7 +2167,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Slank dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Slank'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0c/a5/84/0ca5847e-a41b-4d2f-234e-8af1d25fa96e/190296437564.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Ku%20Tak%20Bisa%20Slank'
   },
   {
@@ -2184,7 +2184,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Slank dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Slank'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7d/b4/86/7db48618-f9ac-7461-c06e-f2238885e9b7/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Terlalu%20Pahit%20Slank'
   },
   {
@@ -2201,7 +2201,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu hit Indonesia era 1992 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Dewa 19 dari periode 1992, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ec/2f/0c/ec2f0cc7-6623-35eb-198a-8dec6d23c303/Dewa_19_terbaik-terbaik.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Restoe%20Boemi%20Dewa%2019'
   },
   {
@@ -2218,7 +2218,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu hit Indonesia era 1994 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Dewa 19 dari periode 1994, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/df262df4511ba8eb66382f8c6922b637/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Takan%20Ada%20Cinta%20Yang%20Lain%20Dewa%2019'
   },
   {
@@ -2235,7 +2235,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surakarta',
     whyViralNow: 'Lagu hit Indonesia era 1991 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Didi Kempot dari periode 1991, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Didi Kempot'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bb/83/2e/bb832e25-05ac-123c-f8ea-b7af48b7ec59/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cidro%20Didi%20Kempot'
   },
   {
@@ -2252,7 +2252,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Nicky Astria dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Nicky Astria'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e0/82/fa/e082fa1b-2f0a-23c4-7c41-a6474f6c8708/190295239763.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Panggung%20Sandiwara%20Nicky%20Astria'
   },
   {
@@ -2269,7 +2269,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1990 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Anggun dari periode 1990, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Anggun'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/3139f2cc3af982d7e83fd48c952d1ef7/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Tua-Tua%20Keladi%20Anggun'
   },
   {
@@ -2286,7 +2286,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Nike Ardilla dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Nike Ardilla'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/07/eb/2707eb85-28f2-1ce6-4b99-f7022824fa3f/Koleksi_Terlengkap.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Mama%20Aku%20Ingin%20Pulang%20Nike%20Ardilla'
   },
   {
@@ -2303,7 +2303,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 1996 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ebiet G. Ade dari periode 1996, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ebiet G. Ade'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/63ba8772b219ff5276e7e08cd86cbf6c/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Berita%20Kepada%20Kawan%20Ebiet%20G.%20Ade'
   },
   {
@@ -2320,7 +2320,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1998 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya M.E. dari periode 1998, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('M.E.'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/1901897e2ac9873be88a3905c968db06/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Inikah%20Cinta%20M.E.'
   },
   {
@@ -2337,7 +2337,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Wayang dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Wayang'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/0f7aa71a6b2c9cca6c87215a1ecedb08/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Dongeng%20Wayang'
   },
   {
@@ -2354,7 +2354,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Wayang dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Wayang'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/f5/b0/53f5b028-cc85-72e4-660d-7c8dbc6c587a/198846067629.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Damai%20Wayang'
   },
   {
@@ -2371,7 +2371,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1996 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Slank dari periode 1996, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Slank'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0c/a5/84/0ca5847e-a41b-4d2f-234e-8af1d25fa96e/190296437564.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Balikin%20Slank'
   },
   {
@@ -2388,7 +2388,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1997 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Slank dari periode 1997, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Slank'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/c2/6a/fdc26ace-ee0f-85ea-dabd-fa480b92a60f/190295109097.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Terserah%20Slank'
   },
   {
@@ -2405,7 +2405,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Cimahi',
     whyViralNow: 'Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Jamrud dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Jamrud'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/e2cefb638ede0931493b385e8a245cb5/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Berakit-Rakit%20Jamrud'
   },
   {
@@ -2422,7 +2422,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Cimahi',
     whyViralNow: 'Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Jamrud dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Jamrud'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/18a46e1133ac0c261e353f3524edc070/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Rasa%20Cinta%20Padamu%20Jamrud'
   },
   {
@@ -2439,7 +2439,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Cimahi',
     whyViralNow: 'Lagu hit Indonesia era 1997 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Jamrud dari periode 1997, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Jamrud'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/8c/66/ef8c6600-90c6-5b17-0b25-e01a06ea61f3/190295133474.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Putri%20Jamrud'
   },
   {
@@ -2456,7 +2456,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Dewa 19 dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/ec/30/3bec30fc-5686-1c00-6829-31970f967fd0/Dewa19.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cukup%20Siti%20Nurbaya%20Dewa%2019'
   },
   {
@@ -2473,7 +2473,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Dewa 19 dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Dewa 19'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/39ad3b9a7c7ec43f4153608a616cf53e/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Satu%20Hati%20Dewa%2019'
   },
   {
@@ -2490,7 +2490,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Titi DJ dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Titi DJ'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d9/1c/b8/d91cb874-0ebe-0b74-ad9e-f190c0bbf499/Titi_Dj_Bahasa_Kalbu.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bahasa%20Kalbu%20Titi%20DJ'
   },
   {
@@ -2507,7 +2507,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surakarta',
     whyViralNow: 'Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Didi Kempot dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Didi Kempot'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/e3/af/91e3afa8-53c5-f1c0-2e7d-9c7739f9b714/5026854287935.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Sewu%20Kutho%20Didi%20Kempot'
   },
   {
@@ -2524,7 +2524,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surakarta',
     whyViralNow: 'Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Didi Kempot dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Didi Kempot'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bb/83/2e/bb832e25-05ac-123c-f8ea-b7af48b7ec59/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Stasiun%20Balapan%20Didi%20Kempot'
   },
   {
@@ -2541,7 +2541,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1999 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ikke Nurjanah dari periode 1999, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ikke Nurjanah'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/11/12/e5/mzi.dwxbzzso.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Memandangmu%20Ikke%20Nurjanah'
   },
   {
@@ -2558,7 +2558,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1998 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ikke Nurjanah dari periode 1998, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ikke Nurjanah'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/11/12/e5/mzi.dwxbzzso.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Terlena%20Ikke%20Nurjanah'
   },
   {
@@ -2575,7 +2575,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1997 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Reza Artamevia dari periode 1997, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Reza Artamevia'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/9236af143eb33a834f208c9bb7449743/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Keajaiban%20Reza%20Artamevia'
   },
   {
@@ -2592,7 +2592,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 1997 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Reza Artamevia dari periode 1997, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Reza Artamevia'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/6c/15/85/6c158593-358c-59ff-fdc6-1ed5d70bf48f/Reza.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Aku%20Wanita%20Reza%20Artamevia'
   },
   {
@@ -2609,7 +2609,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Tasikmalaya',
     whyViralNow: 'Lagu hit Indonesia era 1995 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Evie Tamala dari periode 1995, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Evie Tamala'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/92/70/35/927035d7-d6ac-7cb8-0e27-28ef8e7e923e/5021732167149.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Selamat%20Malam%20Evie%20Tamala'
   },
   {
@@ -2626,7 +2626,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Funky Kopral dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Funky Kopral'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/3df7b0ec858fddd064006b148a84c151/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Funchopat%20Funky%20Kopral'
   },
   {
@@ -2643,7 +2643,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2001 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Slank dari periode 2001, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Slank'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/05589991c61f6a7305e78aec8414b5ac/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/I%20Miss%20You%20But%20I%20Hate%20You%20Slank'
   },
   {
@@ -2660,7 +2660,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Sheila on 7 dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/0d60295aac30b650e83bc3d9d37306cb/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bila%20Kau%20Tak%20Disampingku%20Sheila%20on%207'
   },
   {
@@ -2677,7 +2677,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Sheila on 7 dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/bb35130431c8c23b8b8f5010bd199f2b/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Tertatih%20Sheila%20on%207'
   },
   {
@@ -2694,7 +2694,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Sheila on 7 dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/f9d7bdd18acd6d65e1e9fc6c45ba5e94/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Pejantan%20Tangguh%20Sheila%20on%207'
   },
   {
@@ -2711,7 +2711,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2003 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Peterpan dari periode 2003, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/99c915ee3d5da8607f31fdf39eba55da/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Topeng%20Peterpan'
   },
   {
@@ -2728,7 +2728,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Peterpan dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/ae5dc66f8e926f96319ba93e8927b884/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bintang%20di%20Surga%20Peterpan'
   },
   {
@@ -2745,7 +2745,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Peterpan dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/59937c72433e3a768c5a3a09481e773b/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Di%20Belakangku%20Peterpan'
   },
   {
@@ -2762,7 +2762,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ungu dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/09498df4108b8b8b6fd4e74dd7249fc0/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Untukmu%20Ungu'
   },
   {
@@ -2779,7 +2779,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2003 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya NaFF dari periode 2003, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('NaFF'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/5b/86/fc5b86fd-50d8-9786-6d1e-9c5bac213025/5063752622239_cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Terendap%20Laraku%20NaFF'
   },
   {
@@ -2796,7 +2796,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya NaFF dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('NaFF'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/63f11945a43eae9976baa5c76b898d4f/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Bila%20Aku%20Pulang%20NaFF'
   },
   {
@@ -2813,7 +2813,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Jikustik dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Jikustik'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/31/e1/8b/31e18b71-56dc-7d70-eb9b-4d9763a040c9/03610153767896_Cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Setia%20Jikustik'
   },
   {
@@ -2830,7 +2830,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu hit Indonesia era 2001 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Jikustik dari periode 2001, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Jikustik'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/22/22/80222271-7a1f-3ac2-36ac-954b9341cb07/198002683465.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Puisi%20Jikustik'
   },
   {
@@ -2847,7 +2847,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu hit Indonesia era 2003 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Jikustik dari periode 2003, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Jikustik'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/f75b9fb7f45acbd38dc762bc76526132/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Tak%20Ada%20Yang%20Abadi%20Jikustik'
   },
   {
@@ -2864,7 +2864,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Yogyakarta',
     whyViralNow: 'Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Jikustik dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Jikustik'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/f75b9fb7f45acbd38dc762bc76526132/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Seribu%20Tahun%20Lamanya%20Jikustik'
   },
   {
@@ -2881,7 +2881,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ari Lasso dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ari Lasso'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ba/26/3c/ba263c72-f6b0-59b1-c25b-b51be7f679c3/ari_lasso_kudengar.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Mengejar%20Matahari%20Ari%20Lasso'
   },
   {
@@ -2898,7 +2898,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ari Lasso dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ari Lasso'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/0a/90/29/0a9029cd-1760-5bac-67eb-a488972d24e1/ari_lasso_keseimbangan.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cinta%20Sejati%20Ari%20Lasso'
   },
   {
@@ -2915,7 +2915,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu hit Indonesia era 2003 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ari Lasso dari periode 2003, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ari Lasso'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/c0/ba/53c0ba69-e3db-ab9f-cdc9-cf35669b6187/Ari-Lasso-1400-.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Perbedaan%20Ari%20Lasso'
   },
   {
@@ -2966,7 +2966,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Sherina dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Sherina'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/661fa0565f44688252f834f7806273df/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Jagoan%20Sherina'
   },
   {
@@ -2983,7 +2983,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Melly Goeslaw dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Melly Goeslaw'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/2d668adb1ec211cdabcc67435f002490/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Denting%20Melly%20Goeslaw'
   },
   {
@@ -3000,7 +3000,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2000 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Melly Goeslaw & Ari Lasso dari periode 2000, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Melly Goeslaw & Ari Lasso'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/f92053bfe66f3f479b71b7e333c63fc8/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Jika%20Melly%20Goeslaw%20%26%20Ari%20Lasso'
   },
   {
@@ -3017,7 +3017,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2004 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Bunga Citra Lestari dari periode 2004, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Bunga Citra Lestari'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/86/f4/2c/86f42c4b-ae9b-c57e-4c0b-5d54f782e04a/COVER_BCL.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Karena%20Kucinta%20Kau%20Bunga%20Citra%20Lestari'
   },
   {
@@ -3034,7 +3034,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2001 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Titi DJ dari periode 2001, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Titi DJ'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/v4/23/8a/c0/238ac0ce-15db-fe15-6630-7673bebe6ed0/Titi_Dj_Menyanyikan_Kembali.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Sang%20Dewi%20Titi%20DJ'
   },
   {
@@ -3051,7 +3051,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2005 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Peterpan dari periode 2005, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/a8/30/fd/a830fd72-52f5-9fb0-da0f-3a1e837b8896/Last.png/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Tak%20Bisakah%20Peterpan'
   },
   {
@@ -3068,7 +3068,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2005 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Peterpan dari periode 2005, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/ea/de/2a/eade2a11-bc56-5d2d-3803-b6d6b3fc4598/Selamat_Ulang_Tahun_Ariel_NOAH.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cobalah%20Mengerti%20Peterpan'
   },
   {
@@ -3085,7 +3085,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu hit Indonesia era 2005 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Padi dari periode 2005, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Padi'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/5e/4d/b4/mzi.gixhyvei.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Menjadi%20Bijak%20Padi'
   },
   {
@@ -3102,7 +3102,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2005 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ungu dari periode 2005, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/642c843c8c6efb0d4a6905f1ec3a5117/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Aku%20Bukan%20Pilihan%20Hatimu%20Ungu'
   },
   {
@@ -3119,7 +3119,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2006 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ungu dari periode 2006, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/ad/59/73ad5988-2d13-0371-68f7-a55b00ba0053/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Tercipta%20Untukku%20Ungu'
   },
   {
@@ -3136,7 +3136,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2006 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ungu dari periode 2006, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/db/72/2edb72f1-72a0-5e74-c716-17e89b5e7a08/Hari_Raya_Aidilfitri.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Andai%20Ku%20Tahu%20Ungu'
   },
   {
@@ -3153,7 +3153,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2006 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya NaFF dari periode 2006, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('NaFF'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/a1/6c/65a16c3c-d5ff-3d78-077b-f966050e6cb9/5063752584520_cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kau%20Masih%20Kekasihku%20NaFF'
   },
   {
@@ -3170,7 +3170,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2006 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya NaFF dari periode 2006, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('NaFF'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/e70105c1a0b8117683f13b9eccd695e1/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Akhirnya%20Ku%20Menemukanmu%20NaFF'
   },
   {
@@ -3187,7 +3187,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Surabaya',
     whyViralNow: 'Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Padi dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Padi'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music/74/69/f1/mzi.dwkblryf.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Harmony%20Padi'
   },
   {
@@ -3204,7 +3204,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ungu dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/696564e0f04bfe602c41e16fad30970c/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cinta%20Dalam%20Hati%20Ungu'
   },
   {
@@ -3221,7 +3221,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ungu dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/14185b49adeaa776ea71437712724261/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Luka%20Disini%20Ungu'
   },
   {
@@ -3238,7 +3238,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ungu dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/cab75c11b8ec78ee50d0cfab42858a40/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Laguku%20Ungu'
   },
   {
@@ -3255,7 +3255,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2007 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya NaFF dari periode 2007, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('NaFF'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/2a/88/072a886e-fbd4-9636-1de8-134d93bf5988/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Kenanglah%20Aku%20NaFF'
   },
   {
@@ -3272,7 +3272,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2008 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Peterpan dari periode 2008, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Peterpan'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/a8/30/fd/a830fd72-52f5-9fb0-da0f-3a1e837b8896/Last.png/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Walau%20Habis%20Terang%20Peterpan'
   },
   {
@@ -3289,7 +3289,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Bandung',
     whyViralNow: 'Lagu hit Indonesia era 2008 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Yovie & Nuno dari periode 2008, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Yovie & Nuno'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/3c37db6bc475424938c6bc7d16f29423/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Dia%20Milikku%20Yovie%20%26%20Nuno'
   },
   {
@@ -3306,7 +3306,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2008 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya RAN dari periode 2008, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('RAN'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8f/22/4a/8f224a52-585d-13d9-639b-ffa5106f0fd7/00600753045978.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Pandangan%20Pertama%20RAN'
   },
   {
@@ -3323,7 +3323,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2008 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya RAN dari periode 2008, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('RAN'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8f/22/4a/8f224a52-585d-13d9-639b-ffa5106f0fd7/00600753045978.rgb.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Hanya%20Untukmu%20RAN'
   },
   {
@@ -3340,7 +3340,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Ungu dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Ungu'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/63/94/d1639412-9bae-2aaa-c1ad-7afdb078e139/cover.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Hampa%20Hatiku%20Ungu'
   },
   {
@@ -3357,7 +3357,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Pekanbaru',
     whyViralNow: 'Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Geisha dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Geisha'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/19/e9/9119e9fe-c334-24ac-0a90-39aba2f2b011/8447721410831.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Jika%20Cinta%20Dia%20Geisha'
   },
   {
@@ -3374,7 +3374,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Vierra dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Vierra'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/e6b7c3f0e10060facda3ebedae5ed514/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Dengarkan%20Curhatku%20Vierra'
   },
   {
@@ -3391,7 +3391,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Vierra dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Vierra'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/a296dff68cecd6699bd30b018ff120e2/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Perih%20Vierra'
   },
   {
@@ -3408,7 +3408,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2009 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Vierra dari periode 2009, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Vierra'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/2f6f7d468a7a0760517274fe1269408e/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Jadi%20Yang%20Kuinginkan%20Vierra'
   },
   {
@@ -3425,7 +3425,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Pekanbaru',
     whyViralNow: 'Lagu hit Indonesia era 2010 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Geisha dari periode 2010, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Geisha'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/1ebe4dba153e3576f09a31ca0f596941/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Cinta%20dan%20Benci%20Geisha'
   },
   {
@@ -3442,7 +3442,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Pekanbaru',
     whyViralNow: 'Lagu hit Indonesia era 2010 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Geisha dari periode 2010, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Geisha'),
+    coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/19/e9/9119e9fe-c334-24ac-0a90-39aba2f2b011/8447721410831.jpg/600x600bb.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Selalu%20Salah%20Geisha'
   },
   {
@@ -3459,7 +3459,7 @@ export const FALLBACK_SONGS: Song[] = [
     origin: 'Jakarta',
     whyViralNow: 'Lagu hit Indonesia era 2010 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi.',
     description: 'Karya Bondan Prakoso & Fade2Black dari periode 2010, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010.',
-    coverUrl: getArtistPhoto('Bondan Prakoso & Fade2Black'),
+    coverUrl: 'https://cdn-images.dzcdn.net/images/cover/d996a8472adcab4c7ac19d777be07ae3/500x500-000000-80-0-0.jpg',
     spotifyUrl: 'https://open.spotify.com/search/Ya%20Sudahlah%20Bondan%20Prakoso%20%26%20Fade2Black'
   },
 
