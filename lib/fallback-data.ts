@@ -2,7 +2,7 @@ import { Song } from './types';
 import { getArtistPhoto } from './artist-photos';
 
 export const FALLBACK_SONGS: Song[] = [
-  // --- SLANK ---
+  // 1. Slank
   {
     id: 'song_terlalu_manis',
     uri: 'http://indoviral.org/music#song_terlalu_manis',
@@ -21,7 +21,7 @@ export const FALLBACK_SONGS: Song[] = [
     spotifyUrl: 'https://open.spotify.com/search/Terlalu%20Manis%20Slank'
   },
 
-  // --- DEWA 19 ---
+  // 2. Dewa 19
   {
     id: 'song_kangen',
     uri: 'http://indoviral.org/music#song_kangen',
@@ -39,76 +39,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Dewa 19'),
     spotifyUrl: 'https://open.spotify.com/search/Kangen%20Dewa%2019'
   },
-  {
-    id: 'song_kamulah_satu_satunya',
-    uri: 'http://indoviral.org/music#song_kamulah_satu_satunya',
-    title: 'Kamulah Satu-Satunya',
-    artist: 'Dewa 19',
-    composer: 'Ahmad Dhani & Erwin Prasetya',
-    singer: 'Ari Lasso',
-    band: 'Dewa 19',
-    album: 'Pandawa Lima',
-    year: 1997,
-    genre: 'Pop',
-    origin: 'Surabaya',
-    whyViralNow: 'Beat enerjik dan melodi ceria yang kerap dijadikan sound video pernikahan dan konten romantis di media sosial.',
-    description: 'Salah satu hits terpopuler era vokalis Ari Lasso di album legendaris Pandawa Lima.',
-    coverUrl: getArtistPhoto('Dewa 19'),
-    spotifyUrl: 'https://open.spotify.com/search/Kamulah%20Satu%20Satunya%20Dewa%2019'
-  },
-  {
-    id: 'song_pupus',
-    uri: 'http://indoviral.org/music#song_pupus',
-    title: 'Pupus',
-    artist: 'Dewa 19',
-    composer: 'Ahmad Dhani',
-    singer: 'Once Mekel',
-    band: 'Dewa 19',
-    album: 'Cintailah Cinta',
-    year: 2002,
-    genre: 'Slow',
-    origin: 'Surabaya',
-    whyViralNow: 'Lagu patah hati nasional nomor satu yang viral abadi di TikTok dan festival musik.',
-    description: 'Diciptakan Ahmad Dhani mengisahkan cinta tak terbalas, dibawakan Once Mekel dengan vokal penuh penghayatan.',
-    coverUrl: getArtistPhoto('Dewa 19'),
-    spotifyUrl: 'https://open.spotify.com/search/Pupus%20Dewa%2019'
-  },
-  {
-    id: 'song_risalah_hati',
-    uri: 'http://indoviral.org/music#song_risalah_hati',
-    title: 'Risalah Hati',
-    artist: 'Dewa 19',
-    composer: 'Ahmad Dhani',
-    singer: 'Once Mekel',
-    band: 'Dewa 19',
-    album: 'Bintang Lima',
-    year: 2000,
-    genre: 'Romantis',
-    origin: 'Surabaya',
-    whyViralNow: "Potongan lirik 'Aku bisa membuatmu jatuh cinta kepadaku' trending di jutaan video Reels dan TikTok.",
-    description: 'Trek legendaris dari album Bintang Lima (2000) yang terjual jutaan keping kopi.',
-    coverUrl: getArtistPhoto('Dewa 19'),
-    spotifyUrl: 'https://open.spotify.com/search/Risalah%20Hati%20Dewa%2019'
-  },
-  {
-    id: 'song_separuh_nafas',
-    uri: 'http://indoviral.org/music#song_separuh_nafas',
-    title: 'Separuh Nafas',
-    artist: 'Dewa 19',
-    composer: 'Ahmad Dhani & Andra Ramadhan',
-    singer: 'Once Mekel',
-    band: 'Dewa 19',
-    album: 'Bintang Lima',
-    year: 2000,
-    genre: 'Rock',
-    origin: 'Surabaya',
-    whyViralNow: 'Intro bassline dan drum yang ikonik, selalu membakar semangat ribuan penonton festival musik modern.',
-    description: 'Lagu anthemic pembuka konser Dewa 19 yang tak pernah lekang oleh waktu.',
-    coverUrl: getArtistPhoto('Dewa 19'),
-    spotifyUrl: 'https://open.spotify.com/search/Separuh%20Nafas%20Dewa%2019'
-  },
 
-  // --- SHEILA ON 7 ---
+  // 3. Sheila on 7
   {
     id: 'song_dan',
     uri: 'http://indoviral.org/music#song_dan',
@@ -126,76 +58,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Sheila on 7'),
     spotifyUrl: 'https://open.spotify.com/search/Dan%20Sheila%20on%207'
   },
-  {
-    id: 'song_kita',
-    uri: 'http://indoviral.org/music#song_kita',
-    title: 'Kita',
-    artist: 'Sheila on 7',
-    composer: 'Eross Candra',
-    singer: 'Duta',
-    band: 'Sheila on 7',
-    album: 'Sheila on 7',
-    year: 1999,
-    genre: 'Pop',
-    origin: 'Yogyakarta',
-    whyViralNow: 'Soundtrack era sinetron Lupus Millenia yang selalu memicu gelombang nostalgia persahabatan anak muda.',
-    description: 'Single awal Sheila on 7 dengan progresi kord ceria dan lirik persahabatan remaja.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
-    spotifyUrl: 'https://open.spotify.com/search/Kita%20Sheila%20on%207'
-  },
-  {
-    id: 'song_sephia',
-    uri: 'http://indoviral.org/music#song_sephia',
-    title: 'Sephia',
-    artist: 'Sheila on 7',
-    composer: 'Eross Candra',
-    singer: 'Duta',
-    band: 'Sheila on 7',
-    album: 'Kisah Klasik Untuk Masa Depan',
-    year: 2000,
-    genre: 'Pop',
-    origin: 'Yogyakarta',
-    whyViralNow: 'Menciptakan fenomena budaya istilah Sephia (kekasih gelap) dan urban legend misterius yang ramai dibahas.',
-    description: 'Lagu mega-hits tahun 2000 yang meraih banyak penghargaan musik Indonesia dan Asia Tenggara.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
-    spotifyUrl: 'https://open.spotify.com/search/Sephia%20Sheila%20on%207'
-  },
-  {
-    id: 'song_seberapa_pantas',
-    uri: 'http://indoviral.org/music#song_seberapa_pantas',
-    title: 'Seberapa Pantas',
-    artist: 'Sheila on 7',
-    composer: 'Eross Candra',
-    singer: 'Duta',
-    band: 'Sheila on 7',
-    album: '07 Des',
-    year: 2002,
-    genre: 'Romantis',
-    origin: 'Yogyakarta',
-    whyViralNow: 'Sering dijadikan backsound video romantis dan cover akustik di YouTube dan TikTok.',
-    description: 'Karya cerdas Eross Candra dengan ritme catchy dan lirik pencarian kepastian cinta.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
-    spotifyUrl: 'https://open.spotify.com/search/Seberapa%20Pantas%20Sheila%20on%207'
-  },
-  {
-    id: 'song_melompat_lebih_tinggi',
-    uri: 'http://indoviral.org/music#song_melompat_lebih_tinggi',
-    title: 'Melompat Lebih Tinggi',
-    artist: 'Sheila on 7',
-    composer: 'Eross Candra',
-    singer: 'Duta',
-    band: 'Sheila on 7',
-    album: '07 Des / OST 30 Hari Mencari Cinta',
-    year: 2003,
-    genre: 'Rock',
-    origin: 'Yogyakarta',
-    whyViralNow: 'Soundtrack film 30 Hari Mencari Cinta yang sering diputar saat event kelulusan dan reuni.',
-    description: 'Tembang pembakar semangat kaum muda dengan melodi gitar energik khas Eross Candra.',
-    coverUrl: getArtistPhoto('Sheila on 7'),
-    spotifyUrl: 'https://open.spotify.com/search/Melompat%20Lebih%20Tinggi%20Sheila%20on%207'
-  },
 
-  // --- PETERPAN ---
+  // 4. Peterpan
   {
     id: 'song_mungkin_nanti',
     uri: 'http://indoviral.org/music#song_mungkin_nanti',
@@ -213,76 +77,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Peterpan'),
     spotifyUrl: 'https://open.spotify.com/search/Mungkin%20Nanti%20Peterpan'
   },
-  {
-    id: 'song_ada_apa_denganmu',
-    uri: 'http://indoviral.org/music#song_ada_apa_denganmu',
-    title: 'Ada Apa Denganmu',
-    artist: 'Peterpan',
-    composer: 'Ariel',
-    singer: 'Ariel',
-    band: 'Peterpan',
-    album: 'Bintang di Surga',
-    year: 2004,
-    genre: 'Pop',
-    origin: 'Bandung',
-    whyViralNow: 'Ketukan drum intro yang sangat khas langsung dikenali dalam 1 detik oleh semua generasi.',
-    description: 'Single utama dari album fenomenal Bintang di Surga yang menguasai tangga lagu radio dan televisi berbulan-bulan.',
-    coverUrl: getArtistPhoto('Peterpan'),
-    spotifyUrl: 'https://open.spotify.com/search/Ada%20Apa%20Denganmu%20Peterpan'
-  },
-  {
-    id: 'song_yang_terdalam',
-    uri: 'http://indoviral.org/music#song_yang_terdalam',
-    title: 'Yang Terdalam',
-    artist: 'Peterpan',
-    composer: 'Ariel',
-    singer: 'Ariel',
-    band: 'Peterpan',
-    album: 'Taman Langit',
-    year: 2003,
-    genre: 'Slow',
-    origin: 'Bandung',
-    whyViralNow: 'Memicu tren viral berjalan di trotoar seperti video klip aslinya di TikTok oleh ribuan warganet dan selebriti.',
-    description: 'Ballad emosional dari album Taman Langit ciptaan Ariel yang tetap digemari lintas usia.',
-    coverUrl: getArtistPhoto('Peterpan'),
-    spotifyUrl: 'https://open.spotify.com/search/Yang%20Terdalam%20Peterpan'
-  },
-  {
-    id: 'song_menghapus_jejakmu',
-    uri: 'http://indoviral.org/music#song_menghapus_jejakmu',
-    title: 'Menghapus Jejakmu',
-    artist: 'Peterpan',
-    composer: 'Ariel & Eross Candra',
-    singer: 'Ariel',
-    band: 'Peterpan',
-    album: 'Hari yang Cerah',
-    year: 2007,
-    genre: 'Pop',
-    origin: 'Bandung',
-    whyViralNow: 'Koreografi ikonis Dian Sastro di video musiknya di-remake berkali-kali di media sosial.',
-    description: 'Kolaborasi luar biasa Ariel dan Eross Candra yang menghasilkan melodi energik dan tak lekang oleh zaman.',
-    coverUrl: getArtistPhoto('Peterpan'),
-    spotifyUrl: 'https://open.spotify.com/search/Menghapus%20Jejakmu%20Peterpan'
-  },
 
-  // --- PADI ---
-  {
-    id: 'song_sobat',
-    uri: 'http://indoviral.org/music#song_sobat',
-    title: 'Sobat',
-    artist: 'Padi',
-    composer: 'Piyu & Fadly',
-    singer: 'Fadly',
-    band: 'Padi',
-    album: 'Lain Dunia',
-    year: 1999,
-    genre: 'Rock',
-    origin: 'Surabaya',
-    whyViralNow: 'Lagu rock berkelas dengan raungan gitar Piyu dan vokal falsetto Fadly yang legendaris.',
-    description: 'Debut single Padi yang langsung menggebrak industri musik tanah air dengan kualitas musikalitas tinggi.',
-    coverUrl: getArtistPhoto('Padi'),
-    spotifyUrl: 'https://open.spotify.com/search/Sobat%20Padi'
-  },
+  // 5. Padi
   {
     id: 'song_kasih_tak_sampai',
     uri: 'http://indoviral.org/music#song_kasih_tak_sampai',
@@ -300,25 +96,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Padi'),
     spotifyUrl: 'https://open.spotify.com/search/Kasih%20Tak%20Sampai%20Padi'
   },
-  {
-    id: 'song_menanti_sebuah_jawaban',
-    uri: 'http://indoviral.org/music#song_menanti_sebuah_jawaban',
-    title: 'Menanti Sebuah Jawaban',
-    artist: 'Padi',
-    composer: 'Piyu',
-    singer: 'Fadly',
-    band: 'Padi',
-    album: 'Tak Hanya Diam',
-    year: 2005,
-    genre: 'Romantis',
-    origin: 'Surabaya',
-    whyViralNow: 'Soundtrack film Ungu Violet yang sering menjadi soundtrack rasa galau dalam hubungan asmara.',
-    description: 'Karya penuh emosi Padi yang menonjolkan kekuatan aransemen vokal Fadly.',
-    coverUrl: getArtistPhoto('Padi'),
-    spotifyUrl: 'https://open.spotify.com/search/Menanti%20Sebuah%20Jawaban%20Padi'
-  },
 
-  // --- GIGI ---
+  // 6. Gigi
   {
     id: 'song_11_januari',
     uri: 'http://indoviral.org/music#song_11_januari',
@@ -336,25 +115,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Gigi'),
     spotifyUrl: 'https://open.spotify.com/search/11%20Januari%20Gigi'
   },
-  {
-    id: 'song_terbang',
-    uri: 'http://indoviral.org/music#song_terbang',
-    title: 'Terbang',
-    artist: 'Gigi',
-    composer: 'Armand Maulana',
-    singer: 'Armand Maulana',
-    band: 'Gigi',
-    album: 'Kilas Balik',
-    year: 1999,
-    genre: 'Rock',
-    origin: 'Bandung',
-    whyViralNow: 'Lagu dengan riff gitar enerjik Dewa Budjana yang membangkitkan nostalgia musik 90-an.',
-    description: 'Trek rock dinamis yang memperkokoh posisi Gigi sebagai band papan atas Indonesia.',
-    coverUrl: getArtistPhoto('Gigi'),
-    spotifyUrl: 'https://open.spotify.com/search/Terbang%20Gigi'
-  },
 
-  // --- KAHITNA ---
+  // 7. Kahitna
   {
     id: 'song_cantik',
     uri: 'http://indoviral.org/music#song_cantik',
@@ -372,42 +134,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Kahitna'),
     spotifyUrl: 'https://open.spotify.com/search/Cantik%20Kahitna'
   },
-  {
-    id: 'song_cerita_cinta',
-    uri: 'http://indoviral.org/music#song_cerita_cinta',
-    title: 'Cerita Cinta',
-    artist: 'Kahitna',
-    composer: 'Yovie Widianto',
-    singer: 'Hedi Yunus & Carlo Saba',
-    band: 'Kahitna',
-    album: 'Cerita Cinta',
-    year: 1994,
-    genre: 'Romantis',
-    origin: 'Bandung',
-    whyViralNow: 'Melodi manis khas 90-an yang selalu memikat penonton konser lintas generasi.',
-    description: 'Lagu debut studio Kahitna yang mengawali reputasi legendaris mereka di industri musik pop Indonesia.',
-    coverUrl: getArtistPhoto('Kahitna'),
-    spotifyUrl: 'https://open.spotify.com/search/Cerita%20Cinta%20Kahitna'
-  },
-  {
-    id: 'song_soulmate',
-    uri: 'http://indoviral.org/music#song_soulmate',
-    title: 'Soulmate',
-    artist: 'Kahitna',
-    composer: 'Yovie Widianto',
-    singer: 'Hedi Yunus, Carlo Saba, Mario Ginanjar',
-    band: 'Kahitna',
-    album: 'Soulmate',
-    year: 2006,
-    genre: 'Slow',
-    origin: 'Bandung',
-    whyViralNow: 'Lagu patah hati romantis yang sering dicover penyanyi muda dan viral di TikTok.',
-    description: 'Harmonisasi vokal tiga pria andalan Kahitna dengan lirik merelakan pujaan hati.',
-    coverUrl: getArtistPhoto('Kahitna'),
-    spotifyUrl: 'https://open.spotify.com/search/Soulmate%20Kahitna'
-  },
 
-  // --- COKELAT ---
+  // 8. Cokelat
   {
     id: 'song_bendera',
     uri: 'http://indoviral.org/music#song_bendera',
@@ -425,25 +153,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Cokelat'),
     spotifyUrl: 'https://open.spotify.com/search/Bendera%20Cokelat'
   },
-  {
-    id: 'song_karma',
-    uri: 'http://indoviral.org/music#song_karma',
-    title: 'Karma',
-    artist: 'Cokelat',
-    composer: 'Kikan & Edwin',
-    singer: 'Kikan Namara',
-    band: 'Cokelat',
-    album: 'Rasa Baru',
-    year: 2001,
-    genre: 'Rock',
-    origin: 'Bandung',
-    whyViralNow: 'Lagu amarah patah hati dengan intro distorsi gitar tajam yang sering jadi anthem balas dendam elegan.',
-    description: 'Salah satu trek rock alternatif wanita paling ikonik di awal dekade 2000-an.',
-    coverUrl: getArtistPhoto('Cokelat'),
-    spotifyUrl: 'https://open.spotify.com/search/Karma%20Cokelat'
-  },
 
-  // --- JAMRUD ---
+  // 9. Jamrud
   {
     id: 'song_pelangi_di_matamu',
     uri: 'http://indoviral.org/music#song_pelangi_di_matamu',
@@ -461,59 +172,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Jamrud'),
     spotifyUrl: 'https://open.spotify.com/search/Pelangi%20di%20Matamu%20Jamrud'
   },
-  {
-    id: 'song_surti_tejo',
-    uri: 'http://indoviral.org/music#song_surti_tejo',
-    title: 'Surti Tejo',
-    artist: 'Jamrud',
-    composer: 'Azis MS',
-    singer: 'Krisyanto',
-    band: 'Jamrud',
-    album: 'Ningrat',
-    year: 2000,
-    genre: 'Rock',
-    origin: 'Cimahi',
-    whyViralNow: 'Lirik jenaka dan menggelitik tentang kepolosan desa dan gemerlap kota yang selalu mengundang tawa.',
-    description: 'Lagu satir sosial berbalut humor pedas ciri khas Jamrud.',
-    coverUrl: getArtistPhoto('Jamrud'),
-    spotifyUrl: 'https://open.spotify.com/search/Surti%20Tejo%20Jamrud'
-  },
 
-  // --- CHRISYE ---
-  {
-    id: 'song_kala_cinta_menggoda',
-    uri: 'http://indoviral.org/music#song_kala_cinta_menggoda',
-    title: 'Kala Cinta Menggoda',
-    artist: 'Chrisye',
-    composer: 'Guruh Soekarnoputra',
-    singer: 'Chrisye',
-    band: 'Solo Artist',
-    album: 'Kala Cinta Menggoda',
-    year: 1997,
-    genre: 'Pop',
-    origin: 'Jakarta',
-    whyViralNow: 'Diremake oleh band NOAH menjadi versi ballad sedih yang trending nomor 1 di YouTube.',
-    description: 'Lagu pop ceria legendaris karya Guruh Soekarnoputra yang sukses menyabet banyak penghargaan BASF dan AMI Awards.',
-    coverUrl: getArtistPhoto('Chrisye'),
-    spotifyUrl: 'https://open.spotify.com/search/Kala%20Cinta%20Menggoda%20Chrisye'
-  },
-  {
-    id: 'song_andai_aku_bisa',
-    uri: 'http://indoviral.org/music#song_andai_aku_bisa',
-    title: 'Andai Aku Bisa',
-    artist: 'Chrisye',
-    composer: 'Bebi Romeo & Ahmad Dhani',
-    singer: 'Chrisye',
-    band: 'Solo Artist',
-    album: 'Konser Tur 2001',
-    year: 2001,
-    genre: 'Slow',
-    origin: 'Jakarta',
-    whyViralNow: 'Sering dibawakan di panggung ajang pencarian bakat seperti Indonesian Idol.',
-    description: 'Sentuhan emosional Bebi Romeo dan Ahmad Dhani yang dibawakan sempurna oleh vokal emas Chrisye.',
-    coverUrl: getArtistPhoto('Chrisye'),
-    spotifyUrl: 'https://open.spotify.com/search/Andai%20Aku%20Bisa%20Chrisye'
-  },
+  // 10. Chrisye
   {
     id: 'song_seperti_yang_kau_minta',
     uri: 'http://indoviral.org/music#song_seperti_yang_kau_minta',
@@ -532,7 +192,7 @@ export const FALLBACK_SONGS: Song[] = [
     spotifyUrl: 'https://open.spotify.com/search/Seperti%20Yang%20Kau%20Minta%20Chrisye'
   },
 
-  // --- RADJA ---
+  // 11. Radja
   {
     id: 'song_jujur',
     uri: 'http://indoviral.org/music#song_jujur',
@@ -550,25 +210,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Radja'),
     spotifyUrl: 'https://open.spotify.com/search/Jujur%20Radja'
   },
-  {
-    id: 'song_yakin',
-    uri: 'http://indoviral.org/music#song_yakin',
-    title: 'Yakin',
-    artist: 'Radja',
-    composer: 'Moldy',
-    singer: 'Ian Kasela',
-    band: 'Radja',
-    album: 'Langkah Baru',
-    year: 2004,
-    genre: 'Rock',
-    origin: 'Banjarmasin',
-    whyViralNow: 'Reff penuh nada tinggi yang sering dijadikan ajang uji vokal di sesi karaoke bersama teman.',
-    description: 'Single kedua album Langkah Baru yang menduduki puncak chart musik radio di Indonesia dan Malaysia.',
-    coverUrl: getArtistPhoto('Radja'),
-    spotifyUrl: 'https://open.spotify.com/search/Yakin%20Radja'
-  },
 
-  // --- SAMSONS ---
+  // 12. Samsons
   {
     id: 'song_kenangan_terindah',
     uri: 'http://indoviral.org/music#song_kenangan_terindah',
@@ -586,25 +229,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Samsons'),
     spotifyUrl: 'https://open.spotify.com/search/Kenangan%20Terindah%20Samsons'
   },
-  {
-    id: 'song_akhir_rasa_ini',
-    uri: 'http://indoviral.org/music#song_akhir_rasa_ini',
-    title: 'Akhir Rasa Ini',
-    artist: 'Samsons',
-    composer: 'Irfan Aulia',
-    singer: 'Bams',
-    band: 'Samsons',
-    album: 'Naluri Lelaki',
-    year: 2005,
-    genre: 'Romantis',
-    origin: 'Jakarta',
-    whyViralNow: 'Intro piano melankolis yang langsung menciptakan suasana syahdu bagi pendengar setia musik 2000-an.',
-    description: 'Trek balada penuh penghayatan tentang titik akhir sebuah hubungan asmara.',
-    coverUrl: getArtistPhoto('Samsons'),
-    spotifyUrl: 'https://open.spotify.com/search/Akhir%20Rasa%20Ini%20Samsons'
-  },
 
-  // --- D'MASIV ---
+  // 13. D'Masiv
   {
     id: 'song_cinta_ini_membunuhku',
     uri: 'http://indoviral.org/music#song_cinta_ini_membunuhku',
@@ -622,25 +248,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto("D'Masiv"),
     spotifyUrl: "https://open.spotify.com/search/Cinta%20Ini%20Membunuhku%20D'Masiv"
   },
-  {
-    id: 'song_jangan_menyerah',
-    uri: 'http://indoviral.org/music#song_jangan_menyerah',
-    title: 'Jangan Menyerah',
-    artist: "D'Masiv",
-    composer: 'Rian Ekky Pradipta',
-    singer: 'Rian Ekky Pradipta',
-    band: "D'Masiv",
-    album: 'Special Edition',
-    year: 2009,
-    genre: 'Pop',
-    origin: 'Jakarta',
-    whyViralNow: "Lirik 'Syukuri apa yang ada, hidup adalah anugerah' menjadi kutipan motivasi paling terkenal di Indonesia.",
-    description: 'Lagu bertema kemanusiaan dan kepasrahan positif yang menginspirasi jutaan masyarakat.',
-    coverUrl: getArtistPhoto("D'Masiv"),
-    spotifyUrl: "https://open.spotify.com/search/Jangan%20Menyerah%20D'Masiv"
-  },
 
-  // --- UNGU ---
+  // 14. Ungu
   {
     id: 'song_demi_waktu',
     uri: 'http://indoviral.org/music#song_demi_waktu',
@@ -658,25 +267,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Ungu'),
     spotifyUrl: 'https://open.spotify.com/search/Demi%20Waktu%20Ungu'
   },
-  {
-    id: 'song_kekasih_gelapku',
-    uri: 'http://indoviral.org/music#song_kekasih_gelapku',
-    title: 'Kekasih Gelapku',
-    artist: 'Ungu',
-    composer: 'Enda Ungu',
-    singer: 'Pasha Ungu',
-    band: 'Ungu',
-    album: 'Untukmu Selamanya',
-    year: 2007,
-    genre: 'Romantis',
-    origin: 'Jakarta',
-    whyViralNow: 'Soundtrack wajib drama romantis dan sering dipakai untuk sound video POV hubungan rahasia.',
-    description: 'Lagu penuh emosi gubahan Enda Ungu yang sukses merajai chart musik tanah air.',
-    coverUrl: getArtistPhoto('Ungu'),
-    spotifyUrl: 'https://open.spotify.com/search/Kekasih%20Gelapku%20Ungu'
-  },
 
-  // --- RATU ---
+  // 15. Ratu
   {
     id: 'song_teman_tapi_mesra',
     uri: 'http://indoviral.org/music#song_teman_tapi_mesra',
@@ -694,25 +286,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Ratu'),
     spotifyUrl: 'https://open.spotify.com/search/Teman%20Tapi%20Mesra%20Ratu'
   },
-  {
-    id: 'song_lelaki_buaya_darat',
-    uri: 'http://indoviral.org/music#song_lelaki_buaya_darat',
-    title: 'Lelaki Buaya Darat',
-    artist: 'Ratu',
-    composer: 'Maia Estianty',
-    singer: 'Mulan Jameela & Maia Estianty',
-    band: 'Ratu',
-    album: 'No. Satu',
-    year: 2006,
-    genre: 'Rock',
-    origin: 'Jakarta',
-    whyViralNow: 'Istilah satire untuk pria hidung belang yang terus relevan dan sering jadi sound komedi perempuan di media sosial.',
-    description: 'Tembang pop rock enerjik yang mempertegas dominasi duo Ratu di puncak industri musik tanah air.',
-    coverUrl: getArtistPhoto('Ratu'),
-    spotifyUrl: 'https://open.spotify.com/search/Lelaki%20Buaya%20Darat%20Ratu'
-  },
 
-  // --- NAIF ---
+  // 16. Naif
   {
     id: 'song_mobil_balap',
     uri: 'http://indoviral.org/music#song_mobil_balap',
@@ -730,25 +305,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Naif'),
     spotifyUrl: 'https://open.spotify.com/search/Mobil%20Balap%20Naif'
   },
-  {
-    id: 'song_karena_kamu_cuma_satu',
-    uri: 'http://indoviral.org/music#song_karena_kamu_cuma_satu',
-    title: 'Karena Kamu Cuma Satu',
-    artist: 'Naif',
-    composer: 'David Bayu & Emil',
-    singer: 'David Bayu',
-    band: 'Naif',
-    album: 'Planet Cinta',
-    year: 2010,
-    genre: 'Romantis',
-    origin: 'Jakarta',
-    whyViralNow: 'Lagu gombalan tulus yang sangat sering dipakai untuk backsound video pasangan kekasih di TikTok.',
-    description: 'Sentuhan retro romantis yang sangat khas dari grup musik Naif di album Planet Cinta.',
-    coverUrl: getArtistPhoto('Naif'),
-    spotifyUrl: 'https://open.spotify.com/search/Karena%20Kamu%20Cuma%20Satu%20Naif'
-  },
 
-  // --- TIPE-X ---
+  // 17. Tipe-X
   {
     id: 'song_kamu_ngga_sendirian',
     uri: 'http://indoviral.org/music#song_kamu_ngga_sendirian',
@@ -766,25 +324,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Tipe-X'),
     spotifyUrl: 'https://open.spotify.com/search/Kamu%20Ngga%20Sendirian%20Tipe%20X'
   },
-  {
-    id: 'song_salam_rindu',
-    uri: 'http://indoviral.org/music#song_salam_rindu',
-    title: 'Salam Rindu',
-    artist: 'Tipe-X',
-    composer: 'Tresno Riadi',
-    singer: 'Tresno Riadi',
-    band: 'Tipe-X',
-    album: 'Mereka Tak Pernah Mengerti',
-    year: 2001,
-    genre: 'Pop',
-    origin: 'Jakarta',
-    whyViralNow: 'Lagu rindu dengan irama ceria yang wajib dimainkan di panggung pentas seni (pensi) sekolah hingga sekarang.',
-    description: 'Irama ska manis berpadu tiupan brass section yang membuat pendengar bergoyang riang.',
-    coverUrl: getArtistPhoto('Tipe-X'),
-    spotifyUrl: 'https://open.spotify.com/search/Salam%20Rindu%20Tipe%20X'
-  },
 
-  // --- LETTO ---
+  // 18. Letto
   {
     id: 'song_ruang_rindu',
     uri: 'http://indoviral.org/music#song_ruang_rindu',
@@ -802,25 +343,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Letto'),
     spotifyUrl: 'https://open.spotify.com/search/Ruang%20Rindu%20Letto'
   },
-  {
-    id: 'song_sandaran_hati',
-    uri: 'http://indoviral.org/music#song_sandaran_hati',
-    title: 'Sandaran Hati',
-    artist: 'Letto',
-    composer: 'Noe Letto',
-    singer: 'Noe Letto',
-    band: 'Letto',
-    album: 'Truth, Cry, and Lie',
-    year: 2005,
-    genre: 'Romantis',
-    origin: 'Yogyakarta',
-    whyViralNow: 'Lagu pembuka sinetron religi dan ost yang selalu diputar kembali saat bulan Ramadan dan nostalgia cinta.',
-    description: 'Lagu penuh kepasrahan kepada Sang Pencipta dengan vokal khas Noe anak budayawan Cak Nun.',
-    coverUrl: getArtistPhoto('Letto'),
-    spotifyUrl: 'https://open.spotify.com/search/Sandaran%20Hati%20Letto'
-  },
 
-  // --- ADA BAND ---
+  // 19. Ada Band
   {
     id: 'song_karena_wanita',
     uri: 'http://indoviral.org/music#song_karena_wanita',
@@ -838,25 +362,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Ada Band'),
     spotifyUrl: 'https://open.spotify.com/search/Karena%20Wanita%20Ada%20Band'
   },
-  {
-    id: 'song_manusia_bodoh',
-    uri: 'http://indoviral.org/music#song_manusia_bodoh',
-    title: 'Manusia Bodoh',
-    artist: 'Ada Band',
-    composer: 'Krishna Balagita & Donnie Sibarani',
-    singer: 'Donnie Sibarani',
-    band: 'Ada Band',
-    album: 'Heaven of Love',
-    year: 2004,
-    genre: 'Slow',
-    origin: 'Jakarta',
-    whyViralNow: 'Lagu ratapan korban cinta buta yang masih sering diputar saat sedang merenungi hubungan toxic.',
-    description: 'Single dengan aransemen orkestrasi mewah yang melambungkan popularitas Ada Band.',
-    coverUrl: getArtistPhoto('Ada Band'),
-    spotifyUrl: 'https://open.spotify.com/search/Manusia%20Bodoh%20Ada%20Band'
-  },
 
-  // --- KOTAK ---
+  // 20. Kotak
   {
     id: 'song_beraksi',
     uri: 'http://indoviral.org/music#song_beraksi',
@@ -874,25 +381,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Kotak'),
     spotifyUrl: 'https://open.spotify.com/search/Beraksi%20Kotak'
   },
-  {
-    id: 'song_pelan_pelan_saja',
-    uri: 'http://indoviral.org/music#song_pelan_pelan_saja',
-    title: 'Pelan-Pelan Saja',
-    artist: 'Kotak',
-    composer: 'Dewiq & Pay Burman',
-    singer: 'Tantri Syalindri',
-    band: 'Kotak',
-    album: 'Energi',
-    year: 2010,
-    genre: 'Slow',
-    origin: 'Jakarta',
-    whyViralNow: 'Lagu pelepasan cinta secara terhormat yang sangat sering dipakai untuk konten perpisahan tenang di media sosial.',
-    description: 'Balada rock karya duet pencipta lagu legendaris Dewiq dan Pay yang dibawakan penuh penjiwaan oleh Tantri.',
-    coverUrl: getArtistPhoto('Kotak'),
-    spotifyUrl: 'https://open.spotify.com/search/Pelan%20Pelan%20Saja%20Kotak'
-  },
 
-  // --- VAGETOZ ---
+  // 21. Vagetoz
   {
     id: 'song_saat_kau_pergi',
     uri: 'http://indoviral.org/music#song_saat_kau_pergi',
@@ -911,7 +401,7 @@ export const FALLBACK_SONGS: Song[] = [
     spotifyUrl: 'https://open.spotify.com/search/Saat%20Kau%20Pergi%20Vagetoz'
   },
 
-  // --- KANGEN BAND ---
+  // 22. Kangen Band
   {
     id: 'song_tentang_aku_kau_dan_dia',
     uri: 'http://indoviral.org/music#song_tentang_aku_kau_dan_dia',
@@ -930,7 +420,7 @@ export const FALLBACK_SONGS: Song[] = [
     spotifyUrl: 'https://open.spotify.com/search/Tentang%20Aku%20Kau%20dan%20Dia%20Kangen%20Band'
   },
 
-  // --- WALI ---
+  // 23. Wali
   {
     id: 'song_dik',
     uri: 'http://indoviral.org/music#song_dik',
@@ -949,7 +439,7 @@ export const FALLBACK_SONGS: Song[] = [
     spotifyUrl: 'https://open.spotify.com/search/Dik%20Wali'
   },
 
-  // --- ST12 ---
+  // 24. ST12
   {
     id: 'song_saat_terakhir',
     uri: 'http://indoviral.org/music#song_saat_terakhir',
@@ -968,7 +458,7 @@ export const FALLBACK_SONGS: Song[] = [
     spotifyUrl: 'https://open.spotify.com/search/Saat%20Terakhir%20ST12'
   },
 
-  // --- KERISPATIH ---
+  // 25. Kerispatih
   {
     id: 'song_kejujuran_hati',
     uri: 'http://indoviral.org/music#song_kejujuran_hati',
@@ -986,25 +476,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Kerispatih'),
     spotifyUrl: 'https://open.spotify.com/search/Kejujuran%20Hati%20Kerispatih'
   },
-  {
-    id: 'song_demi_cinta',
-    uri: 'http://indoviral.org/music#song_demi_cinta',
-    title: 'Demi Cinta',
-    artist: 'Kerispatih',
-    composer: 'Badai Kerispatih',
-    singer: 'Sammy Simorangkir',
-    band: 'Kerispatih',
-    album: 'Tak Lekang Oleh Waktu',
-    year: 2008,
-    genre: 'Romantis',
-    origin: 'Jakarta',
-    whyViralNow: 'Lirik pengorbanan cinta tulus yang terus menjadi lagu wajib karaoke di mana-mana.',
-    description: 'Puncak kematangan bermusik Kerispatih dengan balutan string section yang begitu megah.',
-    coverUrl: getArtistPhoto('Kerispatih'),
-    spotifyUrl: 'https://open.spotify.com/search/Demi%20Cinta%20Kerispatih'
-  },
 
-  // --- ROSSA ---
+  // 26. Rossa
   {
     id: 'song_hati_yang_terpilih',
     uri: 'http://indoviral.org/music#song_hati_yang_terpilih',
@@ -1023,7 +496,7 @@ export const FALLBACK_SONGS: Song[] = [
     spotifyUrl: 'https://open.spotify.com/search/Hati%20Yang%20Terpilih%20Rossa'
   },
 
-  // --- GLENN FREDLY ---
+  // 27. Glenn Fredly
   {
     id: 'song_januari',
     uri: 'http://indoviral.org/music#song_januari',
@@ -1041,25 +514,8 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Glenn Fredly'),
     spotifyUrl: 'https://open.spotify.com/search/Januari%20Glenn%20Fredly'
   },
-  {
-    id: 'song_akhir_cerita_cinta',
-    uri: 'http://indoviral.org/music#song_akhir_cerita_cinta',
-    title: 'Akhir Cerita Cinta',
-    artist: 'Glenn Fredly',
-    composer: 'Glenn Fredly',
-    singer: 'Glenn Fredly',
-    band: 'Solo Artist',
-    album: 'Selamat Pagi, Dunia!',
-    year: 2002,
-    genre: 'Romantis',
-    origin: 'Ambon',
-    whyViralNow: 'Salah satu ballad paling menyayat hati yang selalu dinyanyikan dengan penuh penghayatan di konser musik.',
-    description: 'Karya cipta Glenn Fredly yang menunjukkan kejeniusan melodi dan kedalaman rasa vokalnya.',
-    coverUrl: getArtistPhoto('Glenn Fredly'),
-    spotifyUrl: 'https://open.spotify.com/search/Akhir%20Cerita%20Cinta%20Glenn%20Fredly'
-  },
 
-  // --- PROJECT POP ---
+  // 28. Project Pop
   {
     id: 'song_ingat_ingat_lupa',
     uri: 'http://indoviral.org/music#song_ingat_ingat_lupa',
@@ -1078,8 +534,6 @@ export const FALLBACK_SONGS: Song[] = [
     spotifyUrl: 'https://open.spotify.com/search/Ingat%20Ingat%20Lupa%20Project%20Pop'
   },
 
-
-  
   {
     id: 'song_bintang_kehidupan',
     uri: 'http://indoviral.org/music#song_bintang_kehidupan',
@@ -3462,8 +2916,41 @@ export const FALLBACK_SONGS: Song[] = [
     coverUrl: getArtistPhoto('Bondan Prakoso & Fade2Black'),
     spotifyUrl: 'https://open.spotify.com/search/Ya%20Sudahlah%20Bondan%20Prakoso%20%26%20Fade2Black'
   },
+  // 29. Nidji
+  {
+    id: 'song_hapus_aku',
+    uri: 'http://indoviral.org/music#song_hapus_aku',
+    title: 'Hapus Aku',
+    artist: 'Nidji',
+    composer: 'Giring Ganesha',
+    singer: 'Giring Ganesha',
+    band: 'Nidji',
+    album: "Breakthru'",
+    year: 2006,
+    genre: 'Pop',
+    origin: 'Jakarta',
+    whyViralNow: 'Lagu debut modern rock pop yang menggebrak belantika musik Indonesia dengan vokal energik Giring.',
+    description: "Trek legendaris dari album Breakthru' yang melambungkan nama band Nidji ke puncak popularitas.",
+    coverUrl: getArtistPhoto('Nidji'),
+    spotifyUrl: 'https://open.spotify.com/search/Hapus%20Aku%20Nidji'
+  },
 
-  
-
-  
+  // 30. J-Rocks
+  {
+    id: 'song_kau_curi_lagi',
+    uri: 'http://indoviral.org/music#song_kau_curi_lagi',
+    title: 'Kau Curi Lagi',
+    artist: 'J-Rocks',
+    composer: 'Iman Taufik',
+    singer: 'Iman J-Rocks',
+    band: 'J-Rocks',
+    album: 'Spirit',
+    year: 2007,
+    genre: 'Rock',
+    origin: 'Jakarta',
+    whyViralNow: 'Sentuhan Japanese rock berpadu rap Prisa Adinda yang sangat unik dan tak tertandingi di masanya.',
+    description: 'Kolaborasi rock fenomenal J-Rocks dan gitaris wanita Prisa yang merevolusi musik rock Indonesia.',
+    coverUrl: getArtistPhoto('J-Rocks'),
+    spotifyUrl: 'https://open.spotify.com/search/Kau%20Curi%20Lagi%20J%20Rocks'
+  }
 ];

@@ -31,14 +31,15 @@ export const ARTIST_PHOTOS: Record<string, string> = {
   'Rossa': 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=600&auto=format&fit=crop',
   'Glenn Fredly': 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=600&auto=format&fit=crop',
   'Project Pop': 'https://images.unsplash.com/photo-1487180144351-b8472da7d491?q=80&w=600&auto=format&fit=crop',
-  'Nike Ardilla': "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop"
+  'Nike Ardilla': "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop",
+  'Nidji': 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop',
+  'J-Rocks': 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=600&auto=format&fit=crop',
 };
 
 export function getArtistPhoto(artist: string): string {
   if (ARTIST_PHOTOS[artist]) {
     return ARTIST_PHOTOS[artist];
   }
-  // Cek pencocokan sebagian nama jika ada perbedaan penulisan
   for (const [key, url] of Object.entries(ARTIST_PHOTOS)) {
     if (artist.toLowerCase().includes(key.toLowerCase()) || key.toLowerCase().includes(artist.toLowerCase())) {
       return url;
