@@ -3232,9 +3232,3 @@ ex:song_ya_sudahlah a ex:Song, schema:MusicRecording ;
     schema:description "Karya Bondan Prakoso & Fade2Black dari periode 2010, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
     ex:coverUrl "https://cdn-images.dzcdn.net/images/cover/d996a8472adcab4c7ac19d777be07ae3/500x500-000000-80-0-0.jpg" ;
     ex:spotifyUrl "https://open.spotify.com/search/Ya%20Sudahlah%20Bondan%20Prakoso%20%26%20Fade2Black" .
-<<<<<<< HEAD
-=======
-
-  
-
->>>>>>> origin/ui/ux
