@@ -2,9 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Indo Viral Old (1990–2010) — Semantic Music Archive',
-  description:
-    'Arsip dan mesin pencari musik legendaris Indonesia era 1990–2010 berbasis Web Semantik (RDF, SPARQL 1.1, & Apache Jena Fuseki).',
+  title: 'Indo Viral Old (1990–2010)',
+  description: 'Katalog pencarian lagu legendaris Indonesia era 1990 sampai 2010.',
 };
 
 export default function RootLayout({
@@ -13,8 +12,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" className="h-full antialiased dark">
-      <body className="min-h-full flex flex-col bg-zinc-950 text-zinc-100 font-sans selection:bg-amber-400/30 selection:text-amber-100">
+    <html lang="id" className="h-full antialiased">
+      <body className="min-h-full flex flex-col bg-[#faf7f2] text-[#1c1917] font-sans selection:bg-[#a63c1a]/15 selection:text-[#1c1917]">
         {children}
       </body>
     </html>

@@ -2867,7 +2867,7 @@ ex:song_denting a ex:Song, schema:MusicRecording ;
     schema:inAlbum "Ada Apa Dengan Cinta?" ;
     schema:datePublished 2002 ;
     schema:genre "Pop" ;
-    ex:origin "Jakarta" ;1
+    ex:origin "Jakarta" ;
     ex:whyViralNow "Lagu hit Indonesia era 2002 yang masih sering dikenang melalui playlist nostalgia, karaoke, cover, dan penampilan musik lintas generasi." ;
     schema:description "Karya Melly Goeslaw dari periode 2002, dipilih sebagai bagian dari koleksi lagu populer Indonesia tahun 1990–2010." ;
     ex:coverUrl "https://cdn-images.dzcdn.net/images/cover/2d668adb1ec211cdabcc67435f002490/500x500-000000-80-0-0.jpg" ;
