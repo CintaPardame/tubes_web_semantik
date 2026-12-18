@@ -7,7 +7,7 @@ import { calculateFuzzyScore } from '@/lib/fuzzy';
 import { getArtistPhoto } from '@/lib/artist-photos';
 
 const GENRES = [
-  { id: 'all', label: 'Semua Genre' },
+  { id: 'all', label: 'Semua' },
   { id: 'Pop', label: 'Pop' },
   { id: 'Romantis', label: 'Romantis' },
   { id: 'Rock', label: 'Rock' },
@@ -15,7 +15,16 @@ const GENRES = [
   { id: 'Melayu', label: 'Melayu' },
 ];
 
-const QUICK_SEARCHES = ['Dewa 19', 'Sheila on 7', 'Peterpan', 'Padi', 'shela'];
+const ERAS = [
+  { id: 'all', label: 'Semua Era' },
+  { id: '90s', label: '1990–1999' },
+  { id: '2000s', label: '2000–2010' },
+] as const;
+
+type EraId = (typeof ERAS)[number]['id'];
+type SortOption = 'default' | 'year_asc' | 'year_desc' | 'title_asc';
+type ViewMode = 'grid' | 'list';
+
 const ITEMS_PER_PAGE = 12;
 
 function getPageNumbers(current: number, total: number): (number | 'ellipsis')[] {
@@ -36,9 +45,25 @@ function getPageNumbers(current: number, total: number): (number | 'ellipsis')[]
   return pages;
 }
 
+/** Custom IndoViral Logo Image */
+function IndoViralLogo() {
+  return (
+    <div className="w-10 h-10 rounded-xl bg-white p-1 flex items-center justify-center shrink-0 shadow-xs border border-[#d6ccc0]/40 overflow-hidden">
+      <img
+        src="/logo-indoviral.jpg"
+        alt="Logo IndoViral"
+        className="w-full h-full object-contain"
+      />
+    </div>
+  );
+}
+
 export default function HomePage() {
   const [query, setQuery] = useState('');
   const [selectedGenre, setSelectedGenre] = useState('all');
+  const [selectedEra, setSelectedEra] = useState<EraId>('all');
+  const [sortBy, setSortBy] = useState<SortOption>('default');
+  const [viewMode, setViewMode] = useState<ViewMode>('grid');
   const [songs, setSongs] = useState<Song[]>(FALLBACK_SONGS);
   const [currentPage, setCurrentPage] = useState(1);
   const [activeSongDetail, setActiveSongDetail] = useState<Song | null>(null);
@@ -46,19 +71,48 @@ export default function HomePage() {
   const [loading, setLoading] = useState(false);
   const catalogRef = useRef<HTMLDivElement | null>(null);
 
-  // Semantic Web metadata from /api/sparql
-  const [dataSource, setDataSource] = useState<'fuseki' | 'local_rdf'>('local_rdf');
-  const [endpoint, setEndpoint] = useState('http://localhost:3030/nostalgia_music/sparql');
-  const [sparqlQuery, setSparqlQuery] = useState('');
-  const [showSparqlModal, setShowSparqlModal] = useState(false);
-  const [copiedSparql, setCopiedSparql] = useState(false);
+  // Featured tracks for Hero right showcase
+  const featuredTracks = useMemo(() => {
+    const ids = ['song_kangen', 'song_dan', 'song_terlalu_manis', 'song_mungkin_nanti'];
+    const found = ids
+      .map((id) => FALLBACK_SONGS.find((s) => s.id === id))
+      .filter((s): s is Song => Boolean(s));
+    return found.length >= 4 ? found : FALLBACK_SONGS.slice(0, 4);
+  }, []);
 
-  // Close modals on Escape key
+  // Popular artists rail with real cover thumbnails
+  const popularArtists = useMemo(() => {
+    const names = [
+      'Dewa 19',
+      'Sheila on 7',
+      'Peterpan',
+      'Ungu',
+      'Padi',
+      'Slank',
+      'Rossa',
+      'Kahitna',
+      'Gigi',
+    ];
+    return names
+      .map((name) => {
+        const artistSongs = FALLBACK_SONGS.filter(
+          (s) => s.artist.toLowerCase() === name.toLowerCase()
+        );
+        if (!artistSongs.length) return null;
+        return {
+          name,
+          count: artistSongs.length,
+          cover: artistSongs[0].coverUrl || getArtistPhoto(name),
+        };
+      })
+      .filter((item): item is { name: string; count: number; cover: string } => Boolean(item));
+  }, []);
+
+  // Close modal on Escape key
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setActiveSongDetail(null);
-        setShowSparqlModal(false);
       }
     };
     window.addEventListener('keydown', handleKeyDown);
@@ -84,13 +138,9 @@ export default function HomePage() {
           const json = await res.json();
           setSongs(json.data || []);
           setCurrentPage(1);
-          if (json.source) setDataSource(json.source);
-          if (json.endpoint) setEndpoint(json.endpoint);
-          if (json.sparqlQuery) setSparqlQuery(json.sparqlQuery);
         }
       } catch {
         // Fallback lokal
-        setDataSource('local_rdf');
         let filtered = FALLBACK_SONGS.filter((s) => {
           if (selectedGenre !== 'all' && s.genre.toLowerCase() !== selectedGenre.toLowerCase()) {
             return false;
@@ -128,13 +178,35 @@ export default function HomePage() {
     return () => clearTimeout(timer);
   }, [query, selectedGenre]);
 
-  const totalPages = Math.max(1, Math.ceil(songs.length / ITEMS_PER_PAGE));
+  // Apply Era filter + Sorting
+  const visibleSongs = useMemo(() => {
+    let list =
+      selectedEra === 'all'
+        ? [...songs]
+        : songs.filter((s) =>
+            selectedEra === '90s'
+              ? s.year >= 1990 && s.year <= 1999
+              : s.year >= 2000 && s.year <= 2010
+          );
+
+    if (sortBy === 'year_asc') {
+      list = list.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
+    } else if (sortBy === 'year_desc') {
+      list = list.sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
+    } else if (sortBy === 'title_asc') {
+      list = list.sort((a, b) => a.title.localeCompare(b.title));
+    }
+
+    return list;
+  }, [songs, selectedEra, sortBy]);
+
+  const totalPages = Math.max(1, Math.ceil(visibleSongs.length / ITEMS_PER_PAGE));
   const safePage = Math.min(currentPage, totalPages);
 
   const paginatedSongs = useMemo(() => {
     const start = (safePage - 1) * ITEMS_PER_PAGE;
-    return songs.slice(start, start + ITEMS_PER_PAGE);
-  }, [songs, safePage]);
+    return visibleSongs.slice(start, start + ITEMS_PER_PAGE);
+  }, [visibleSongs, safePage]);
 
   const pageNumbers = useMemo(
     () => getPageNumbers(safePage, totalPages),
@@ -144,6 +216,20 @@ export default function HomePage() {
   const handlePageChange = (page: number) => {
     const next = Math.max(1, Math.min(page, totalPages));
     setCurrentPage(next);
+    catalogRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  const resetAllFilters = () => {
+    setQuery('');
+    setSelectedGenre('all');
+    setSelectedEra('all');
+    setSortBy('default');
+    setCurrentPage(1);
+  };
+
+  const handleArtistQuickPick = (artistName: string) => {
+    setQuery((prev) => (prev.toLowerCase() === artistName.toLowerCase() ? '' : artistName));
+    setCurrentPage(1);
     catalogRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
@@ -190,346 +276,517 @@ export default function HomePage() {
     ];
   }, [activeSongDetail]);
 
-  const handleCopySparql = async () => {
-    if (!sparqlQuery) return;
-    try {
-      await navigator.clipboard.writeText(sparqlQuery);
-      setCopiedSparql(true);
-      setTimeout(() => setCopiedSparql(false), 2000);
-    } catch {
-      // ignore clipboard errors
-    }
-  };
+  const primaryFeatured = featuredTracks[0];
+  const secondaryFeatured = featuredTracks.slice(1, 4);
 
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col justify-between font-sans relative overflow-x-hidden">
-      {/* Subtle Ambient Background Spotlight */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 top-0 h-[480px] bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(245,158,11,0.12),transparent_70%)]"
-      />
-
-      {/* 1. STICKY GLASSMORPHIC HEADER */}
-      <header className="sticky top-0 z-30 border-b border-white/[0.08] bg-zinc-950/80 backdrop-blur-md">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-          {/* Brand */}
-          <div className="flex items-center gap-3 min-w-0">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center shadow-lg shadow-amber-500/20 shrink-0">
-              <svg
-                className="w-5 h-5 text-zinc-950"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.2"
-              >
-                <circle cx="12" cy="12" r="9" />
-                <circle cx="12" cy="12" r="2.5" fill="currentColor" />
-                <path d="M12 6a6 6 0 0 1 6 6" strokeLinecap="round" />
-              </svg>
-            </div>
-            <div className="truncate">
+    <div className="min-h-screen bg-[#faf7f2] text-[#1c1917] flex flex-col justify-between">
+      {/* 1. EDITORIAL HEADER WITH NEW INDOVIRAL LOGO */}
+      <header className="sticky top-0 z-30 bg-[#1c1917] text-[#faf7f2] border-b border-[#2e2925]">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+          <button
+            onClick={() => {
+              resetAllFilters();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            className="flex items-center gap-3 text-left cursor-pointer group"
+          >
+            <IndoViralLogo />
+            <div>
               <div className="flex items-center gap-2">
-                <span className="text-sm sm:text-base font-bold text-white tracking-tight truncate">
-                  Indo Viral Old
+                <span className="font-serif text-lg font-bold tracking-tight text-white">
+                  IndoViral
                 </span>
-                <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-amber-400/10 text-amber-300 border border-amber-400/20">
+                <span className="px-2 py-0.5 rounded bg-[#2d2723] border border-[#443b34] text-[10px] font-semibold tracking-wider text-[#d99b38]">
                   1990–2010
                 </span>
               </div>
-              <p className="text-[11px] text-zinc-400 hidden sm:block truncate">
-                Semantic Web Music Archive
+              <p className="text-[11px] text-[#a8a29e] hidden sm:block">
+                Arsip Musik Nostalgia Indonesia
               </p>
             </div>
-          </div>
+          </button>
 
-          {/* Right Controls: Live Status + SPARQL Inspector */}
-          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-            <div
-              title={
-                dataSource === 'fuseki'
-                  ? `Terhubung ke ${endpoint}`
-                  : 'Server Fuseki offline — menggunakan Local RDF Fallback'
-              }
-              className={`hidden md:inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium border ${
-                dataSource === 'fuseki'
-                  ? 'bg-emerald-500/10 text-emerald-300 border-emerald-500/25'
-                  : 'bg-zinc-900 text-zinc-300 border-white/10'
-              }`}
-            >
-              <span
-                className={`w-2 h-2 rounded-full ${
-                  dataSource === 'fuseki' ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'
-                }`}
-              />
-              <span>{dataSource === 'fuseki' ? 'Fuseki Live' : 'Local RDF'}</span>
-            </div>
-
+          <nav className="flex items-center gap-4 text-xs font-medium">
             <button
-              onClick={() => setShowSparqlModal(true)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-white/10 hover:border-white/20 transition cursor-pointer"
+              onClick={() => {
+                setSelectedEra('90s');
+                setCurrentPage(1);
+                catalogRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }}
+              className="hidden sm:inline text-[#d6cec2] hover:text-white transition-colors cursor-pointer"
             >
-              <svg className="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2"
-                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
-                />
-              </svg>
-              <span>SPARQL</span>
+              Era 90-an
             </button>
-
-            <span className="inline-flex items-center px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-white/[0.04] text-zinc-300 border border-white/[0.08] tabular-nums">
-              {songs.length} <span className="hidden sm:inline ml-1 font-normal text-zinc-400">Lagu</span>
-            </span>
-          </div>
+            <button
+              onClick={() => {
+                setSelectedEra('2000s');
+                setCurrentPage(1);
+                catalogRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              }}
+              className="hidden sm:inline text-[#d6cec2] hover:text-white transition-colors cursor-pointer"
+            >
+              Era 2000-an
+            </button>
+            <button
+              onClick={() =>
+                catalogRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+              }
+              className="px-3.5 py-1.5 rounded-lg bg-[#a63c1a] hover:bg-[#8e3315] text-white font-semibold transition-colors cursor-pointer"
+            >
+              Jelajahi Katalog
+            </button>
+          </nav>
         </div>
       </header>
 
-      {/* 2. MAIN CONTENT */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 w-full flex-1 relative z-10">
-        {/* HERO SECTION */}
-        <section className="max-w-3xl mx-auto text-center mb-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/[0.08] text-[11px] font-medium text-zinc-300 mb-4">
-            <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
-            <span>RDF / Turtle • SPARQL 1.1 • Fuzzy Levenshtein Search</span>
-          </div>
+      {/* 2. BALANCED SPLIT EDITORIAL HERO */}
+      <section className="bg-[#f2ece2] border-b border-[#e4ddd1]">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-11">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            {/* LEFT: HEADLINE + SEARCH + FILTERS */}
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#a63c1a] mb-2.5">
+                <span className="w-6 h-[2px] bg-[#a63c1a]" />
+                <span>Koleksi Musik Tanah Air</span>
+              </div>
 
-          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.15]">
-            Indo Viral Old{' '}
-            <span className="bg-gradient-to-r from-amber-300 via-amber-400 to-orange-400 bg-clip-text text-transparent">
-              (1990–2010)
-            </span>
-          </h1>
-          <p className="mt-3 text-sm sm:text-base text-zinc-400 max-w-xl mx-auto leading-relaxed">
-            Eksplorasi katalog lagu legendaris Indonesia yang tak lekang oleh waktu dengan pencarian semantik toleran typo.
-          </p>
-        </section>
+              <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#1c1917] tracking-tight leading-[1.12]">
+                Lagu Legendaris Era 1990–2010
+              </h1>
+              <p className="mt-3 text-sm sm:text-base text-[#5c554e] max-w-xl leading-relaxed">
+                Temukan kembali karya terbaik band dan penyanyi Indonesia — lengkap dengan informasi pencipta, album, tahun rilis, dan rekomendasi lagu serupa.
+              </p>
 
-        {/* COMMAND-STYLE SEARCH BAR */}
-        <section className="max-w-2xl mx-auto mb-6">
-          <div className="relative group">
-            <div className="absolute left-4 top-1/2 -translate-y-1/2 text-zinc-400 group-focus-within:text-amber-400 transition-colors">
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2"
-                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                />
-              </svg>
+              {/* Search Input + Era Toggle */}
+              <div className="mt-6 flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center">
+                <div className="relative flex-1">
+                  <svg
+                    className="w-4 h-4 text-[#7a7168] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth="2"
+                      d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                    />
+                  </svg>
+                  <input
+                    type="text"
+                    value={query}
+                    onChange={(e) => setQuery(e.target.value)}
+                    placeholder="Cari lagu, artis, pencipta, atau album..."
+                    className="w-full pl-10 pr-10 py-3 bg-white border border-[#d6ccc0] rounded-xl text-sm text-[#1c1917] placeholder-[#8c8277] shadow-xs focus:outline-none focus:border-[#a63c1a] focus:ring-2 focus:ring-[#a63c1a]/15 transition"
+                  />
+                  {query && (
+                    <button
+                      onClick={() => setQuery('')}
+                      aria-label="Hapus pencarian"
+                      className="absolute right-2.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-lg text-[#7a7168] hover:text-[#1c1917] hover:bg-[#f2ece2] flex items-center justify-center text-xs transition cursor-pointer"
+                    >
+                      ✕
+                    </button>
+                  )}
+                </div>
+
+                {/* Era Toggle */}
+                <div className="inline-flex p-1 rounded-xl bg-[#e6ddd0] border border-[#d8cec0] self-start shrink-0">
+                  {ERAS.map((era) => {
+                    const active = selectedEra === era.id;
+                    return (
+                      <button
+                        key={era.id}
+                        onClick={() => {
+                          setSelectedEra(era.id);
+                          setCurrentPage(1);
+                        }}
+                        className={`px-3 py-2 rounded-lg text-xs font-semibold transition cursor-pointer ${
+                          active
+                            ? 'bg-[#1c1917] text-white shadow-xs'
+                            : 'text-[#5c554e] hover:text-[#1c1917]'
+                        }`}
+                      >
+                        {era.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Genre Filter Pills */}
+              <div className="mt-4 flex items-center flex-wrap gap-2">
+                {GENRES.map((g) => {
+                  const active = selectedGenre === g.id;
+                  return (
+                    <button
+                      key={g.id}
+                      onClick={() => setSelectedGenre(g.id)}
+                      className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition cursor-pointer border ${
+                        active
+                          ? 'bg-[#a63c1a] text-white border-[#a63c1a] shadow-xs'
+                          : 'bg-white text-[#443e38] border-[#dcd3c6] hover:border-[#b9ae9e] hover:bg-[#faf7f2]'
+                      }`}
+                    >
+                      {g.label}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Cari judul lagu, penyanyi, band, pencipta, atau album..."
-              className="w-full pl-12 pr-12 py-3.5 bg-zinc-900/90 border border-white/10 rounded-2xl text-white placeholder-zinc-500 text-sm sm:text-base shadow-2xl shadow-black/40 focus:outline-none focus:border-amber-400/50 focus:ring-4 focus:ring-amber-400/10 transition-all"
-            />
+
+            {/* RIGHT: FEATURED EDITORIAL SHOWCASE */}
+            {primaryFeatured && (
+              <div className="lg:col-span-5">
+                <div className="bg-white border border-[#e2d9cb] rounded-2xl p-4 shadow-sm">
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#a63c1a]">
+                      Pilihan Redaksi
+                    </span>
+                    <span className="text-[11px] text-[#7a7168] tabular-nums">
+                      {primaryFeatured.year} · {primaryFeatured.genre}
+                    </span>
+                  </div>
+
+                  {/* Primary Featured Track */}
+                  <div
+                    onClick={() => openSongDetail(primaryFeatured)}
+                    className="group flex gap-4 items-center p-2.5 rounded-xl bg-[#faf7f2] hover:bg-[#f2ece2] border border-[#ece5d9] transition cursor-pointer"
+                  >
+                    <div className="w-20 h-20 rounded-lg overflow-hidden bg-[#e8dfd2] shrink-0 shadow-xs">
+                      <img
+                        src={primaryFeatured.coverUrl || getArtistPhoto(primaryFeatured.artist)}
+                        alt={primaryFeatured.title}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
+                    <div className="min-w-0 flex-1">
+                      <h2 className="font-serif text-lg font-bold text-[#1c1917] group-hover:text-[#a63c1a] truncate transition-colors">
+                        {primaryFeatured.title}
+                      </h2>
+                      <p className="text-xs font-semibold text-[#5c554e] truncate">
+                        {primaryFeatured.artist} — {primaryFeatured.album}
+                      </p>
+                      <p className="text-[11px] text-[#7a7168] line-clamp-2 mt-1 leading-relaxed">
+                        {primaryFeatured.whyViralNow}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* 3 Mini Featured Tiles */}
+                  <div className="mt-3 grid grid-cols-3 gap-2.5">
+                    {secondaryFeatured.map((item) => (
+                      <button
+                        key={item.id}
+                        onClick={() => openSongDetail(item)}
+                        className="group text-left p-2 rounded-xl bg-[#faf7f2] hover:bg-[#f2ece2] border border-[#ece5d9] transition cursor-pointer"
+                      >
+                        <div className="w-full aspect-square rounded-lg overflow-hidden bg-[#e8dfd2] mb-2">
+                          <img
+                            src={item.coverUrl || getArtistPhoto(item.artist)}
+                            alt={item.title}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
+                        </div>
+                        <p className="text-xs font-bold text-[#1c1917] group-hover:text-[#a63c1a] truncate transition-colors">
+                          {item.title}
+                        </p>
+                        <p className="text-[10px] text-[#6b6258] truncate">{item.artist}</p>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* 3. POPULAR ARTISTS QUICK-FILTER RAIL */}
+      <section className="border-b border-[#e8e1d5] bg-[#faf7f2]">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-5">
+          <div className="flex items-center justify-between mb-3">
+            <h2 className="text-xs font-bold uppercase tracking-wider text-[#6b6258]">
+              Artis &amp; Band Populer
+            </h2>
             {query && (
               <button
                 onClick={() => setQuery('')}
-                aria-label="Hapus pencarian"
-                className="absolute right-3.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-400 hover:text-white flex items-center justify-center text-xs transition cursor-pointer"
+                className="text-xs font-semibold text-[#a63c1a] hover:underline cursor-pointer"
               >
-                ✕
+                Semua Artis
               </button>
             )}
           </div>
 
-          {/* Quick Search Chips */}
-          <div className="mt-3 flex items-center justify-center flex-wrap gap-1.5 text-xs">
-            <span className="text-zinc-500 mr-1">Coba cari:</span>
-            {QUICK_SEARCHES.map((term) => (
-              <button
-                key={term}
-                onClick={() => setQuery(term)}
-                className="px-2.5 py-1 rounded-full bg-white/[0.03] hover:bg-white/[0.08] text-zinc-400 hover:text-zinc-200 border border-white/[0.06] transition cursor-pointer"
-              >
-                {term}
-              </button>
-            ))}
+          <div className="flex items-center gap-3 overflow-x-auto pb-1">
+            {popularArtists.map((artist) => {
+              const isSelected = query.toLowerCase() === artist.name.toLowerCase();
+              return (
+                <button
+                  key={artist.name}
+                  onClick={() => handleArtistQuickPick(artist.name)}
+                  className={`flex items-center gap-2.5 pl-1.5 pr-3.5 py-1.5 rounded-full border transition shrink-0 cursor-pointer ${
+                    isSelected
+                      ? 'bg-[#1c1917] text-white border-[#1c1917]'
+                      : 'bg-white text-[#2e2925] border-[#e2d9cb] hover:border-[#b9ae9e] hover:bg-[#f6f1e9]'
+                  }`}
+                >
+                  <img
+                    src={artist.cover}
+                    alt={artist.name}
+                    className="w-7 h-7 rounded-full object-cover shrink-0"
+                  />
+                  <div className="text-left">
+                    <p className="text-xs font-semibold leading-tight">{artist.name}</p>
+                    <p
+                      className={`text-[10px] leading-tight ${
+                        isSelected ? 'text-[#d99b38]' : 'text-[#857b70]'
+                      }`}
+                    >
+                      {artist.count} lagu
+                    </p>
+                  </div>
+                </button>
+              );
+            })}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* GENRE FILTER PILLS */}
-        <section className="max-w-3xl mx-auto mb-10 flex items-center justify-center flex-wrap gap-2">
-          {GENRES.map((g) => {
-            const active = selectedGenre === g.id;
-            return (
-              <button
-                key={g.id}
-                onClick={() => setSelectedGenre(g.id)}
-                className={`px-4 py-2 rounded-full text-xs font-medium transition-all cursor-pointer border ${
-                  active
-                    ? 'bg-amber-400 text-zinc-950 font-semibold border-amber-300 shadow-lg shadow-amber-500/20'
-                    : 'bg-zinc-900/80 text-zinc-300 border-white/[0.08] hover:bg-zinc-800 hover:text-white hover:border-white/15'
-                }`}
-              >
-                {g.label}
-              </button>
-            );
-          })}
-        </section>
-
-        {/* RESULTS TOOLBAR */}
+      {/* 4. CATALOG MAIN */}
+      <main className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10 w-full flex-1">
+        {/* Results Toolbar: Count + Sort + View Switcher */}
         <div
           ref={catalogRef}
-          className="scroll-mt-20 flex items-center justify-between mb-5 pb-3 border-b border-white/[0.06]"
+          className="scroll-mt-20 flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-6 border-b border-[#e4ddd1]"
         >
-          <div className="flex items-center gap-1.5 text-xs sm:text-sm text-zinc-400">
-            <span>Menampilkan</span>
-            <span className="font-semibold text-white tabular-nums">
-              {songs.length === 0
+          <div className="text-xs text-[#5c554e]">
+            Menampilkan{' '}
+            <span className="font-bold text-[#1c1917] tabular-nums">
+              {visibleSongs.length === 0
                 ? '0'
                 : `${(safePage - 1) * ITEMS_PER_PAGE + 1}–${Math.min(
                     safePage * ITEMS_PER_PAGE,
-                    songs.length
+                    visibleSongs.length
                   )}`}
-            </span>
-            <span>dari</span>
-            <span className="font-semibold text-white tabular-nums">{songs.length}</span>
-            <span>
-              lagu
-              {selectedGenre !== 'all' ? ` dalam genre ${selectedGenre}` : ''}
-              {query.trim() ? ` untuk "${query.trim()}"` : ''}
-            </span>
+            </span>{' '}
+            dari{' '}
+            <span className="font-bold text-[#1c1917] tabular-nums">{visibleSongs.length}</span>{' '}
+            lagu
+            {selectedGenre !== 'all' ? ` · ${selectedGenre}` : ''}
+            {selectedEra !== 'all'
+              ? ` · ${selectedEra === '90s' ? '1990–1999' : '2000–2010'}`
+              : ''}
+            {query.trim() ? ` · "${query.trim()}"` : ''}
           </div>
-          {(query || selectedGenre !== 'all') && (
-            <button
-              onClick={() => {
-                setQuery('');
-                setSelectedGenre('all');
+
+          <div className="flex items-center gap-2.5">
+            {(query || selectedGenre !== 'all' || selectedEra !== 'all' || sortBy !== 'default') && (
+              <button
+                onClick={resetAllFilters}
+                className="text-xs font-semibold text-[#a63c1a] hover:underline underline-offset-4 cursor-pointer mr-1"
+              >
+                Reset
+              </button>
+            )}
+
+            {/* Sort Dropdown */}
+            <select
+              aria-label="Urutkan lagu"
+              value={sortBy}
+              onChange={(e) => {
+                setSortBy(e.target.value as SortOption);
+                setCurrentPage(1);
               }}
-              className="text-xs font-medium text-amber-400 hover:text-amber-300 transition cursor-pointer"
+              className="px-3 py-1.5 rounded-lg bg-white border border-[#dcd3c6] text-xs font-medium text-[#3f3a34] focus:outline-none focus:border-[#a63c1a] cursor-pointer"
             >
-              Reset filter
-            </button>
-          )}
+              <option value="default">Urutan: Default</option>
+              <option value="year_asc">Tahun: Terlama (1990)</option>
+              <option value="year_desc">Tahun: Terbaru (2010)</option>
+              <option value="title_asc">Judul: A – Z</option>
+            </select>
+
+            {/* Grid / List Toggle */}
+            <div className="inline-flex p-0.5 rounded-lg bg-[#ece5d9] border border-[#dcd3c6]">
+              <button
+                onClick={() => setViewMode('grid')}
+                aria-label="Tampilan Grid"
+                title="Tampilan Grid"
+                className={`p-1.5 rounded-md transition cursor-pointer ${
+                  viewMode === 'grid'
+                    ? 'bg-white text-[#1c1917] shadow-xs'
+                    : 'text-[#6b6258] hover:text-[#1c1917]'
+                }`}
+              >
+                <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zm8 0A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5v-3zm-8 8A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm8 0A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3z" />
+                </svg>
+              </button>
+              <button
+                onClick={() => setViewMode('list')}
+                aria-label="Tampilan Daftar"
+                title="Tampilan Daftar"
+                className={`p-1.5 rounded-md transition cursor-pointer ${
+                  viewMode === 'list'
+                    ? 'bg-white text-[#1c1917] shadow-xs'
+                    : 'text-[#6b6258] hover:text-[#1c1917]'
+                }`}
+              >
+                <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 16 16">
+                  <path
+                    fillRule="evenodd"
+                    d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
         </div>
 
-        {/* 3. SONG CATALOG GRID */}
+        {/* Catalog Body */}
         {loading ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
             {Array.from({ length: 8 }).map((_, idx) => (
               <div
                 key={idx}
-                className="bg-zinc-900/60 border border-white/[0.06] rounded-2xl p-3.5 animate-pulse"
+                className="bg-white border border-[#e6dfd3] rounded-xl p-3 animate-pulse"
               >
-                <div className="w-full aspect-[4/3] rounded-xl bg-zinc-800/80 mb-3.5" />
-                <div className="h-4 bg-zinc-800 rounded w-3/4 mb-2" />
-                <div className="h-3 bg-zinc-800/70 rounded w-1/2 mb-4" />
-                <div className="h-3 bg-zinc-800/50 rounded w-full" />
+                <div className="w-full aspect-square rounded-lg bg-[#ede6db] mb-3" />
+                <div className="h-4 bg-[#ede6db] rounded w-3/4 mb-2" />
+                <div className="h-3 bg-[#f2ece2] rounded w-1/2" />
               </div>
             ))}
           </div>
-        ) : songs.length === 0 ? (
-          <div className="border border-white/[0.08] rounded-2xl p-10 text-center bg-zinc-900/50 max-w-md mx-auto my-8">
-            <div className="w-12 h-12 rounded-2xl bg-zinc-800/80 border border-white/10 flex items-center justify-center mx-auto mb-4 text-zinc-400">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="1.8"
-                  d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                />
-              </svg>
-            </div>
-            <p className="text-base font-semibold text-white mb-1">Lagu Tidak Ditemukan</p>
-            <p className="text-xs text-zinc-400 mb-5">
-              Coba gunakan kata kunci lain atau ubah filter genre yang dipilih.
+        ) : visibleSongs.length === 0 ? (
+          <div className="py-14 px-6 text-center bg-white border border-[#e4ddd1] rounded-2xl max-w-md mx-auto">
+            <p className="font-serif text-lg font-bold text-[#1c1917]">Lagu tidak ditemukan</p>
+            <p className="text-xs text-[#5c554e] mt-1.5">
+              Coba ubah kata kunci pencarian, genre, atau rentang era.
             </p>
             <button
-              onClick={() => {
-                setQuery('');
-                setSelectedGenre('all');
-              }}
-              className="px-4 py-2 bg-amber-400 hover:bg-amber-300 text-zinc-950 font-semibold text-xs rounded-lg transition cursor-pointer"
+              onClick={resetAllFilters}
+              className="mt-4 px-4 py-2 bg-[#1c1917] hover:bg-[#332e2a] text-white text-xs font-semibold rounded-lg transition cursor-pointer"
             >
-              Tampilkan Semua Lagu
+              Tampilkan semua lagu
             </button>
           </div>
         ) : (
           <>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-              {paginatedSongs.map((song) => {
-              const artistImg = song.coverUrl || getArtistPhoto(song.artist);
+            {viewMode === 'grid' ? (
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
+                {paginatedSongs.map((song) => {
+                  const coverImg = song.coverUrl || getArtistPhoto(song.artist);
 
-              return (
-                <article
-                  key={song.id}
-                  onClick={() => openSongDetail(song)}
-                  className="group bg-zinc-900/70 hover:bg-zinc-900 border border-white/[0.07] hover:border-amber-400/35 rounded-2xl p-3.5 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-amber-500/[0.06] cursor-pointer flex flex-col justify-between"
-                >
-                  <div>
-                    {/* ARTWORK */}
-                    <div className="w-full aspect-[4/3] rounded-xl overflow-hidden bg-zinc-950 mb-3.5 relative">
-                      <img
-                        src={artistImg}
-                        alt={song.artist}
-                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                        loading="lazy"
-                      />
-                      {/* Bottom gradient scrim for readable badges */}
-                      <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/85 via-zinc-950/15 to-transparent" />
+                  return (
+                    <article
+                      key={song.id}
+                      onClick={() => openSongDetail(song)}
+                      className="group bg-white border border-[#e6dfd3] hover:border-[#c6baaa] rounded-xl p-3 shadow-xs hover:shadow-md transition-all duration-200 cursor-pointer flex flex-col justify-between"
+                    >
+                      <div>
+                        <div className="w-full aspect-square rounded-lg overflow-hidden bg-[#ede6db] mb-3 relative">
+                          <img
+                            src={coverImg}
+                            alt={`${song.title} - ${song.artist}`}
+                            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-104"
+                            loading="lazy"
+                          />
+                          <div className="absolute bottom-2.5 right-2.5 w-9 h-9 rounded-full bg-[#a63c1a] text-white flex items-center justify-center shadow-md opacity-0 translate-y-1.5 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200">
+                            <svg className="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                              <path d="M8 5v14l11-7z" />
+                            </svg>
+                          </div>
+                        </div>
 
-                      <div className="absolute top-2.5 right-2.5 bg-zinc-950/75 backdrop-blur-md px-2.5 py-0.5 rounded-full text-[11px] text-zinc-100 font-semibold border border-white/10 tabular-nums">
-                        {song.year}
+                        <h3 className="font-serif font-bold text-[#1c1917] text-sm sm:text-base leading-snug truncate group-hover:text-[#a63c1a] transition-colors">
+                          {song.title}
+                        </h3>
+                        <p className="text-xs font-semibold text-[#5c554e] truncate mt-0.5">
+                          {song.artist}
+                        </p>
+                        <p className="text-[11px] text-[#857b70] truncate mt-1">
+                          {song.album} · {song.composer}
+                        </p>
                       </div>
-                      <div className="absolute bottom-2.5 left-2.5 bg-zinc-950/75 backdrop-blur-md px-2.5 py-0.5 rounded-full text-[11px] text-amber-300 font-medium border border-amber-400/20">
-                        {song.genre}
+
+                      <div className="mt-3 pt-2.5 border-t border-[#f0e9de] flex items-center justify-between gap-2 text-[11px]">
+                        <span className="px-2 py-0.5 rounded-md bg-[#f2ece2] text-[#4d463f] font-medium truncate">
+                          {song.genre}
+                        </span>
+                        <span className="text-[#7a7168] font-semibold tabular-nums shrink-0">
+                          {song.year}
+                        </span>
                       </div>
-                    </div>
+                    </article>
+                  );
+                })}
+              </div>
+            ) : (
+              /* EDITORIAL TRACKLIST VIEW */
+              <div className="bg-white border border-[#e4ddd1] rounded-2xl overflow-hidden shadow-xs">
+                <div className="divide-y divide-[#efe9df]">
+                  {paginatedSongs.map((song, idx) => {
+                    const coverImg = song.coverUrl || getArtistPhoto(song.artist);
+                    const rowNum = (safePage - 1) * ITEMS_PER_PAGE + idx + 1;
 
-                    {/* TITLE & ARTIST */}
-                    <h3 className="font-bold text-white text-base leading-snug truncate group-hover:text-amber-300 transition-colors">
-                      {song.title}
-                    </h3>
-                    <p className="text-xs font-medium text-zinc-400 truncate mt-0.5">
-                      {song.artist}
-                    </p>
-
-                    {/* METADATA */}
-                    <div className="mt-3 pt-2.5 border-t border-white/[0.06] text-[11px] text-zinc-400 space-y-1">
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-zinc-500 shrink-0">Pencipta</span>
-                        <span className="text-zinc-200 font-medium truncate">{song.composer}</span>
+                    return (
+                      <div
+                        key={song.id}
+                        onClick={() => openSongDetail(song)}
+                        className="group px-4 py-3 hover:bg-[#faf7f2] transition-colors cursor-pointer flex items-center gap-3.5"
+                      >
+                        <span className="w-6 text-right text-xs font-mono text-[#9c9286] tabular-nums shrink-0">
+                          {rowNum}
+                        </span>
+                        <img
+                          src={coverImg}
+                          alt={song.title}
+                          className="w-11 h-11 rounded-lg object-cover bg-[#ede6db] shrink-0"
+                          loading="lazy"
+                        />
+                        <div className="min-w-0 flex-1">
+                          <h3 className="font-serif font-bold text-sm text-[#1c1917] group-hover:text-[#a63c1a] truncate transition-colors">
+                            {song.title}
+                          </h3>
+                          <p className="text-xs text-[#6b6258] truncate">
+                            {song.artist} · <span className="text-[#857b70]">{song.album}</span>
+                          </p>
+                        </div>
+                        <div className="hidden md:block text-xs text-[#7a7168] truncate max-w-[180px]">
+                          {song.composer}
+                        </div>
+                        <span className="hidden sm:inline-block px-2.5 py-0.5 rounded-md bg-[#f2ece2] text-[#4d463f] text-[11px] font-medium shrink-0">
+                          {song.genre}
+                        </span>
+                        <span className="text-xs font-semibold text-[#6b6258] tabular-nums w-10 text-right shrink-0">
+                          {song.year}
+                        </span>
                       </div>
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-zinc-500 shrink-0">Album</span>
-                        <span className="text-zinc-300 truncate">{song.album}</span>
-                      </div>
-                    </div>
-                  </div>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
 
-                  {/* CARD FOOTER */}
-                  <div className="mt-3.5 pt-2.5 border-t border-white/[0.05] text-xs font-medium text-zinc-400 group-hover:text-amber-300 flex items-center justify-between transition-colors">
-                    <span>Lihat detail &amp; RDF</span>
-                    <span className="transform transition-transform duration-200 group-hover:translate-x-1">
-                      &rarr;
-                    </span>
-                  </div>
-                  </article>
-                );
-              })}
-            </div>
-
-            {/* PAGINATION CONTROLS */}
+            {/* Pagination */}
             {totalPages > 1 && (
               <nav
-                aria-label="Navigasi halaman katalog lagu"
-                className="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-white/[0.06]"
+                aria-label="Navigasi halaman"
+                className="mt-9 pt-5 border-t border-[#e4ddd1] flex flex-col sm:flex-row items-center justify-between gap-4"
               >
-                <p className="text-xs text-zinc-500 tabular-nums">
-                  Halaman <span className="text-zinc-200 font-semibold">{safePage}</span> dari{' '}
-                  <span className="text-zinc-200 font-semibold">{totalPages}</span>
+                <p className="text-xs text-[#6b6258] tabular-nums">
+                  Halaman <span className="font-semibold text-[#1c1917]">{safePage}</span> dari{' '}
+                  <span className="font-semibold text-[#1c1917]">{totalPages}</span>
                 </p>
 
                 <div className="flex items-center flex-wrap justify-center gap-1.5">
                   <button
                     onClick={() => handlePageChange(safePage - 1)}
                     disabled={safePage === 1}
-                    className="px-3 py-1.5 rounded-lg text-xs font-medium bg-zinc-900 text-zinc-300 border border-white/[0.08] hover:bg-zinc-800 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition cursor-pointer"
+                    className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-[#3f3a34] border border-[#dcd3c6] hover:bg-[#f2ece2] disabled:opacity-40 disabled:pointer-events-none transition cursor-pointer"
                   >
                     &larr; Sebelumnya
                   </button>
@@ -538,9 +795,9 @@ export default function HomePage() {
                     item === 'ellipsis' ? (
                       <span
                         key={`ellipsis-${idx}`}
-                        className="px-2 py-1.5 text-xs text-zinc-500 select-none"
+                        className="px-2 py-1 text-xs text-[#857b70] select-none"
                       >
-                        &hellip;
+                        …
                       </span>
                     ) : (
                       <button
@@ -549,8 +806,8 @@ export default function HomePage() {
                         aria-current={item === safePage ? 'page' : undefined}
                         className={`min-w-[34px] h-[32px] px-2.5 rounded-lg text-xs font-semibold transition cursor-pointer tabular-nums border ${
                           item === safePage
-                            ? 'bg-amber-400 text-zinc-950 border-amber-300 shadow-lg shadow-amber-500/20'
-                            : 'bg-zinc-900/80 text-zinc-300 border-white/[0.08] hover:bg-zinc-800 hover:text-white'
+                            ? 'bg-[#1c1917] text-white border-[#1c1917]'
+                            : 'bg-white text-[#4d463f] border-[#dcd3c6] hover:bg-[#f2ece2]'
                         }`}
                       >
                         {item}
@@ -561,7 +818,7 @@ export default function HomePage() {
                   <button
                     onClick={() => handlePageChange(safePage + 1)}
                     disabled={safePage === totalPages}
-                    className="px-3 py-1.5 rounded-lg text-xs font-medium bg-zinc-900 text-zinc-300 border border-white/[0.08] hover:bg-zinc-800 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition cursor-pointer"
+                    className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-[#3f3a34] border border-[#dcd3c6] hover:bg-[#f2ece2] disabled:opacity-40 disabled:pointer-events-none transition cursor-pointer"
                   >
                     Berikutnya &rarr;
                   </button>
@@ -572,324 +829,246 @@ export default function HomePage() {
         )}
       </main>
 
-      {/* 4. MODAL DETAIL LAGU */}
+      {/* 5. MODAL DETAIL LAGU */}
       {activeSongDetail && (
         <div
           onClick={() => setActiveSongDetail(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1c1917]/65 backdrop-blur-xs"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="bg-zinc-900 border border-white/10 rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col overflow-hidden shadow-2xl shadow-black/70 relative"
+            className="bg-white border border-[#dfd7ca] rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col overflow-hidden shadow-2xl"
           >
-            {/* MODAL HEADER */}
-            <div className="relative p-5 sm:p-6 border-b border-white/[0.08] bg-gradient-to-b from-amber-500/[0.07] to-transparent">
-              <button
-                onClick={() => setActiveSongDetail(null)}
-                aria-label="Tutup modal"
-                className="absolute top-4 right-4 w-8 h-8 rounded-lg bg-zinc-800/90 hover:bg-zinc-700 text-zinc-400 hover:text-white border border-white/10 flex items-center justify-center text-xs transition cursor-pointer"
-              >
-                ✕
-              </button>
-
-              <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 items-start pr-8">
-                <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden bg-zinc-950 shrink-0 border border-white/10 shadow-lg">
-                  <img
-                    src={activeSongDetail.coverUrl || getArtistPhoto(activeSongDetail.artist)}
-                    alt={activeSongDetail.artist}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-
-                <div className="flex-1 min-w-0">
-                  <div className="flex items-center flex-wrap gap-2 mb-1.5 text-xs">
-                    <span className="px-2.5 py-0.5 rounded-full bg-amber-400/15 text-amber-300 font-semibold border border-amber-400/25">
-                      {activeSongDetail.genre}
-                    </span>
-                    <span className="px-2.5 py-0.5 rounded-full bg-white/[0.06] text-zinc-300 font-medium tabular-nums">
-                      {activeSongDetail.year}
-                    </span>
-                    <span className="text-zinc-500">• {activeSongDetail.origin}</span>
+            {/* Modal Header */}
+            <div className="p-5 sm:p-6 bg-[#f6f1e9] border-b border-[#e4ddd1]">
+              <div className="flex items-start justify-between gap-4">
+                <div className="flex flex-col sm:flex-row gap-4 items-start min-w-0">
+                  <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden bg-[#e8dfd2] border border-[#dcd3c6] shrink-0 shadow-xs">
+                    <img
+                      src={activeSongDetail.coverUrl || getArtistPhoto(activeSongDetail.artist)}
+                      alt={activeSongDetail.title}
+                      className="w-full h-full object-cover"
+                    />
                   </div>
-
-                  <h2 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
-                    {activeSongDetail.title}
-                  </h2>
-                  <p className="text-xs sm:text-sm text-zinc-300 mt-0.5">
-                    <span className="font-semibold text-white">{activeSongDetail.artist}</span>
-                    <span className="text-zinc-500 mx-1.5">•</span>
-                    <span className="text-zinc-400">Album &ldquo;{activeSongDetail.album}&rdquo;</span>
-                  </p>
-
-                  <p className="text-xs text-zinc-400 mt-2.5 leading-relaxed">
-                    {activeSongDetail.description}
-                  </p>
+                  <div className="min-w-0">
+                    <div className="flex items-center flex-wrap gap-2 text-xs">
+                      <span className="px-2.5 py-0.5 rounded-full bg-[#a63c1a] text-white font-semibold">
+                        {activeSongDetail.genre}
+                      </span>
+                      <span className="font-semibold text-[#5c554e] tabular-nums">
+                        {activeSongDetail.year}
+                      </span>
+                      <span className="text-[#857b70]">· {activeSongDetail.origin}</span>
+                    </div>
+                    <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#1c1917] mt-1.5 leading-snug">
+                      {activeSongDetail.title}
+                    </h2>
+                    <p className="text-sm text-[#443e38] mt-0.5">
+                      <span className="font-semibold text-[#1c1917]">{activeSongDetail.artist}</span>{' '}
+                      · Album &ldquo;{activeSongDetail.album}&rdquo;
+                    </p>
+                    <p className="text-xs text-[#5c554e] mt-2 leading-relaxed">
+                      {activeSongDetail.description}
+                    </p>
+                  </div>
                 </div>
+
+                <button
+                  onClick={() => setActiveSongDetail(null)}
+                  aria-label="Tutup"
+                  className="w-8 h-8 rounded-lg bg-white border border-[#dcd3c6] text-[#5c554e] hover:text-[#1c1917] hover:bg-[#ede6db] flex items-center justify-center text-xs shrink-0 transition cursor-pointer"
+                >
+                  ✕
+                </button>
               </div>
 
-              {/* MODAL TAB SWITCHER */}
-              <div className="mt-5 flex items-center gap-2">
+              {/* Tabs */}
+              <div className="mt-5 -mb-5 sm:-mb-6 flex items-center gap-6 text-xs font-semibold">
                 <button
                   onClick={() => setDetailTab('overview')}
-                  className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer ${
+                  className={`pb-3 border-b-2 transition cursor-pointer ${
                     detailTab === 'overview'
-                      ? 'bg-white text-zinc-950'
-                      : 'bg-zinc-800/80 text-zinc-300 hover:bg-zinc-800 hover:text-white'
+                      ? 'border-[#a63c1a] text-[#1c1917]'
+                      : 'border-transparent text-[#7a7168] hover:text-[#1c1917]'
                   }`}
                 >
-                  Detail &amp; Rekomendasi
+                  Ringkasan &amp; Rekomendasi
                 </button>
                 <button
                   onClick={() => setDetailTab('rdf')}
-                  className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer inline-flex items-center gap-1.5 ${
+                  className={`pb-3 border-b-2 transition cursor-pointer ${
                     detailTab === 'rdf'
-                      ? 'bg-white text-zinc-950'
-                      : 'bg-zinc-800/80 text-zinc-300 hover:bg-zinc-800 hover:text-white'
+                      ? 'border-[#a63c1a] text-[#1c1917]'
+                      : 'border-transparent text-[#7a7168] hover:text-[#1c1917]'
                   }`}
                 >
-                  <span>RDF Triples</span>
-                  <span className="font-mono text-[10px] opacity-75">({songTriples.length})</span>
+                  Data RDF ({songTriples.length})
                 </button>
               </div>
             </div>
 
-            {/* MODAL BODY (SCROLLABLE) */}
-            <div className="p-5 sm:p-6 overflow-y-auto flex-1 space-y-5">
+            {/* Modal Body */}
+            <div className="p-5 sm:p-6 overflow-y-auto flex-1 space-y-5 bg-white">
               {detailTab === 'overview' ? (
                 <>
-                  {/* METADATA GRID */}
-                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                  {/* Metadata Grid */}
+                  <dl className="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs">
                     {[
                       { label: 'Pencipta Lagu', value: activeSongDetail.composer },
                       { label: 'Penyanyi / Vokalis', value: activeSongDetail.singer },
                       { label: 'Band / Grup Musik', value: activeSongDetail.band },
                       { label: 'Tahun Rilis', value: String(activeSongDetail.year) },
-                      { label: 'Genre Musik', value: activeSongDetail.genre },
+                      { label: 'Genre', value: activeSongDetail.genre },
                       { label: 'Kota Asal', value: activeSongDetail.origin },
                     ].map((item) => (
                       <div
                         key={item.label}
-                        className="bg-zinc-950/70 p-3 rounded-xl border border-white/[0.06]"
+                        className="p-3 rounded-xl bg-[#faf7f2] border border-[#ebe4d9]"
                       >
-                        <span className="text-[11px] text-zinc-500 block mb-0.5">{item.label}</span>
-                        <span className="text-xs font-semibold text-zinc-100 block truncate">
+                        <dt className="text-[11px] text-[#7a7168]">{item.label}</dt>
+                        <dd className="text-[#1c1917] font-semibold mt-0.5 truncate">
                           {item.value}
-                        </span>
+                        </dd>
                       </div>
                     ))}
-                  </div>
+                  </dl>
 
-                  {/* ALASAN MASIH HITS */}
-                  <div className="bg-amber-400/[0.06] border border-amber-400/20 p-4 rounded-xl">
-                    <span className="text-xs font-bold text-amber-300 flex items-center gap-1.5 mb-1">
-                      <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
-                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                      </svg>
+                  {/* Why Still Viral */}
+                  <div className="p-4 rounded-xl bg-[#f6f1e9] border-l-4 border-[#a63c1a]">
+                    <p className="text-xs font-bold text-[#a63c1a] mb-1">
                       Kenapa Masih Hits Sekarang
-                    </span>
-                    <p className="text-xs sm:text-sm text-zinc-200 leading-relaxed">
+                    </p>
+                    <p className="text-xs sm:text-sm text-[#3f3a34] leading-relaxed">
                       {activeSongDetail.whyViralNow}
                     </p>
                   </div>
 
-                  {/* REKOMENDASI 1: ARTIS YANG SAMA */}
+                  {/* Same Artist Recommendations */}
                   <div>
-                    <h4 className="text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2.5">
+                    <h4 className="text-xs font-bold uppercase tracking-wider text-[#7a7168] mb-2.5">
                       Lagu Lain dari {activeSongDetail.artist}
                     </h4>
                     {sameArtistRecommendations.length === 0 ? (
-                      <p className="text-xs text-zinc-500 italic">
-                        Tidak ada lagu lain dari artis ini di katalog.
+                      <p className="text-xs text-[#857b70] italic">
+                        Tidak ada lagu lain dari artis ini.
                       </p>
                     ) : (
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                         {sameArtistRecommendations.map((rec) => (
-                          <div
+                          <button
                             key={rec.id}
                             onClick={() => openSongDetail(rec)}
-                            className="group p-2.5 bg-zinc-950/70 hover:bg-zinc-800/80 rounded-xl border border-white/[0.06] hover:border-amber-400/30 transition cursor-pointer flex items-center gap-3"
+                            className="group p-2.5 rounded-xl bg-[#faf7f2] hover:bg-[#f2ece2] border border-[#ebe4d9] transition cursor-pointer flex items-center gap-3 text-left"
                           >
                             <img
                               src={rec.coverUrl || getArtistPhoto(rec.artist)}
-                              alt={rec.artist}
+                              alt={rec.title}
                               className="w-10 h-10 rounded-lg object-cover shrink-0"
                             />
                             <div className="min-w-0 flex-1">
-                              <p className="text-xs font-semibold text-white group-hover:text-amber-300 truncate transition-colors">
+                              <p className="text-xs font-semibold text-[#1c1917] group-hover:text-[#a63c1a] truncate transition-colors">
                                 {rec.title}
                               </p>
-                              <p className="text-[11px] text-zinc-400 truncate">
-                                {rec.year} • {rec.genre}
+                              <p className="text-[11px] text-[#6b6258] truncate">
+                                {rec.year} · {rec.genre}
                               </p>
                             </div>
-                            <span className="text-xs text-zinc-500 group-hover:text-amber-300 transition-colors">
-                              &rarr;
-                            </span>
-                          </div>
+                          </button>
                         ))}
                       </div>
                     )}
                   </div>
 
-                  {/* REKOMENDASI 2: GENRE YANG SAMA */}
+                  {/* Same Genre Recommendations */}
                   <div>
-                    <h4 className="text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2.5">
+                    <h4 className="text-xs font-bold uppercase tracking-wider text-[#7a7168] mb-2.5">
                       Rekomendasi Genre {activeSongDetail.genre}
                     </h4>
                     {sameGenreRecommendations.length === 0 ? (
-                      <p className="text-xs text-zinc-500 italic">
+                      <p className="text-xs text-[#857b70] italic">
                         Belum ada lagu lain dalam genre ini.
                       </p>
                     ) : (
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                         {sameGenreRecommendations.map((rec) => (
-                          <div
+                          <button
                             key={rec.id}
                             onClick={() => openSongDetail(rec)}
-                            className="group p-2.5 bg-zinc-950/70 hover:bg-zinc-800/80 rounded-xl border border-white/[0.06] hover:border-amber-400/30 transition cursor-pointer flex items-center gap-3"
+                            className="group p-2.5 rounded-xl bg-[#faf7f2] hover:bg-[#f2ece2] border border-[#ebe4d9] transition cursor-pointer flex items-center gap-3 text-left"
                           >
                             <img
                               src={rec.coverUrl || getArtistPhoto(rec.artist)}
-                              alt={rec.artist}
+                              alt={rec.title}
                               className="w-10 h-10 rounded-lg object-cover shrink-0"
                             />
                             <div className="min-w-0 flex-1">
-                              <p className="text-xs font-semibold text-white group-hover:text-amber-300 truncate transition-colors">
+                              <p className="text-xs font-semibold text-[#1c1917] group-hover:text-[#a63c1a] truncate transition-colors">
                                 {rec.title}
                               </p>
-                              <p className="text-[11px] text-zinc-400 truncate">
-                                {rec.artist} • {rec.year}
+                              <p className="text-[11px] text-[#6b6258] truncate">
+                                {rec.artist} · {rec.year}
                               </p>
                             </div>
-                            <span className="text-xs text-zinc-500 group-hover:text-amber-300 transition-colors">
-                              &rarr;
-                            </span>
-                          </div>
+                          </button>
                         ))}
                       </div>
                     )}
                   </div>
                 </>
               ) : (
-                /* RDF TRIPLES INSPECTOR TAB */
-                <div>
-                  <p className="text-xs text-zinc-400 mb-3">
-                    Representasi graf semantik (Subject – Predicate – Object) untuk entitas lagu ini dalam ontologi{' '}
-                    <code className="font-mono text-amber-300">schema.org</code> &amp;{' '}
-                    <code className="font-mono text-amber-300">ex:Song</code>.
-                  </p>
-                  <div className="rounded-xl border border-white/[0.08] overflow-hidden bg-zinc-950">
-                    <div className="overflow-x-auto">
-                      <table className="w-full text-left border-collapse text-[11px] font-mono">
-                        <thead>
-                          <tr className="border-b border-white/[0.08] bg-zinc-900/90 text-zinc-400">
-                            <th className="py-2.5 px-3 font-semibold">Predicate</th>
-                            <th className="py-2.5 px-3 font-semibold">Object</th>
+                <div className="rounded-xl border border-[#e4ddd1] overflow-hidden bg-[#faf7f2]">
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-left border-collapse text-[11px] font-mono">
+                      <thead>
+                        <tr className="border-b border-[#e4ddd1] bg-[#f2ece2] text-[#4d463f]">
+                          <th className="py-2.5 px-3 font-semibold">Predicate</th>
+                          <th className="py-2.5 px-3 font-semibold">Object</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-[#ebe4d9]">
+                        {songTriples.map((t, idx) => (
+                          <tr key={idx} className="hover:bg-white/70">
+                            <td className="py-2 px-3 text-[#a63c1a] font-medium whitespace-nowrap align-top">
+                              {t.p}
+                            </td>
+                            <td className="py-2 px-3 text-[#3f3a34] break-words">{t.o}</td>
                           </tr>
-                        </thead>
-                        <tbody className="divide-y divide-white/[0.05]">
-                          {songTriples.map((t, idx) => (
-                            <tr key={idx} className="hover:bg-white/[0.02]">
-                              <td className="py-2 px-3 text-amber-300 whitespace-nowrap align-top">
-                                {t.p}
-                              </td>
-                              <td className="py-2 px-3 text-zinc-200 break-words">{t.o}</td>
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
+                        ))}
+                      </tbody>
+                    </table>
                   </div>
                 </div>
               )}
             </div>
 
-            {/* MODAL FOOTER */}
-            <div className="px-5 sm:px-6 py-4 border-t border-white/[0.08] bg-zinc-950/60 flex items-center justify-between gap-3">
-              <span className="text-[11px] font-mono text-zinc-500 truncate">
+            {/* Modal Footer */}
+            <div className="px-5 sm:px-6 py-3.5 border-t border-[#e4ddd1] bg-[#faf7f2] flex items-center justify-between gap-3">
+              <span className="text-[11px] font-mono text-[#7a7168] truncate">
                 {activeSongDetail.uri || `ex:${activeSongDetail.id}`}
               </span>
               <a
                 href={activeSongDetail.spotifyUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold text-xs transition inline-flex items-center gap-2 shrink-0 shadow-lg shadow-emerald-500/20"
+                className="px-4 py-2 rounded-lg bg-[#1db954] hover:bg-[#1aa34a] text-white font-semibold text-xs transition inline-flex items-center gap-1.5 shrink-0 shadow-xs"
               >
-                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.586 14.424a.622.622 0 01-.857.207c-2.348-1.435-5.304-1.76-8.785-.964a.623.623 0 01-.277-1.215c3.809-.87 7.076-.496 9.713 1.115a.623.623 0 01.206.857zm1.223-2.722a.78.78 0 01-1.072.257c-2.687-1.652-6.785-2.131-9.965-1.166a.78.78 0 01-.452-1.493c3.632-1.102 8.147-.568 11.233 1.33a.78.78 0 01.256 1.072zm.105-2.835C14.692 8.95 9.375 8.775 6.297 9.71a.937.937 0 11-.543-1.794c3.532-1.072 9.404-.865 13.115 1.338a.937.937 0 01-.955 1.613z" />
-                </svg>
                 <span>Putar di Spotify</span>
+                <span>↗</span>
               </a>
             </div>
           </div>
         </div>
       )}
 
-      {/* 5. MODAL LIVE SPARQL 1.1 QUERY */}
-      {showSparqlModal && (
-        <div
-          onClick={() => setShowSparqlModal(false)}
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm"
-        >
-          <div
-            onClick={(e) => e.stopPropagation()}
-            className="bg-zinc-900 border border-white/10 rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl shadow-black/70"
-          >
-            <div className="px-5 py-4 border-b border-white/[0.08] flex items-center justify-between">
-              <div>
-                <h3 className="text-sm font-bold text-white">Live SPARQL 1.1 Query</h3>
-                <p className="text-[11px] font-mono text-zinc-400 mt-0.5">{endpoint}</p>
-              </div>
-              <button
-                onClick={() => setShowSparqlModal(false)}
-                className="w-8 h-8 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-400 hover:text-white flex items-center justify-center text-xs transition cursor-pointer"
-              >
-                ✕
-              </button>
-            </div>
-
-            <div className="p-5">
-              <div className="flex items-center justify-between mb-3 text-xs">
-                <span
-                  className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-medium border ${
-                    dataSource === 'fuseki'
-                      ? 'bg-emerald-500/10 text-emerald-300 border-emerald-500/25'
-                      : 'bg-amber-500/10 text-amber-300 border-amber-500/25'
-                  }`}
-                >
-                  <span
-                    className={`w-1.5 h-1.5 rounded-full ${
-                      dataSource === 'fuseki' ? 'bg-emerald-400' : 'bg-amber-400'
-                    }`}
-                  />
-                  {dataSource === 'fuseki'
-                    ? 'Sumber Aktif: Apache Jena Fuseki'
-                    : 'Sumber Aktif: Local RDF Fallback'}
-                </span>
-
-                <button
-                  onClick={handleCopySparql}
-                  className="px-3 py-1 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 border border-white/10 text-xs font-medium transition cursor-pointer"
-                >
-                  {copiedSparql ? 'Tersalin ✓' : 'Salin Query'}
-                </button>
-              </div>
-
-              <pre className="p-4 rounded-xl bg-zinc-950 border border-white/[0.08] text-[11px] sm:text-xs font-mono text-amber-200/90 overflow-x-auto max-h-80 leading-relaxed">
-                {sparqlQuery || '# Ketik pencarian atau pilih genre untuk melihat query SPARQL 1.1'}
-              </pre>
-            </div>
-          </div>
-        </div>
-      )}
-
       {/* 6. FOOTER */}
-      <footer className="border-t border-white/[0.06] bg-zinc-950 py-6 text-center text-xs text-zinc-500">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <p>&copy; 2026 Indo Viral Old (1990–2010) — Kelompok 4</p>
-          <p className="text-zinc-600">
-            Web Semantik • RDF / Turtle • SPARQL 1.1 • Apache Jena Fuseki
-          </p>
+      <footer className="bg-[#1c1917] text-[#a8a29e] py-7 text-xs">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5">
+            <span className="font-serif font-bold text-white text-sm">IndoViral</span>
+            <span className="text-[#78716c]">·</span>
+            <span>&copy; 2026 Kelompok 4</span>
+          </div>
+          <p className="text-[#78716c]">Arsip Lagu Legendaris Indonesia 1990–2010</p>
         </div>
       </footer>
     </div>
